@@ -1,0 +1,48 @@
+{
+  "repo": "qic-ibk/qdisc",
+  "revision": "a62bc6a9b90962a0ecb6ebacccb6074c6c389245",
+  "commit_date": "2026-04-20T08:47:43Z",
+  "root_entries": [
+    ".github",
+    ".gitignore",
+    "LICENSE",
+    "MANIFEST.in",
+    "README.md",
+    "nbs",
+    "pyproject.toml",
+    "qdisc"
+  ],
+  "executed_author_code": false,
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/qic-ibk/qdisc/a62bc6a9b90962a0ecb6ebacccb6074c6c389245/README.md",
+      "sha256": "f69cae262839a15c530808d2546b3afd8dd66e6662ffc0e7a8ccfa6d14b5c4bb",
+      "bytes": 4238
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/qic-ibk/qdisc/a62bc6a9b90962a0ecb6ebacccb6074c6c389245/LICENSE",
+      "sha256": "c55f31a0de1538bd2ec3d5fc452b3620cb83fd2b3f6bdc806ed18d781599c27c",
+      "bytes": 11337
+    },
+    {
+      "path": "pyproject.toml",
+      "url": "https://raw.githubusercontent.com/qic-ibk/qdisc/a62bc6a9b90962a0ecb6ebacccb6074c6c389245/pyproject.toml",
+      "sha256": "c0ed08bc0505296de54bdad41e0c37a8ddd4621fe446ba85b0a818ff863b3a86",
+      "bytes": 962
+    },
+    {
+      "path": "qdisc/nn/core.py",
+      "url": "https://raw.githubusercontent.com/qic-ibk/qdisc/a62bc6a9b90962a0ecb6ebacccb6074c6c389245/qdisc/nn/core.py",
+      "sha256": "bd7ec8860f6af5a57fd69c30839936d4f33e543ef75286eaa0bff8cabc4e240e",
+      "bytes": 16880
+    },
+    {
+      "path": "qdisc/vae/core.py",
+      "url": "https://raw.githubusercontent.com/qic-ibk/qdisc/a62bc6a9b90962a0ecb6ebacccb6074c6c389245/qdisc/vae/core.py",
+      "sha256": "eb2d4fbe25a27fa2b07c748c05962b29ddeb4cb95875ca18ddbfefff3d18e2a0",
+      "bytes": 27281
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "same_seed_metrics_identical": true,
+  "same_seed_weights_identical": true,
+  "samples_hash_verified": true,
+  "models": {
+    "factorized": {
+      "marginal_64pt_quadrature": {
+        "cross_entropy_nats": 5.281036117836226,
+        "kl_data_to_model_nats": 0.30085494217025355,
+        "total_variation": 0.3051558089336071,
+        "normalization": 0.9999999958584873
+      },
+      "quadrature_CE_40_vs_64_difference": 5.038144964331082e-06,
+      "weights_sha256": "6d9df2aa83c954ffd9c352ca59bfe667536d7d9aeaf95b7686ad83b5247a6c4f"
+    },
+    "short_ar": {
+      "marginal_64pt_quadrature": {
+        "cross_entropy_nats": 5.010796325706723,
+        "kl_data_to_model_nats": 0.030615150040749703,
+        "total_variation": 0.09669425007776891,
+        "normalization": 0.9999999999975646
+      },
+      "quadrature_CE_40_vs_64_difference": 3.998427544615879e-08,
+      "weights_sha256": "ddb0271e184000483ec8a29251424a963f7b621b484317f5d6bfe74c2f2dcb04"
+    },
+    "full_ar": {
+      "marginal_64pt_quadrature": {
+        "cross_entropy_nats": 4.9870795731259525,
+        "kl_data_to_model_nats": 0.006898397459979448,
+        "total_variation": 0.04294988330153884,
+        "normalization": 0.9999999863255749
+      },
+      "quadrature_CE_40_vs_64_difference": 2.7168915117670167e-08,
+      "weights_sha256": "bed597ebf82f56186d8e9edbc6410d3b02a681a63f9ecc2b3e2b1d05b63138f0"
+    },
+    "no_latent_ar": {
+      "marginal_64pt_quadrature": {
+        "cross_entropy_nats": 4.987335339807862,
+        "kl_data_to_model_nats": 0.0071541641418880675,
+        "total_variation": 0.04328514935408062,
+        "normalization": 1.0000000008265795
+      },
+      "quadrature_CE_40_vs_64_difference": 0.0,
+      "weights_sha256": "a58a49439bf071d6e0712827c30516be5e9666f7310cf5463eb2944b1c82772b"
+    }
+  },
+  "audit_wall_seconds": 2.77310329201282,
+  "script_sha256": "13801d341e2f015e7b4120129303c5c227a833b4d660d9b217a692615e7467d6"
+}

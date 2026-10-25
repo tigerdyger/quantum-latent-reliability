@@ -1,0 +1,28 @@
+{
+  "cutoff": "2026-10-25",
+  "runs": [
+    {
+      "run": "arxiv-run-01",
+      "queries": 9,
+      "exported": 180,
+      "within_run_unique": 178,
+      "source_revision": "2282927c2479e4d98fe120c0b6dd78997a1c7f4a"
+    },
+    {
+      "run": "arxiv-run-02",
+      "queries": 4,
+      "exported": 80,
+      "within_run_unique": 79,
+      "source_revision": "2282927c2479e4d98fe120c0b6dd78997a1c7f4a"
+    }
+  ],
+  "cross_run_unique_arxiv_records": 249,
+  "latest_versions_after_cutoff": [],
+  "interpretation": "Metadata discovery counts, not counts of eligible or fully read papers.",
+  "script_sha256": {
+    "audit_survey.py": "c97ac5d9d5af0b20865869b9ddbeb22318cb33152fd27a5dac3e8918daf18d49",
+    "mine_literature.py": "58535acca2208da158849133e08c85b41f0e03ad991e225426a43f01bdb0c3c3",
+    "refine_literature.py": "0edcf397fa6bfb190c30b2194243d0ed69eb7a253c4bfa7bedeca5cde29efc34"
+  },
+  "combined_metadata_sha256": "e25e60828f24fb14d1ae2664c15aedbd5dfb1086850bd5d8300b34745ec269e6"
+}

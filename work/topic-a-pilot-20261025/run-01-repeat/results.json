@@ -1,0 +1,3821 @@
+{
+  "scope": "Development feasibility pilot, not final testing or a multi-seed conclusion",
+  "seed": 20261025,
+  "epochs": 60,
+  "shots_per_point": 256,
+  "python": "3.12.13 (main, Jun  2 2026, 22:42:28) [Clang 22.1.3 ]",
+  "executable": "/Users/shaokang/workplace/NTU CCDS courses/assignments/sc4001/programming-assignments/pa-01/.venv/bin/python",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "numpy": "2.5.2",
+  "torch": "2.13.0",
+  "device": "cpu",
+  "threads": 1,
+  "parameter_grid": [
+    [
+      0.0,
+      0.6
+    ],
+    [
+      0.0,
+      0.7666666666666666
+    ],
+    [
+      0.0,
+      0.9333333333333333
+    ],
+    [
+      0.0,
+      1.1
+    ],
+    [
+      0.0,
+      1.2666666666666666
+    ],
+    [
+      0.0,
+      1.4333333333333331
+    ],
+    [
+      0.0,
+      1.6
+    ],
+    [
+      0.13333333333333333,
+      0.6
+    ],
+    [
+      0.13333333333333333,
+      0.7666666666666666
+    ],
+    [
+      0.13333333333333333,
+      0.9333333333333333
+    ],
+    [
+      0.13333333333333333,
+      1.1
+    ],
+    [
+      0.13333333333333333,
+      1.2666666666666666
+    ],
+    [
+      0.13333333333333333,
+      1.4333333333333331
+    ],
+    [
+      0.13333333333333333,
+      1.6
+    ],
+    [
+      0.26666666666666666,
+      0.6
+    ],
+    [
+      0.26666666666666666,
+      0.7666666666666666
+    ],
+    [
+      0.26666666666666666,
+      0.9333333333333333
+    ],
+    [
+      0.26666666666666666,
+      1.1
+    ],
+    [
+      0.26666666666666666,
+      1.2666666666666666
+    ],
+    [
+      0.26666666666666666,
+      1.4333333333333331
+    ],
+    [
+      0.26666666666666666,
+      1.6
+    ],
+    [
+      0.4,
+      0.6
+    ],
+    [
+      0.4,
+      0.7666666666666666
+    ],
+    [
+      0.4,
+      0.9333333333333333
+    ],
+    [
+      0.4,
+      1.1
+    ],
+    [
+      0.4,
+      1.2666666666666666
+    ],
+    [
+      0.4,
+      1.4333333333333331
+    ],
+    [
+      0.4,
+      1.6
+    ],
+    [
+      0.5333333333333333,
+      0.6
+    ],
+    [
+      0.5333333333333333,
+      0.7666666666666666
+    ],
+    [
+      0.5333333333333333,
+      0.9333333333333333
+    ],
+    [
+      0.5333333333333333,
+      1.1
+    ],
+    [
+      0.5333333333333333,
+      1.2666666666666666
+    ],
+    [
+      0.5333333333333333,
+      1.4333333333333331
+    ],
+    [
+      0.5333333333333333,
+      1.6
+    ],
+    [
+      0.6666666666666666,
+      0.6
+    ],
+    [
+      0.6666666666666666,
+      0.7666666666666666
+    ],
+    [
+      0.6666666666666666,
+      0.9333333333333333
+    ],
+    [
+      0.6666666666666666,
+      1.1
+    ],
+    [
+      0.6666666666666666,
+      1.2666666666666666
+    ],
+    [
+      0.6666666666666666,
+      1.4333333333333331
+    ],
+    [
+      0.6666666666666666,
+      1.6
+    ],
+    [
+      0.8,
+      0.6
+    ],
+    [
+      0.8,
+      0.7666666666666666
+    ],
+    [
+      0.8,
+      0.9333333333333333
+    ],
+    [
+      0.8,
+      1.1
+    ],
+    [
+      0.8,
+      1.2666666666666666
+    ],
+    [
+      0.8,
+      1.4333333333333331
+    ],
+    [
+      0.8,
+      1.6
+    ]
+  ],
+  "minimum_gap": 0.005884973029557372,
+  "splits": {
+    "train": [
+      32,
+      4,
+      5,
+      12,
+      30,
+      35,
+      40,
+      45,
+      34,
+      0,
+      8,
+      1,
+      25,
+      39,
+      28,
+      20,
+      37,
+      22,
+      47,
+      42,
+      19,
+      41,
+      46,
+      43,
+      16,
+      18,
+      29,
+      24,
+      9,
+      17,
+      14,
+      21,
+      36,
+      15,
+      13
+    ],
+    "validation": [
+      27,
+      2,
+      33,
+      38,
+      7,
+      6,
+      23
+    ],
+    "development_holdout": [
+      3,
+      26,
+      10,
+      44,
+      11,
+      48,
+      31
+    ]
+  },
+  "models": {
+    "factorized": {
+      "parameters": {
+        "allocated": 4556,
+        "effective": 2508
+      },
+      "initial_validation": {
+        "negative_elbo": 5.68256950378418,
+        "reconstruction_nll": 5.622237205505371,
+        "kl": 0.060332514345645905
+      },
+      "final_validation": {
+        "negative_elbo": 5.0797319412231445,
+        "reconstruction_nll": 4.1552042961120605,
+        "kl": 0.9245274662971497
+      },
+      "iid_elbo": {
+        "negative_elbo": 5.319462776184082,
+        "reconstruction_nll": 4.485570907592773,
+        "kl": 0.8338919281959534
+      },
+      "training_seconds": 1.44647191700642,
+      "seconds_per_epoch": 0.024107865283440333,
+      "mixture_marginal_20pt_quadrature": {
+        "cross_entropy_nats": 5.280825124767969,
+        "kl_data_to_model_nats": 0.3006439491019964,
+        "total_variation": 0.305037853889877,
+        "normalization": 0.9999999756810003
+      },
+      "quadrature_CE_12_vs_20_difference": 0.0016158454485850626,
+      "history": [
+        {
+          "epoch": 1,
+          "beta": 0.1,
+          "train_mean_recon_kl_gradnorm": [
+            5.274066325596401,
+            0.600403755158186,
+            0.48796687977654596
+          ],
+          "validation": {
+            "negative_elbo": 6.544517517089844,
+            "reconstruction_nll": 4.863304138183594,
+            "kl": 1.681213140487671
+          }
+        },
+        {
+          "epoch": 2,
+          "beta": 0.2,
+          "train_mean_recon_kl_gradnorm": [
+            4.461476748330252,
+            1.842730072566441,
+            0.5149189497743334
+          ],
+          "validation": {
+            "negative_elbo": 6.142435073852539,
+            "reconstruction_nll": 3.952028274536133,
+            "kl": 2.190406560897827
+          }
+        },
+        {
+          "epoch": 3,
+          "beta": 0.3,
+          "train_mean_recon_kl_gradnorm": [
+            4.086760827473232,
+            1.8455124718802316,
+            0.40762062668800353
+          ],
+          "validation": {
+            "negative_elbo": 5.624383449554443,
+            "reconstruction_nll": 3.6409316062927246,
+            "kl": 1.9834518432617188
+          }
+        },
+        {
+          "epoch": 4,
+          "beta": 0.4,
+          "train_mean_recon_kl_gradnorm": [
+            4.005462230954851,
+            1.6695530244282313,
+            0.4355979255267552
+          ],
+          "validation": {
+            "negative_elbo": 5.381464004516602,
+            "reconstruction_nll": 3.6230759620666504,
+            "kl": 1.7583879232406616
+          }
+        },
+        {
+          "epoch": 5,
+          "beta": 0.5,
+          "train_mean_recon_kl_gradnorm": [
+            4.03713823727199,
+            1.5201524496078491,
+            0.42556429164750237
+          ],
+          "validation": {
+            "negative_elbo": 5.2598795890808105,
+            "reconstruction_nll": 3.6809208393096924,
+            "kl": 1.5789587497711182
+          }
+        },
+        {
+          "epoch": 6,
+          "beta": 0.6,
+          "train_mean_recon_kl_gradnorm": [
+            4.094182872772217,
+            1.3585149151938303,
+            0.46030103649411885
+          ],
+          "validation": {
+            "negative_elbo": 5.1922407150268555,
+            "reconstruction_nll": 3.758713483810425,
+            "kl": 1.4335269927978516
+          }
+        },
+        {
+          "epoch": 7,
+          "beta": 0.7,
+          "train_mean_recon_kl_gradnorm": [
+            4.157383339745658,
+            1.2317901611328126,
+            0.48459613748959135
+          ],
+          "validation": {
+            "negative_elbo": 5.14457368850708,
+            "reconstruction_nll": 3.901323080062866,
+            "kl": 1.2432507276535034
+          }
+        },
+        {
+          "epoch": 8,
+          "beta": 0.8,
+          "train_mean_recon_kl_gradnorm": [
+            4.237058189937047,
+            1.114966208594186,
+            0.4646442813532693
+          ],
+          "validation": {
+            "negative_elbo": 5.124698638916016,
+            "reconstruction_nll": 4.011315822601318,
+            "kl": 1.1133826971054077
+          }
+        },
+        {
+          "epoch": 9,
+          "beta": 0.9,
+          "train_mean_recon_kl_gradnorm": [
+            4.338005610874721,
+            0.9731267179761615,
+            0.4508011153766087
+          ],
+          "validation": {
+            "negative_elbo": 5.116921901702881,
+            "reconstruction_nll": 4.122292518615723,
+            "kl": 0.9946295022964478
+          }
+        },
+        {
+          "epoch": 10,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.442701530456543,
+            0.876497083050864,
+            0.42244995066097807
+          ],
+          "validation": {
+            "negative_elbo": 5.111220836639404,
+            "reconstruction_nll": 4.208742618560791,
+            "kl": 0.9024780988693237
+          }
+        },
+        {
+          "epoch": 11,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.4784595489501955,
+            0.8359668816838945,
+            0.3982102266379765
+          ],
+          "validation": {
+            "negative_elbo": 5.112380504608154,
+            "reconstruction_nll": 4.219903469085693,
+            "kl": 0.8924770355224609
+          }
+        },
+        {
+          "epoch": 12,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.500478867122105,
+            0.8104158435549055,
+            0.39827879326684135
+          ],
+          "validation": {
+            "negative_elbo": 5.103991508483887,
+            "reconstruction_nll": 4.243006706237793,
+            "kl": 0.8609848022460938
+          }
+        },
+        {
+          "epoch": 13,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.507693917410714,
+            0.789166533946991,
+            0.3668846275125231
+          ],
+          "validation": {
+            "negative_elbo": 5.103413105010986,
+            "reconstruction_nll": 4.273711204528809,
+            "kl": 0.829701840877533
+          }
+        },
+        {
+          "epoch": 14,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.531978825160436,
+            0.7767849513462611,
+            0.38535926852907454
+          ],
+          "validation": {
+            "negative_elbo": 5.106574058532715,
+            "reconstruction_nll": 4.230062007904053,
+            "kl": 0.8765119910240173
+          }
+        },
+        {
+          "epoch": 15,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.526852703094482,
+            0.7961607916014535,
+            0.4065440773963928
+          ],
+          "validation": {
+            "negative_elbo": 5.106874942779541,
+            "reconstruction_nll": 4.258906364440918,
+            "kl": 0.847968578338623
+          }
+        },
+        {
+          "epoch": 16,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.522006171090262,
+            0.7728635123797826,
+            0.378227082320622
+          ],
+          "validation": {
+            "negative_elbo": 5.101588249206543,
+            "reconstruction_nll": 4.2562971115112305,
+            "kl": 0.8452911376953125
+          }
+        },
+        {
+          "epoch": 17,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.530449104309082,
+            0.7801288196018764,
+            0.37209667563438414
+          ],
+          "validation": {
+            "negative_elbo": 5.101338863372803,
+            "reconstruction_nll": 4.229968547821045,
+            "kl": 0.871370255947113
+          }
+        },
+        {
+          "epoch": 18,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.526019327981132,
+            0.787565347126552,
+            0.36308853455952234
+          ],
+          "validation": {
+            "negative_elbo": 5.104052543640137,
+            "reconstruction_nll": 4.262449264526367,
+            "kl": 0.84160315990448
+          }
+        },
+        {
+          "epoch": 19,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.5341032709394185,
+            0.7706148488180978,
+            0.3960683328764779
+          ],
+          "validation": {
+            "negative_elbo": 5.104935169219971,
+            "reconstruction_nll": 4.261553764343262,
+            "kl": 0.8433815240859985
+          }
+        },
+        {
+          "epoch": 20,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.527435180119106,
+            0.7924647688865661,
+            0.3989730630602155
+          ],
+          "validation": {
+            "negative_elbo": 5.096531867980957,
+            "reconstruction_nll": 4.249454498291016,
+            "kl": 0.8470773696899414
+          }
+        },
+        {
+          "epoch": 21,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.531623690468924,
+            0.773453346320561,
+            0.37712026238441465
+          ],
+          "validation": {
+            "negative_elbo": 5.099102020263672,
+            "reconstruction_nll": 4.244645595550537,
+            "kl": 0.8544566035270691
+          }
+        },
+        {
+          "epoch": 22,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.5322916848318915,
+            0.7727299009050642,
+            0.3925730007035392
+          ],
+          "validation": {
+            "negative_elbo": 5.1027750968933105,
+            "reconstruction_nll": 4.261641502380371,
+            "kl": 0.8411334156990051
+          }
+        },
+        {
+          "epoch": 23,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.529476928710937,
+            0.772039646761758,
+            0.3885160846369607
+          ],
+          "validation": {
+            "negative_elbo": 5.103175640106201,
+            "reconstruction_nll": 4.2285075187683105,
+            "kl": 0.8746680021286011
+          }
+        },
+        {
+          "epoch": 24,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.540999834878104,
+            0.7685537968363081,
+            0.3730184231485639
+          ],
+          "validation": {
+            "negative_elbo": 5.097745895385742,
+            "reconstruction_nll": 4.27389669418335,
+            "kl": 0.8238492608070374
+          }
+        },
+        {
+          "epoch": 25,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.524789442334856,
+            0.7687957985060555,
+            0.40318425723484586
+          ],
+          "validation": {
+            "negative_elbo": 5.0946044921875,
+            "reconstruction_nll": 4.272814750671387,
+            "kl": 0.8217897415161133
+          }
+        },
+        {
+          "epoch": 26,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.5328371047973635,
+            0.7683366860662187,
+            0.3979104459285736
+          ],
+          "validation": {
+            "negative_elbo": 5.097245693206787,
+            "reconstruction_nll": 4.228114128112793,
+            "kl": 0.8691316246986389
+          }
+        },
+        {
+          "epoch": 27,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.510919543675014,
+            0.7935734578541347,
+            0.40785731758390154
+          ],
+          "validation": {
+            "negative_elbo": 5.0941386222839355,
+            "reconstruction_nll": 4.2626543045043945,
+            "kl": 0.8314841389656067
+          }
+        },
+        {
+          "epoch": 28,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.526704801831927,
+            0.7902648193495614,
+            0.3820304095745087
+          ],
+          "validation": {
+            "negative_elbo": 5.10009241104126,
+            "reconstruction_nll": 4.208379745483398,
+            "kl": 0.891712486743927
+          }
+        },
+        {
+          "epoch": 29,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.506342152186803,
+            0.7796927860804966,
+            0.40643750769751413
+          ],
+          "validation": {
+            "negative_elbo": 5.093943119049072,
+            "reconstruction_nll": 4.216360569000244,
+            "kl": 0.8775824904441833
+          }
+        },
+        {
+          "epoch": 30,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.503487178257534,
+            0.7882602197783334,
+            0.3875289729663304
+          ],
+          "validation": {
+            "negative_elbo": 5.091704845428467,
+            "reconstruction_nll": 4.207766056060791,
+            "kl": 0.8839389085769653
+          }
+        },
+        {
+          "epoch": 31,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.502269608633859,
+            0.7847158653395516,
+            0.379878488608769
+          ],
+          "validation": {
+            "negative_elbo": 5.093966960906982,
+            "reconstruction_nll": 4.228378772735596,
+            "kl": 0.8655880093574524
+          }
+        },
+        {
+          "epoch": 32,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.51016766684396,
+            0.8090465988431658,
+            0.44926231503486636
+          ],
+          "validation": {
+            "negative_elbo": 5.094067096710205,
+            "reconstruction_nll": 4.184039115905762,
+            "kl": 0.9100281596183777
+          }
+        },
+        {
+          "epoch": 33,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.500298500061035,
+            0.7967510410717555,
+            0.39936709233692713
+          ],
+          "validation": {
+            "negative_elbo": 5.0972065925598145,
+            "reconstruction_nll": 4.209408760070801,
+            "kl": 0.8877976536750793
+          }
+        },
+        {
+          "epoch": 34,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.504548031943185,
+            0.799011286667415,
+            0.38515701932566504
+          ],
+          "validation": {
+            "negative_elbo": 5.090155601501465,
+            "reconstruction_nll": 4.211058139801025,
+            "kl": 0.8790974020957947
+          }
+        },
+        {
+          "epoch": 35,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.5036838940211705,
+            0.8016767586980548,
+            0.42204728381974355
+          ],
+          "validation": {
+            "negative_elbo": 5.094781398773193,
+            "reconstruction_nll": 4.21759557723999,
+            "kl": 0.8771858215332031
+          }
+        },
+        {
+          "epoch": 36,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.489548219953265,
+            0.8067013655390058,
+            0.3804312782628196
+          ],
+          "validation": {
+            "negative_elbo": 5.089250564575195,
+            "reconstruction_nll": 4.232214450836182,
+            "kl": 0.8570361733436584
+          }
+        },
+        {
+          "epoch": 37,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.5095338548932755,
+            0.7825476748602731,
+            0.41159619859286717
+          ],
+          "validation": {
+            "negative_elbo": 5.088760852813721,
+            "reconstruction_nll": 4.189340591430664,
+            "kl": 0.8994203209877014
+          }
+        },
+        {
+          "epoch": 38,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.49045227595738,
+            0.805974120753152,
+            0.39872400334903174
+          ],
+          "validation": {
+            "negative_elbo": 5.08429479598999,
+            "reconstruction_nll": 4.218221664428711,
+            "kl": 0.8660730719566345
+          }
+        },
+        {
+          "epoch": 39,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.483432224818638,
+            0.8095965794154576,
+            0.38092254144804816
+          ],
+          "validation": {
+            "negative_elbo": 5.084474086761475,
+            "reconstruction_nll": 4.237642288208008,
+            "kl": 0.8468319773674011
+          }
+        },
+        {
+          "epoch": 40,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.495676054273333,
+            0.8123444608279637,
+            0.40606677191598073
+          ],
+          "validation": {
+            "negative_elbo": 5.088584899902344,
+            "reconstruction_nll": 4.179654598236084,
+            "kl": 0.9089304804801941
+          }
+        },
+        {
+          "epoch": 41,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.4810584477015905,
+            0.8101611307689122,
+            0.3890386700630188
+          ],
+          "validation": {
+            "negative_elbo": 5.09200382232666,
+            "reconstruction_nll": 4.192294120788574,
+            "kl": 0.8997095823287964
+          }
+        },
+        {
+          "epoch": 42,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.472063527788435,
+            0.8220427427973066,
+            0.3998652790273939
+          ],
+          "validation": {
+            "negative_elbo": 5.082683086395264,
+            "reconstruction_nll": 4.199690341949463,
+            "kl": 0.882992684841156
+          }
+        },
+        {
+          "epoch": 43,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.474087401798793,
+            0.8207523362977164,
+            0.3912754305771419
+          ],
+          "validation": {
+            "negative_elbo": 5.088245391845703,
+            "reconstruction_nll": 4.214614391326904,
+            "kl": 0.873630940914154
+          }
+        },
+        {
+          "epoch": 44,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.487720271519252,
+            0.8361496823174613,
+            0.41068371874945503
+          ],
+          "validation": {
+            "negative_elbo": 5.086355686187744,
+            "reconstruction_nll": 4.173503875732422,
+            "kl": 0.912851870059967
+          }
+        },
+        {
+          "epoch": 45,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.468358925410679,
+            0.8291866660118103,
+            0.4284076316016061
+          ],
+          "validation": {
+            "negative_elbo": 5.087063789367676,
+            "reconstruction_nll": 4.223992347717285,
+            "kl": 0.8630712628364563
+          }
+        },
+        {
+          "epoch": 46,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.480282265799386,
+            0.8173053996903555,
+            0.422851243189403
+          ],
+          "validation": {
+            "negative_elbo": 5.08919620513916,
+            "reconstruction_nll": 4.170346260070801,
+            "kl": 0.9188501238822937
+          }
+        },
+        {
+          "epoch": 47,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.474277945927211,
+            0.8202348658016749,
+            0.39816255910055975
+          ],
+          "validation": {
+            "negative_elbo": 5.086488723754883,
+            "reconstruction_nll": 4.184085845947266,
+            "kl": 0.9024030566215515
+          }
+        },
+        {
+          "epoch": 48,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.460239383152553,
+            0.812649028641837,
+            0.42794046657426016
+          ],
+          "validation": {
+            "negative_elbo": 5.084786891937256,
+            "reconstruction_nll": 4.194293022155762,
+            "kl": 0.8904936909675598
+          }
+        },
+        {
+          "epoch": 49,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.473280021122524,
+            0.8271050487245832,
+            0.41803749544279917
+          ],
+          "validation": {
+            "negative_elbo": 5.084452152252197,
+            "reconstruction_nll": 4.200911521911621,
+            "kl": 0.8835405707359314
+          }
+        },
+        {
+          "epoch": 50,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.472367654527937,
+            0.8217502968651907,
+            0.3979791138853346
+          ],
+          "validation": {
+            "negative_elbo": 5.091349124908447,
+            "reconstruction_nll": 4.196074485778809,
+            "kl": 0.8952745199203491
+          }
+        },
+        {
+          "epoch": 51,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.477165085928781,
+            0.8269725288663592,
+            0.3966361199106489
+          ],
+          "validation": {
+            "negative_elbo": 5.082662582397461,
+            "reconstruction_nll": 4.135899543762207,
+            "kl": 0.9467630386352539
+          }
+        },
+        {
+          "epoch": 52,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.461603369031634,
+            0.8407141089439392,
+            0.4168393807751792
+          ],
+          "validation": {
+            "negative_elbo": 5.081628322601318,
+            "reconstruction_nll": 4.164791584014893,
+            "kl": 0.9168366193771362
+          }
+        },
+        {
+          "epoch": 53,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.469308022090367,
+            0.8158347828047616,
+            0.419812650339944
+          ],
+          "validation": {
+            "negative_elbo": 5.0859808921813965,
+            "reconstruction_nll": 4.206006050109863,
+            "kl": 0.8799748420715332
+          }
+        },
+        {
+          "epoch": 54,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.45073458807809,
+            0.8271810259137835,
+            0.4184583382947104
+          ],
+          "validation": {
+            "negative_elbo": 5.081798553466797,
+            "reconstruction_nll": 4.183899879455566,
+            "kl": 0.8978986740112305
+          }
+        },
+        {
+          "epoch": 55,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.4636974607195175,
+            0.8389191627502441,
+            0.4135420322418213
+          ],
+          "validation": {
+            "negative_elbo": 5.085679054260254,
+            "reconstruction_nll": 4.166507244110107,
+            "kl": 0.9191716313362122
+          }
+        },
+        {
+          "epoch": 56,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.448526723044259,
+            0.8448439598083496,
+            0.4420159689017705
+          ],
+          "validation": {
+            "negative_elbo": 5.084056377410889,
+            "reconstruction_nll": 4.147765636444092,
+            "kl": 0.9362908005714417
+          }
+        },
+        {
+          "epoch": 57,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.445753928593227,
+            0.8392952527318682,
+            0.4281335609299796
+          ],
+          "validation": {
+            "negative_elbo": 5.081512451171875,
+            "reconstruction_nll": 4.165584087371826,
+            "kl": 0.9159281849861145
+          }
+        },
+        {
+          "epoch": 58,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.4456546647208075,
+            0.8551041790417262,
+            0.43211365597588675
+          ],
+          "validation": {
+            "negative_elbo": 5.080833911895752,
+            "reconstruction_nll": 4.158870697021484,
+            "kl": 0.921963095664978
+          }
+        },
+        {
+          "epoch": 59,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.447750309535436,
+            0.8545980811119079,
+            0.45411909903798786
+          ],
+          "validation": {
+            "negative_elbo": 5.083854675292969,
+            "reconstruction_nll": 4.108611106872559,
+            "kl": 0.9752435684204102
+          }
+        },
+        {
+          "epoch": 60,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.436370822361537,
+            0.8650012987000602,
+            0.4137798581804548
+          ],
+          "validation": {
+            "negative_elbo": 5.0797319412231445,
+            "reconstruction_nll": 4.1552042961120605,
+            "kl": 0.9245274662971497
+          }
+        }
+      ],
+      "latent": {
+        "ridge_alpha": 1.0,
+        "development_rmse_C1_C2_m2": [
+          0.025864505278712403,
+          0.0664717355128277,
+          0.025580141725499873
+        ],
+        "shuffle_latent_nll_change_nats": 2.660017251968384,
+        "shuffle_probability_change": 0.262481689453125,
+        "holdout_kl_nats": 0.8191666603088379
+      }
+    },
+    "short_ar": {
+      "parameters": {
+        "allocated": 4556,
+        "effective": 2924
+      },
+      "initial_validation": {
+        "negative_elbo": 5.747119903564453,
+        "reconstruction_nll": 5.6867876052856445,
+        "kl": 0.060332514345645905
+      },
+      "final_validation": {
+        "negative_elbo": 4.843982696533203,
+        "reconstruction_nll": 4.2025275230407715,
+        "kl": 0.6414551734924316
+      },
+      "iid_elbo": {
+        "negative_elbo": 5.00956392288208,
+        "reconstruction_nll": 4.323887348175049,
+        "kl": 0.6856766939163208
+      },
+      "training_seconds": 1.4346790839917958,
+      "seconds_per_epoch": 0.023911318066529928,
+      "mixture_marginal_20pt_quadrature": {
+        "cross_entropy_nats": 5.010790094663627,
+        "kl_data_to_model_nats": 0.030608918997654194,
+        "total_variation": 0.09668691430418615,
+        "normalization": 1.0000000127510527
+      },
+      "quadrature_CE_12_vs_20_difference": 7.894051386347911e-05,
+      "history": [
+        {
+          "epoch": 1,
+          "beta": 0.1,
+          "train_mean_recon_kl_gradnorm": [
+            5.141345773424421,
+            0.5104000497077192,
+            0.7183414016451154
+          ],
+          "validation": {
+            "negative_elbo": 5.844712257385254,
+            "reconstruction_nll": 4.54133939743042,
+            "kl": 1.303373098373413
+          }
+        },
+        {
+          "epoch": 2,
+          "beta": 0.2,
+          "train_mean_recon_kl_gradnorm": [
+            4.196588359560285,
+            1.6186333996909006,
+            0.5510717596326555
+          ],
+          "validation": {
+            "negative_elbo": 5.691633701324463,
+            "reconstruction_nll": 3.791032552719116,
+            "kl": 1.9006012678146362
+          }
+        },
+        {
+          "epoch": 3,
+          "beta": 0.3,
+          "train_mean_recon_kl_gradnorm": [
+            3.7805298532758442,
+            1.8150131498064315,
+            0.44421751158578054
+          ],
+          "validation": {
+            "negative_elbo": 5.394608497619629,
+            "reconstruction_nll": 3.6053640842437744,
+            "kl": 1.789244532585144
+          }
+        },
+        {
+          "epoch": 4,
+          "beta": 0.4,
+          "train_mean_recon_kl_gradnorm": [
+            3.6573367050715855,
+            1.733939940588815,
+            0.4856632317815508
+          ],
+          "validation": {
+            "negative_elbo": 5.2376813888549805,
+            "reconstruction_nll": 3.497098922729492,
+            "kl": 1.7405824661254883
+          }
+        },
+        {
+          "epoch": 5,
+          "beta": 0.5,
+          "train_mean_recon_kl_gradnorm": [
+            3.5661904743739536,
+            1.7222927570343018,
+            0.524552036183221
+          ],
+          "validation": {
+            "negative_elbo": 5.132497787475586,
+            "reconstruction_nll": 3.401691436767578,
+            "kl": 1.7308062314987183
+          }
+        },
+        {
+          "epoch": 6,
+          "beta": 0.6,
+          "train_mean_recon_kl_gradnorm": [
+            3.5074575560433523,
+            1.694281404359,
+            0.6088498864855085
+          ],
+          "validation": {
+            "negative_elbo": 5.04119873046875,
+            "reconstruction_nll": 3.3463261127471924,
+            "kl": 1.6948727369308472
+          }
+        },
+        {
+          "epoch": 7,
+          "beta": 0.7,
+          "train_mean_recon_kl_gradnorm": [
+            3.4851816722324918,
+            1.6494437830788748,
+            0.6928772824151176
+          ],
+          "validation": {
+            "negative_elbo": 4.96011209487915,
+            "reconstruction_nll": 3.3978543281555176,
+            "kl": 1.5622577667236328
+          }
+        },
+        {
+          "epoch": 8,
+          "beta": 0.8,
+          "train_mean_recon_kl_gradnorm": [
+            3.5034459931509834,
+            1.6124792201178415,
+            0.7890054498400006
+          ],
+          "validation": {
+            "negative_elbo": 4.936070919036865,
+            "reconstruction_nll": 3.4108474254608154,
+            "kl": 1.5252236127853394
+          }
+        },
+        {
+          "epoch": 9,
+          "beta": 0.9,
+          "train_mean_recon_kl_gradnorm": [
+            3.5648134435926164,
+            1.5057846103395736,
+            0.7538861479078021
+          ],
+          "validation": {
+            "negative_elbo": 4.912446975708008,
+            "reconstruction_nll": 3.4781641960144043,
+            "kl": 1.4342830181121826
+          }
+        },
+        {
+          "epoch": 10,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.6572714941842217,
+            1.40232446874891,
+            0.7317415790898459
+          ],
+          "validation": {
+            "negative_elbo": 4.912736892700195,
+            "reconstruction_nll": 3.612964630126953,
+            "kl": 1.299772024154663
+          }
+        },
+        {
+          "epoch": 11,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.703606264931815,
+            1.371674748829433,
+            0.7450894168445042
+          ],
+          "validation": {
+            "negative_elbo": 4.913612365722656,
+            "reconstruction_nll": 3.6125810146331787,
+            "kl": 1.3010311126708984
+          }
+        },
+        {
+          "epoch": 12,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.7418924127306257,
+            1.3293569598879134,
+            0.7009897998401097
+          ],
+          "validation": {
+            "negative_elbo": 4.8983354568481445,
+            "reconstruction_nll": 3.6535027027130127,
+            "kl": 1.244832992553711
+          }
+        },
+        {
+          "epoch": 13,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.7802706582205636,
+            1.2839604275567191,
+            0.6289454230240413
+          ],
+          "validation": {
+            "negative_elbo": 4.90455961227417,
+            "reconstruction_nll": 3.7085795402526855,
+            "kl": 1.1959800720214844
+          }
+        },
+        {
+          "epoch": 14,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.8140747615269253,
+            1.2392995732171195,
+            0.6110815601689475
+          ],
+          "validation": {
+            "negative_elbo": 4.892392158508301,
+            "reconstruction_nll": 3.721059799194336,
+            "kl": 1.1713322401046753
+          }
+        },
+        {
+          "epoch": 15,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.8521791594369073,
+            1.1997566870280674,
+            0.6337017110415868
+          ],
+          "validation": {
+            "negative_elbo": 4.895894527435303,
+            "reconstruction_nll": 3.756202220916748,
+            "kl": 1.1396924257278442
+          }
+        },
+        {
+          "epoch": 16,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.8903680392674036,
+            1.1657640729631698,
+            0.6020224273204804
+          ],
+          "validation": {
+            "negative_elbo": 4.879859447479248,
+            "reconstruction_nll": 3.7908833026885986,
+            "kl": 1.0889760255813599
+          }
+        },
+        {
+          "epoch": 17,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.909476443699428,
+            1.1287985597337995,
+            0.5557149112224579
+          ],
+          "validation": {
+            "negative_elbo": 4.880387783050537,
+            "reconstruction_nll": 3.8203179836273193,
+            "kl": 1.0600699186325073
+          }
+        },
+        {
+          "epoch": 18,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.949672167641776,
+            1.1046374116625104,
+            0.5424311169556209
+          ],
+          "validation": {
+            "negative_elbo": 4.891721725463867,
+            "reconstruction_nll": 3.842745542526245,
+            "kl": 1.048976182937622
+          }
+        },
+        {
+          "epoch": 19,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.9706931795392717,
+            1.050777212211064,
+            0.5532343574932643
+          ],
+          "validation": {
+            "negative_elbo": 4.881618499755859,
+            "reconstruction_nll": 3.884016275405884,
+            "kl": 0.9976024031639099
+          }
+        },
+        {
+          "epoch": 20,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.006209972926548,
+            1.0415667278426035,
+            0.5345650349344526
+          ],
+          "validation": {
+            "negative_elbo": 4.877133369445801,
+            "reconstruction_nll": 3.9080793857574463,
+            "kl": 0.9690539240837097
+          }
+        },
+        {
+          "epoch": 21,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.030333157948085,
+            1.0143678767340525,
+            0.5205800976072039
+          ],
+          "validation": {
+            "negative_elbo": 4.878688812255859,
+            "reconstruction_nll": 3.9217545986175537,
+            "kl": 0.9569340944290161
+          }
+        },
+        {
+          "epoch": 22,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.054424892153059,
+            0.9871434535299028,
+            0.5108581100191388
+          ],
+          "validation": {
+            "negative_elbo": 4.873634338378906,
+            "reconstruction_nll": 3.941537857055664,
+            "kl": 0.9320964217185974
+          }
+        },
+        {
+          "epoch": 23,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.06922561781747,
+            0.9758708204541887,
+            0.48847165874072485
+          ],
+          "validation": {
+            "negative_elbo": 4.876364707946777,
+            "reconstruction_nll": 3.9472620487213135,
+            "kl": 0.9291025400161743
+          }
+        },
+        {
+          "epoch": 24,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.090943615777152,
+            0.9453123348099844,
+            0.45450296657426015
+          ],
+          "validation": {
+            "negative_elbo": 4.872531414031982,
+            "reconstruction_nll": 3.9974021911621094,
+            "kl": 0.8751291632652283
+          }
+        },
+        {
+          "epoch": 25,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.106415435246059,
+            0.9373043383870806,
+            0.474194610118866
+          ],
+          "validation": {
+            "negative_elbo": 4.878821849822998,
+            "reconstruction_nll": 4.007387161254883,
+            "kl": 0.87143474817276
+          }
+        },
+        {
+          "epoch": 26,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.123796796798706,
+            0.8984321219580514,
+            0.48650775722094947
+          ],
+          "validation": {
+            "negative_elbo": 4.871230125427246,
+            "reconstruction_nll": 3.987185001373291,
+            "kl": 0.8840452432632446
+          }
+        },
+        {
+          "epoch": 27,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.135834489549909,
+            0.9047060302325658,
+            0.4916273287364415
+          ],
+          "validation": {
+            "negative_elbo": 4.876462459564209,
+            "reconstruction_nll": 4.040575981140137,
+            "kl": 0.8358862996101379
+          }
+        },
+        {
+          "epoch": 28,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.159888730730329,
+            0.8845174499920436,
+            0.4598076147692544
+          ],
+          "validation": {
+            "negative_elbo": 4.873570919036865,
+            "reconstruction_nll": 4.018135070800781,
+            "kl": 0.8554357886314392
+          }
+        },
+        {
+          "epoch": 29,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.163287244524274,
+            0.8554931180817741,
+            0.4852013187749045
+          ],
+          "validation": {
+            "negative_elbo": 4.868373394012451,
+            "reconstruction_nll": 4.036686420440674,
+            "kl": 0.831686794757843
+          }
+        },
+        {
+          "epoch": 30,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.185071005140032,
+            0.8446554916245597,
+            0.4651217256273542
+          ],
+          "validation": {
+            "negative_elbo": 4.8690972328186035,
+            "reconstruction_nll": 4.057748317718506,
+            "kl": 0.8113489747047424
+          }
+        },
+        {
+          "epoch": 31,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.189539888926915,
+            0.8327883856637137,
+            0.45051944937024796
+          ],
+          "validation": {
+            "negative_elbo": 4.8705878257751465,
+            "reconstruction_nll": 4.106910228729248,
+            "kl": 0.7636776566505432
+          }
+        },
+        {
+          "epoch": 32,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.220739296504429,
+            0.8149996263640268,
+            0.4438655069896153
+          ],
+          "validation": {
+            "negative_elbo": 4.871522426605225,
+            "reconstruction_nll": 4.086123943328857,
+            "kl": 0.7853986620903015
+          }
+        },
+        {
+          "epoch": 33,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.235694735390799,
+            0.8085314886910575,
+            0.4158101669379643
+          ],
+          "validation": {
+            "negative_elbo": 4.864878177642822,
+            "reconstruction_nll": 4.078209400177002,
+            "kl": 0.7866688966751099
+          }
+        },
+        {
+          "epoch": 34,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.235733182089669,
+            0.7889424221856254,
+            0.42796681097575595
+          ],
+          "validation": {
+            "negative_elbo": 4.86233377456665,
+            "reconstruction_nll": 4.117367267608643,
+            "kl": 0.7449666261672974
+          }
+        },
+        {
+          "epoch": 35,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.244184180668422,
+            0.7788703169141497,
+            0.4392326329435621
+          ],
+          "validation": {
+            "negative_elbo": 4.861186981201172,
+            "reconstruction_nll": 4.138672351837158,
+            "kl": 0.7225145697593689
+          }
+        },
+        {
+          "epoch": 36,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.246836348942348,
+            0.7736941286495753,
+            0.4120976192610604
+          ],
+          "validation": {
+            "negative_elbo": 4.860729694366455,
+            "reconstruction_nll": 4.114330768585205,
+            "kl": 0.7463989853858948
+          }
+        },
+        {
+          "epoch": 37,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.2575370243617465,
+            0.7711081726210458,
+            0.4366330657686506
+          ],
+          "validation": {
+            "negative_elbo": 4.867692470550537,
+            "reconstruction_nll": 4.1345696449279785,
+            "kl": 0.7331230044364929
+          }
+        },
+        {
+          "epoch": 38,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.25829838344029,
+            0.7606798325266156,
+            0.41776722754750933
+          ],
+          "validation": {
+            "negative_elbo": 4.853677272796631,
+            "reconstruction_nll": 4.14697265625,
+            "kl": 0.7067046761512756
+          }
+        },
+        {
+          "epoch": 39,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.2541380201067245,
+            0.7583841477121626,
+            0.4115272624152047
+          ],
+          "validation": {
+            "negative_elbo": 4.859290599822998,
+            "reconstruction_nll": 4.129443168640137,
+            "kl": 0.7298474311828613
+          }
+        },
+        {
+          "epoch": 40,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.254156289781843,
+            0.7622657520430428,
+            0.44156920313835146
+          ],
+          "validation": {
+            "negative_elbo": 4.856598377227783,
+            "reconstruction_nll": 4.136392116546631,
+            "kl": 0.7202063202857971
+          }
+        },
+        {
+          "epoch": 41,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.266033513205392,
+            0.7648116656712123,
+            0.4083567346845354
+          ],
+          "validation": {
+            "negative_elbo": 4.860126495361328,
+            "reconstruction_nll": 4.138207912445068,
+            "kl": 0.7219187617301941
+          }
+        },
+        {
+          "epoch": 42,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.253895459856306,
+            0.7494902014732361,
+            0.42416144864899774
+          ],
+          "validation": {
+            "negative_elbo": 4.8545241355896,
+            "reconstruction_nll": 4.1754608154296875,
+            "kl": 0.6790634989738464
+          }
+        },
+        {
+          "epoch": 43,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.27980033329555,
+            0.7454688497952052,
+            0.38952687808445524
+          ],
+          "validation": {
+            "negative_elbo": 4.858926296234131,
+            "reconstruction_nll": 4.1675238609313965,
+            "kl": 0.6914024949073792
+          }
+        },
+        {
+          "epoch": 44,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.286275618416923,
+            0.7439048392432076,
+            0.4220872231892177
+          ],
+          "validation": {
+            "negative_elbo": 4.848728656768799,
+            "reconstruction_nll": 4.149035453796387,
+            "kl": 0.6996931433677673
+          }
+        },
+        {
+          "epoch": 45,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.289167063576834,
+            0.7260485819407871,
+            0.4109675552163805
+          ],
+          "validation": {
+            "negative_elbo": 4.85859489440918,
+            "reconstruction_nll": 4.188000202178955,
+            "kl": 0.6705946922302246
+          }
+        },
+        {
+          "epoch": 46,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.29873925617763,
+            0.7302458695002965,
+            0.40199942077909195
+          ],
+          "validation": {
+            "negative_elbo": 4.857446670532227,
+            "reconstruction_nll": 4.174400329589844,
+            "kl": 0.6830462217330933
+          }
+        },
+        {
+          "epoch": 47,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.301123319353376,
+            0.7283101286206927,
+            0.4010588330881936
+          ],
+          "validation": {
+            "negative_elbo": 4.8487067222595215,
+            "reconstruction_nll": 4.1676459312438965,
+            "kl": 0.6810609698295593
+          }
+        },
+        {
+          "epoch": 48,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.2875425883701865,
+            0.7211822833333696,
+            0.40350758263042996
+          ],
+          "validation": {
+            "negative_elbo": 4.855396747589111,
+            "reconstruction_nll": 4.200763702392578,
+            "kl": 0.654633104801178
+          }
+        },
+        {
+          "epoch": 49,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.318261923108782,
+            0.7260214158466884,
+            0.40692528741700307
+          ],
+          "validation": {
+            "negative_elbo": 4.850471019744873,
+            "reconstruction_nll": 4.166499137878418,
+            "kl": 0.6839717030525208
+          }
+        },
+        {
+          "epoch": 50,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.314181859152658,
+            0.7100699220384871,
+            0.3975437573024205
+          ],
+          "validation": {
+            "negative_elbo": 4.847757339477539,
+            "reconstruction_nll": 4.16921854019165,
+            "kl": 0.6785386204719543
+          }
+        },
+        {
+          "epoch": 51,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.317763710021973,
+            0.7147274511201042,
+            0.38864455308232987
+          ],
+          "validation": {
+            "negative_elbo": 4.848109245300293,
+            "reconstruction_nll": 4.1817545890808105,
+            "kl": 0.6663545370101929
+          }
+        },
+        {
+          "epoch": 52,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.321981511797223,
+            0.6985045620373317,
+            0.3954969678606306
+          ],
+          "validation": {
+            "negative_elbo": 4.851844310760498,
+            "reconstruction_nll": 4.209364414215088,
+            "kl": 0.6424798965454102
+          }
+        },
+        {
+          "epoch": 53,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.314158289773124,
+            0.6938015818595886,
+            0.3858632811478206
+          ],
+          "validation": {
+            "negative_elbo": 4.842133045196533,
+            "reconstruction_nll": 4.200692176818848,
+            "kl": 0.6414409279823303
+          }
+        },
+        {
+          "epoch": 54,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.31946085521153,
+            0.6844963584627424,
+            0.39031009248324805
+          ],
+          "validation": {
+            "negative_elbo": 4.841484546661377,
+            "reconstruction_nll": 4.201948642730713,
+            "kl": 0.6395360827445984
+          }
+        },
+        {
+          "epoch": 55,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.322230175563267,
+            0.7013137936592102,
+            0.39915807672909326
+          ],
+          "validation": {
+            "negative_elbo": 4.852991104125977,
+            "reconstruction_nll": 4.2072834968566895,
+            "kl": 0.6457075476646423
+          }
+        },
+        {
+          "epoch": 56,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.3191925730024066,
+            0.6951663647379194,
+            0.4161756558077676
+          ],
+          "validation": {
+            "negative_elbo": 4.854580402374268,
+            "reconstruction_nll": 4.1802496910095215,
+            "kl": 0.6743305921554565
+          }
+        },
+        {
+          "epoch": 57,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.314802306038993,
+            0.6903125745909554,
+            0.3931219407490322
+          ],
+          "validation": {
+            "negative_elbo": 4.840012073516846,
+            "reconstruction_nll": 4.2230329513549805,
+            "kl": 0.61697918176651
+          }
+        },
+        {
+          "epoch": 58,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.3204947880336215,
+            0.6870018124580384,
+            0.3927398238863264
+          ],
+          "validation": {
+            "negative_elbo": 4.84982442855835,
+            "reconstruction_nll": 4.206932544708252,
+            "kl": 0.6428918838500977
+          }
+        },
+        {
+          "epoch": 59,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.318983037131173,
+            0.6861166000366211,
+            0.4034750734056745
+          ],
+          "validation": {
+            "negative_elbo": 4.846851348876953,
+            "reconstruction_nll": 4.21328592300415,
+            "kl": 0.6335655450820923
+          }
+        },
+        {
+          "epoch": 60,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.329625388554164,
+            0.6919910430908203,
+            0.39779976350920543
+          ],
+          "validation": {
+            "negative_elbo": 4.843982696533203,
+            "reconstruction_nll": 4.2025275230407715,
+            "kl": 0.6414551734924316
+          }
+        }
+      ],
+      "latent": {
+        "ridge_alpha": 0.1,
+        "development_rmse_C1_C2_m2": [
+          0.04801266042654863,
+          0.07466621265880424,
+          0.061177645621493325
+        ],
+        "shuffle_latent_nll_change_nats": 1.8942838907241821,
+        "shuffle_probability_change": 0.21216551959514618,
+        "holdout_kl_nats": 0.6832039952278137
+      }
+    },
+    "full_ar": {
+      "parameters": {
+        "allocated": 4556,
+        "effective": 3404
+      },
+      "initial_validation": {
+        "negative_elbo": 5.689594268798828,
+        "reconstruction_nll": 5.6292619705200195,
+        "kl": 0.060332514345645905
+      },
+      "final_validation": {
+        "negative_elbo": 4.821475982666016,
+        "reconstruction_nll": 4.017788887023926,
+        "kl": 0.8036869764328003
+      },
+      "iid_elbo": {
+        "negative_elbo": 5.008742332458496,
+        "reconstruction_nll": 4.114748001098633,
+        "kl": 0.8939940929412842
+      },
+      "training_seconds": 1.4398499999952037,
+      "seconds_per_epoch": 0.023997499999920062,
+      "mixture_marginal_20pt_quadrature": {
+        "cross_entropy_nats": 4.987070637812941,
+        "kl_data_to_model_nats": 0.006889462146967985,
+        "total_variation": 0.042911484504329515,
+        "normalization": 1.0000000164736136
+      },
+      "quadrature_CE_12_vs_20_difference": 1.2540928848281396e-05,
+      "history": [
+        {
+          "epoch": 1,
+          "beta": 0.1,
+          "train_mean_recon_kl_gradnorm": [
+            5.136933067866734,
+            0.45953617202384134,
+            0.6999319042478289
+          ],
+          "validation": {
+            "negative_elbo": 5.691977500915527,
+            "reconstruction_nll": 4.499875545501709,
+            "kl": 1.1921021938323975
+          }
+        },
+        {
+          "epoch": 2,
+          "beta": 0.2,
+          "train_mean_recon_kl_gradnorm": [
+            4.121393074308123,
+            1.6911333220345632,
+            0.5838574579783848
+          ],
+          "validation": {
+            "negative_elbo": 5.663238048553467,
+            "reconstruction_nll": 3.638688325881958,
+            "kl": 2.024549722671509
+          }
+        },
+        {
+          "epoch": 3,
+          "beta": 0.3,
+          "train_mean_recon_kl_gradnorm": [
+            3.609032699040004,
+            1.9821018082754953,
+            0.4905014395713806
+          ],
+          "validation": {
+            "negative_elbo": 5.346418857574463,
+            "reconstruction_nll": 3.3807311058044434,
+            "kl": 1.9656877517700195
+          }
+        },
+        {
+          "epoch": 4,
+          "beta": 0.4,
+          "train_mean_recon_kl_gradnorm": [
+            3.40551152910505,
+            1.960634868485587,
+            0.5608447219644274
+          ],
+          "validation": {
+            "negative_elbo": 5.1904754638671875,
+            "reconstruction_nll": 3.212355136871338,
+            "kl": 1.9781204462051392
+          }
+        },
+        {
+          "epoch": 5,
+          "beta": 0.5,
+          "train_mean_recon_kl_gradnorm": [
+            3.289254944665091,
+            1.9744875465120588,
+            0.6273762788091387
+          ],
+          "validation": {
+            "negative_elbo": 5.075762748718262,
+            "reconstruction_nll": 3.120386838912964,
+            "kl": 1.9553756713867188
+          }
+        },
+        {
+          "epoch": 6,
+          "beta": 0.6,
+          "train_mean_recon_kl_gradnorm": [
+            3.224600689751761,
+            1.95953985282353,
+            0.7780048174517495
+          ],
+          "validation": {
+            "negative_elbo": 4.9987263679504395,
+            "reconstruction_nll": 3.0861735343933105,
+            "kl": 1.912552833557129
+          }
+        },
+        {
+          "epoch": 7,
+          "beta": 0.7,
+          "train_mean_recon_kl_gradnorm": [
+            3.201944031034197,
+            1.891480803489685,
+            0.8040238993508475
+          ],
+          "validation": {
+            "negative_elbo": 4.941549777984619,
+            "reconstruction_nll": 3.1252591609954834,
+            "kl": 1.8162906169891357
+          }
+        },
+        {
+          "epoch": 8,
+          "beta": 0.8,
+          "train_mean_recon_kl_gradnorm": [
+            3.229063435963222,
+            1.8622402395520892,
+            0.9532729421343122
+          ],
+          "validation": {
+            "negative_elbo": 4.906824111938477,
+            "reconstruction_nll": 3.175089120864868,
+            "kl": 1.7317348718643188
+          }
+        },
+        {
+          "epoch": 9,
+          "beta": 0.9,
+          "train_mean_recon_kl_gradnorm": [
+            3.2913761683872766,
+            1.7433136974062238,
+            1.0492392148290361
+          ],
+          "validation": {
+            "negative_elbo": 4.883500099182129,
+            "reconstruction_nll": 3.2449212074279785,
+            "kl": 1.6385786533355713
+          }
+        },
+        {
+          "epoch": 10,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.4063245092119487,
+            1.6247166190828597,
+            1.0446231722831727
+          ],
+          "validation": {
+            "negative_elbo": 4.8811421394348145,
+            "reconstruction_nll": 3.3927204608917236,
+            "kl": 1.4884215593338013
+          }
+        },
+        {
+          "epoch": 11,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.440728391919817,
+            1.5898625441959926,
+            0.9511958633150374
+          ],
+          "validation": {
+            "negative_elbo": 4.877426624298096,
+            "reconstruction_nll": 3.438750743865967,
+            "kl": 1.438675880432129
+          }
+        },
+        {
+          "epoch": 12,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.469779443740845,
+            1.5581646953310286,
+            0.9164412890161787
+          ],
+          "validation": {
+            "negative_elbo": 4.860710144042969,
+            "reconstruction_nll": 3.433805227279663,
+            "kl": 1.4269049167633057
+          }
+        },
+        {
+          "epoch": 13,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.5102352142333983,
+            1.5176836013793946,
+            0.8761316810335432
+          ],
+          "validation": {
+            "negative_elbo": 4.868166923522949,
+            "reconstruction_nll": 3.4699642658233643,
+            "kl": 1.398202896118164
+          }
+        },
+        {
+          "epoch": 14,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.5329954079219275,
+            1.4873942817960466,
+            0.8240725321429117
+          ],
+          "validation": {
+            "negative_elbo": 4.862948894500732,
+            "reconstruction_nll": 3.491507053375244,
+            "kl": 1.3714418411254883
+          }
+        },
+        {
+          "epoch": 15,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.5622435774121968,
+            1.4480387347085135,
+            0.8980723551341465
+          ],
+          "validation": {
+            "negative_elbo": 4.8601789474487305,
+            "reconstruction_nll": 3.5441365242004395,
+            "kl": 1.3160425424575806
+          }
+        },
+        {
+          "epoch": 16,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.587835359573364,
+            1.42391471522195,
+            0.8049296353544507
+          ],
+          "validation": {
+            "negative_elbo": 4.841422080993652,
+            "reconstruction_nll": 3.5747342109680176,
+            "kl": 1.2666881084442139
+          }
+        },
+        {
+          "epoch": 17,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.6124006680079868,
+            1.3870144605636596,
+            0.7808947435447148
+          ],
+          "validation": {
+            "negative_elbo": 4.8395466804504395,
+            "reconstruction_nll": 3.567237138748169,
+            "kl": 1.27230966091156
+          }
+        },
+        {
+          "epoch": 18,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.6367568016052245,
+            1.375417903491429,
+            0.792220698935645
+          ],
+          "validation": {
+            "negative_elbo": 4.8488335609436035,
+            "reconstruction_nll": 3.6152968406677246,
+            "kl": 1.233536720275879
+          }
+        },
+        {
+          "epoch": 19,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.6535414355141778,
+            1.3267229625156947,
+            0.8457245886325836
+          ],
+          "validation": {
+            "negative_elbo": 4.843955039978027,
+            "reconstruction_nll": 3.6384451389312744,
+            "kl": 1.205510139465332
+          }
+        },
+        {
+          "epoch": 20,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.6867740154266357,
+            1.3195073366165162,
+            0.7572138088090079
+          ],
+          "validation": {
+            "negative_elbo": 4.845668315887451,
+            "reconstruction_nll": 3.64355731010437,
+            "kl": 1.202111005783081
+          }
+        },
+        {
+          "epoch": 21,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.6998853274754118,
+            1.3017884050096784,
+            0.7387633170400347
+          ],
+          "validation": {
+            "negative_elbo": 4.834894180297852,
+            "reconstruction_nll": 3.6487698554992676,
+            "kl": 1.1861242055892944
+          }
+        },
+        {
+          "epoch": 22,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.716683088030134,
+            1.293378220285688,
+            0.747610320363726
+          ],
+          "validation": {
+            "negative_elbo": 4.838494300842285,
+            "reconstruction_nll": 3.648224353790283,
+            "kl": 1.1902697086334229
+          }
+        },
+        {
+          "epoch": 23,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.72854072025844,
+            1.2858580725533622,
+            0.7328101532799857
+          ],
+          "validation": {
+            "negative_elbo": 4.837963581085205,
+            "reconstruction_nll": 3.6864140033721924,
+            "kl": 1.1515496969223022
+          }
+        },
+        {
+          "epoch": 24,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.743525811604091,
+            1.263051039831979,
+            0.640385297366551
+          ],
+          "validation": {
+            "negative_elbo": 4.8336005210876465,
+            "reconstruction_nll": 3.6899619102478027,
+            "kl": 1.1436386108398438
+          }
+        },
+        {
+          "epoch": 25,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.748979997634888,
+            1.2411009686333792,
+            0.6627459517547063
+          ],
+          "validation": {
+            "negative_elbo": 4.833266258239746,
+            "reconstruction_nll": 3.734182357788086,
+            "kl": 1.0990839004516602
+          }
+        },
+        {
+          "epoch": 26,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.7758707114628383,
+            1.2054752622331892,
+            0.6933450307164873
+          ],
+          "validation": {
+            "negative_elbo": 4.833135604858398,
+            "reconstruction_nll": 3.719332218170166,
+            "kl": 1.1138036251068115
+          }
+        },
+        {
+          "epoch": 27,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.780724341528756,
+            1.221283313206264,
+            0.7416259067399161
+          ],
+          "validation": {
+            "negative_elbo": 4.833748817443848,
+            "reconstruction_nll": 3.754473924636841,
+            "kl": 1.0792750120162964
+          }
+        },
+        {
+          "epoch": 28,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.7981574739728656,
+            1.2017248460224697,
+            0.6795186536652701
+          ],
+          "validation": {
+            "negative_elbo": 4.829495429992676,
+            "reconstruction_nll": 3.7322163581848145,
+            "kl": 1.0972789525985718
+          }
+        },
+        {
+          "epoch": 29,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.7984187466757637,
+            1.1632376194000245,
+            0.7123883715697698
+          ],
+          "validation": {
+            "negative_elbo": 4.831199645996094,
+            "reconstruction_nll": 3.7469751834869385,
+            "kl": 1.0842247009277344
+          }
+        },
+        {
+          "epoch": 30,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.8199757644108363,
+            1.1690984317234585,
+            0.7033206530979701
+          ],
+          "validation": {
+            "negative_elbo": 4.8322978019714355,
+            "reconstruction_nll": 3.7569689750671387,
+            "kl": 1.0753289461135864
+          }
+        },
+        {
+          "epoch": 31,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.825077826636178,
+            1.1654570170811245,
+            0.6869366339274815
+          ],
+          "validation": {
+            "negative_elbo": 4.836243629455566,
+            "reconstruction_nll": 3.796111583709717,
+            "kl": 1.04013192653656
+          }
+        },
+        {
+          "epoch": 32,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.856516238621303,
+            1.1497356380735124,
+            0.6406744999544961
+          ],
+          "validation": {
+            "negative_elbo": 4.831984996795654,
+            "reconstruction_nll": 3.7723727226257324,
+            "kl": 1.0596122741699219
+          }
+        },
+        {
+          "epoch": 33,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.8610934734344484,
+            1.147021644456046,
+            0.6139157840183803
+          ],
+          "validation": {
+            "negative_elbo": 4.834003448486328,
+            "reconstruction_nll": 3.780606985092163,
+            "kl": 1.053396224975586
+          }
+        },
+        {
+          "epoch": 34,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.861076865877424,
+            1.117658758163452,
+            0.6010674442563738
+          ],
+          "validation": {
+            "negative_elbo": 4.826166152954102,
+            "reconstruction_nll": 3.833383798599243,
+            "kl": 0.9927821159362793
+          }
+        },
+        {
+          "epoch": 35,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.8763145514896937,
+            1.1078879492623466,
+            0.6311649296964917
+          ],
+          "validation": {
+            "negative_elbo": 4.834261417388916,
+            "reconstruction_nll": 3.8339555263519287,
+            "kl": 1.0003060102462769
+          }
+        },
+        {
+          "epoch": 36,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.8869055339268277,
+            1.099600751059396,
+            0.6322200741086688
+          ],
+          "validation": {
+            "negative_elbo": 4.8350300788879395,
+            "reconstruction_nll": 3.804579973220825,
+            "kl": 1.0304499864578247
+          }
+        },
+        {
+          "epoch": 37,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.881518813541957,
+            1.102951455116272,
+            0.6077662059238979
+          ],
+          "validation": {
+            "negative_elbo": 4.831651210784912,
+            "reconstruction_nll": 3.8287124633789062,
+            "kl": 1.0029387474060059
+          }
+        },
+        {
+          "epoch": 38,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.888014030456543,
+            1.081847483771188,
+            0.6224259853363037
+          ],
+          "validation": {
+            "negative_elbo": 4.81903076171875,
+            "reconstruction_nll": 3.855825662612915,
+            "kl": 0.9632050395011902
+          }
+        },
+        {
+          "epoch": 39,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.89844696862357,
+            1.0856539419719151,
+            0.5887959054538182
+          ],
+          "validation": {
+            "negative_elbo": 4.825931549072266,
+            "reconstruction_nll": 3.8455631732940674,
+            "kl": 0.9803681969642639
+          }
+        },
+        {
+          "epoch": 40,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.9283919947487966,
+            1.0605059896196638,
+            0.6422930794102805
+          ],
+          "validation": {
+            "negative_elbo": 4.829292297363281,
+            "reconstruction_nll": 3.865572214126587,
+            "kl": 0.9637203216552734
+          }
+        },
+        {
+          "epoch": 41,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.9183351039886474,
+            1.0683324030467443,
+            0.5847912413733346
+          ],
+          "validation": {
+            "negative_elbo": 4.8258795738220215,
+            "reconstruction_nll": 3.87396240234375,
+            "kl": 0.9519172310829163
+          }
+        },
+        {
+          "epoch": 42,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.9248342173440114,
+            1.034676011971065,
+            0.6173981530325753
+          ],
+          "validation": {
+            "negative_elbo": 4.831328868865967,
+            "reconstruction_nll": 3.921743154525757,
+            "kl": 0.9095855355262756
+          }
+        },
+        {
+          "epoch": 43,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.9372612476348876,
+            1.0464786887168884,
+            0.5575442160878863
+          ],
+          "validation": {
+            "negative_elbo": 4.8305983543396,
+            "reconstruction_nll": 3.8955795764923096,
+            "kl": 0.9350187182426453
+          }
+        },
+        {
+          "epoch": 44,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.9501300062452045,
+            1.0504611389977592,
+            0.6250313937664032
+          ],
+          "validation": {
+            "negative_elbo": 4.829602241516113,
+            "reconstruction_nll": 3.9026083946228027,
+            "kl": 0.9269939661026001
+          }
+        },
+        {
+          "epoch": 45,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.953733355658395,
+            1.0236069798469543,
+            0.5885060284818922
+          ],
+          "validation": {
+            "negative_elbo": 4.832930564880371,
+            "reconstruction_nll": 3.926966428756714,
+            "kl": 0.9059643745422363
+          }
+        },
+        {
+          "epoch": 46,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.964569050925119,
+            1.0324588792664664,
+            0.5567314505577088
+          ],
+          "validation": {
+            "negative_elbo": 4.834015846252441,
+            "reconstruction_nll": 3.9185099601745605,
+            "kl": 0.9155060648918152
+          }
+        },
+        {
+          "epoch": 47,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.981390128816877,
+            1.012484380177089,
+            0.5854054791586739
+          ],
+          "validation": {
+            "negative_elbo": 4.822839260101318,
+            "reconstruction_nll": 3.8922410011291504,
+            "kl": 0.9305980801582336
+          }
+        },
+        {
+          "epoch": 48,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.9684131962912423,
+            1.0117212755339486,
+            0.5587389860834394
+          ],
+          "validation": {
+            "negative_elbo": 4.822920799255371,
+            "reconstruction_nll": 3.915086507797241,
+            "kl": 0.9078344702720642
+          }
+        },
+        {
+          "epoch": 49,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.983816637311663,
+            1.0239970241274152,
+            0.6121624980654036
+          ],
+          "validation": {
+            "negative_elbo": 4.827334403991699,
+            "reconstruction_nll": 3.910411834716797,
+            "kl": 0.9169224500656128
+          }
+        },
+        {
+          "epoch": 50,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            3.9895010130746025,
+            0.9980432953153338,
+            0.5873060924666268
+          ],
+          "validation": {
+            "negative_elbo": 4.826719284057617,
+            "reconstruction_nll": 3.928478717803955,
+            "kl": 0.8982406258583069
+          }
+        },
+        {
+          "epoch": 51,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.002764660971505,
+            0.9949010406221662,
+            0.5519879545484271
+          ],
+          "validation": {
+            "negative_elbo": 4.823162078857422,
+            "reconstruction_nll": 3.949878215789795,
+            "kl": 0.873283863067627
+          }
+        },
+        {
+          "epoch": 52,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.008895587921143,
+            0.9752066816602435,
+            0.5343434742518833
+          ],
+          "validation": {
+            "negative_elbo": 4.8279571533203125,
+            "reconstruction_nll": 3.9711997509002686,
+            "kl": 0.8567575812339783
+          }
+        },
+        {
+          "epoch": 53,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.014493697030204,
+            0.9674142905644008,
+            0.5467045417853764
+          ],
+          "validation": {
+            "negative_elbo": 4.820923328399658,
+            "reconstruction_nll": 3.96524977684021,
+            "kl": 0.8556737303733826
+          }
+        },
+        {
+          "epoch": 54,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.021602664675031,
+            0.9563965610095433,
+            0.5388425818511418
+          ],
+          "validation": {
+            "negative_elbo": 4.826844215393066,
+            "reconstruction_nll": 3.9697582721710205,
+            "kl": 0.8570857048034668
+          }
+        },
+        {
+          "epoch": 55,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.03063268661499,
+            0.96250958272389,
+            0.5411533381257738
+          ],
+          "validation": {
+            "negative_elbo": 4.8282084465026855,
+            "reconstruction_nll": 3.9689598083496094,
+            "kl": 0.8592484593391418
+          }
+        },
+        {
+          "epoch": 56,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.032072503226144,
+            0.9474037545067924,
+            0.5589214895452772
+          ],
+          "validation": {
+            "negative_elbo": 4.829945087432861,
+            "reconstruction_nll": 3.97172212600708,
+            "kl": 0.8582230806350708
+          }
+        },
+        {
+          "epoch": 57,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.036707101549421,
+            0.9371209468160356,
+            0.5280171470982687
+          ],
+          "validation": {
+            "negative_elbo": 4.816493988037109,
+            "reconstruction_nll": 4.008941173553467,
+            "kl": 0.8075526356697083
+          }
+        },
+        {
+          "epoch": 58,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.058970267432077,
+            0.9240996088300433,
+            0.534436799798693
+          ],
+          "validation": {
+            "negative_elbo": 4.828856468200684,
+            "reconstruction_nll": 3.9994144439697266,
+            "kl": 0.829442024230957
+          }
+        },
+        {
+          "epoch": 59,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.0598086084638325,
+            0.9153880953788758,
+            0.5288134702614375
+          ],
+          "validation": {
+            "negative_elbo": 4.8318400382995605,
+            "reconstruction_nll": 4.030043125152588,
+            "kl": 0.8017969131469727
+          }
+        },
+        {
+          "epoch": 60,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.0806930405753,
+            0.9103136999266488,
+            0.5384730747767857
+          ],
+          "validation": {
+            "negative_elbo": 4.821475982666016,
+            "reconstruction_nll": 4.017788887023926,
+            "kl": 0.8036869764328003
+          }
+        }
+      ],
+      "latent": {
+        "ridge_alpha": 0.001,
+        "development_rmse_C1_C2_m2": [
+          0.0345139571294711,
+          0.04976646262447018,
+          0.04675888996152943
+        ],
+        "shuffle_latent_nll_change_nats": 3.0571866035461426,
+        "shuffle_probability_change": 0.2774699330329895,
+        "holdout_kl_nats": 0.9000034332275391
+      }
+    },
+    "no_latent_ar": {
+      "parameters": {
+        "allocated": 2568,
+        "effective": 1416
+      },
+      "initial_validation": {
+        "negative_elbo": 5.801485538482666,
+        "reconstruction_nll": 5.801485538482666,
+        "kl": 0.0
+      },
+      "final_validation": {
+        "negative_elbo": 4.826865196228027,
+        "reconstruction_nll": 4.826865196228027,
+        "kl": 0.0
+      },
+      "iid_elbo": {
+        "negative_elbo": 5.0038323402404785,
+        "reconstruction_nll": 5.0038323402404785,
+        "kl": 0.0
+      },
+      "training_seconds": 0.9039736249833368,
+      "seconds_per_epoch": 0.015066227083055612,
+      "mixture_marginal_20pt_quadrature": {
+        "cross_entropy_nats": 4.987335339807862,
+        "kl_data_to_model_nats": 0.0071541641418880675,
+        "total_variation": 0.04328514935408062,
+        "normalization": 1.0000000008265795
+      },
+      "quadrature_CE_12_vs_20_difference": 0.0,
+      "history": [
+        {
+          "epoch": 1,
+          "beta": 0.1,
+          "train_mean_recon_kl_gradnorm": [
+            5.365785435267857,
+            0.0,
+            0.6946352277483259
+          ],
+          "validation": {
+            "negative_elbo": 4.972594261169434,
+            "reconstruction_nll": 4.972594261169434,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 2,
+          "beta": 0.2,
+          "train_mean_recon_kl_gradnorm": [
+            5.059184306008476,
+            0.0,
+            0.31770282685756684
+          ],
+          "validation": {
+            "negative_elbo": 4.871336460113525,
+            "reconstruction_nll": 4.871336460113525,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 3,
+          "beta": 0.3,
+          "train_mean_recon_kl_gradnorm": [
+            5.012588010515485,
+            0.0,
+            0.27197596473353247
+          ],
+          "validation": {
+            "negative_elbo": 4.859770774841309,
+            "reconstruction_nll": 4.859770774841309,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 4,
+          "beta": 0.4,
+          "train_mean_recon_kl_gradnorm": [
+            5.002554648263114,
+            0.0,
+            0.28005979784897395
+          ],
+          "validation": {
+            "negative_elbo": 4.849025726318359,
+            "reconstruction_nll": 4.849025726318359,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 5,
+          "beta": 0.5,
+          "train_mean_recon_kl_gradnorm": [
+            4.9977427755083355,
+            0.0,
+            0.27052607110568455
+          ],
+          "validation": {
+            "negative_elbo": 4.847652912139893,
+            "reconstruction_nll": 4.847652912139893,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 6,
+          "beta": 0.6,
+          "train_mean_recon_kl_gradnorm": [
+            4.994183118002756,
+            0.0,
+            0.26701732448169163
+          ],
+          "validation": {
+            "negative_elbo": 4.836509704589844,
+            "reconstruction_nll": 4.836509704589844,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 7,
+          "beta": 0.7,
+          "train_mean_recon_kl_gradnorm": [
+            4.991162817818778,
+            0.0,
+            0.26057533834661756
+          ],
+          "validation": {
+            "negative_elbo": 4.843318462371826,
+            "reconstruction_nll": 4.843318462371826,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 8,
+          "beta": 0.8,
+          "train_mean_recon_kl_gradnorm": [
+            4.988687774113246,
+            0.0,
+            0.2665416087423052
+          ],
+          "validation": {
+            "negative_elbo": 4.832813739776611,
+            "reconstruction_nll": 4.832813739776611,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 9,
+          "beta": 0.9,
+          "train_mean_recon_kl_gradnorm": [
+            4.987246704101563,
+            0.0,
+            0.2661503957850592
+          ],
+          "validation": {
+            "negative_elbo": 4.835212707519531,
+            "reconstruction_nll": 4.835212707519531,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 10,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.985257516588484,
+            0.0,
+            0.2804378139121192
+          ],
+          "validation": {
+            "negative_elbo": 4.834116458892822,
+            "reconstruction_nll": 4.834116458892822,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 11,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.9839006287711,
+            0.0,
+            0.26150472121579305
+          ],
+          "validation": {
+            "negative_elbo": 4.8299946784973145,
+            "reconstruction_nll": 4.8299946784973145,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 12,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.9830692155020575,
+            0.0,
+            0.27390923414911544
+          ],
+          "validation": {
+            "negative_elbo": 4.828697204589844,
+            "reconstruction_nll": 4.828697204589844,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 13,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.9818600518362866,
+            0.0,
+            0.2683310576847621
+          ],
+          "validation": {
+            "negative_elbo": 4.832833766937256,
+            "reconstruction_nll": 4.832833766937256,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 14,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.981509399414063,
+            0.0,
+            0.2726558689560209
+          ],
+          "validation": {
+            "negative_elbo": 4.833415508270264,
+            "reconstruction_nll": 4.833415508270264,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 15,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.97991818019322,
+            0.0,
+            0.26903057992458346
+          ],
+          "validation": {
+            "negative_elbo": 4.8315935134887695,
+            "reconstruction_nll": 4.8315935134887695,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 16,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.980660343170166,
+            0.0,
+            0.2846627128975732
+          ],
+          "validation": {
+            "negative_elbo": 4.825862884521484,
+            "reconstruction_nll": 4.825862884521484,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 17,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.979378741128104,
+            0.0,
+            0.2773093159709658
+          ],
+          "validation": {
+            "negative_elbo": 4.827250003814697,
+            "reconstruction_nll": 4.827250003814697,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 18,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.9788228716169085,
+            0.0,
+            0.2756569083247866
+          ],
+          "validation": {
+            "negative_elbo": 4.835030555725098,
+            "reconstruction_nll": 4.835030555725098,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 19,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.978577300480434,
+            0.0,
+            0.27208767235279085
+          ],
+          "validation": {
+            "negative_elbo": 4.830864429473877,
+            "reconstruction_nll": 4.830864429473877,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 20,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.977696568625314,
+            0.0,
+            0.2862155833414623
+          ],
+          "validation": {
+            "negative_elbo": 4.827323913574219,
+            "reconstruction_nll": 4.827323913574219,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 21,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.977688789367676,
+            0.0,
+            0.27692471529756274
+          ],
+          "validation": {
+            "negative_elbo": 4.830204486846924,
+            "reconstruction_nll": 4.830204486846924,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 22,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.977489989144462,
+            0.0,
+            0.28588430881500243
+          ],
+          "validation": {
+            "negative_elbo": 4.821878910064697,
+            "reconstruction_nll": 4.821878910064697,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 23,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.97662627356393,
+            0.0,
+            0.2742443817002433
+          ],
+          "validation": {
+            "negative_elbo": 4.825695991516113,
+            "reconstruction_nll": 4.825695991516113,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 24,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.9762886592320035,
+            0.0,
+            0.2668026438781193
+          ],
+          "validation": {
+            "negative_elbo": 4.8244171142578125,
+            "reconstruction_nll": 4.8244171142578125,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 25,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.975488771711077,
+            0.0,
+            0.2711409905127117
+          ],
+          "validation": {
+            "negative_elbo": 4.82611608505249,
+            "reconstruction_nll": 4.82611608505249,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 26,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.975531550816127,
+            0.0,
+            0.26674621190343584
+          ],
+          "validation": {
+            "negative_elbo": 4.824878215789795,
+            "reconstruction_nll": 4.824878215789795,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 27,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.97619104385376,
+            0.0,
+            0.2812537384884698
+          ],
+          "validation": {
+            "negative_elbo": 4.82513952255249,
+            "reconstruction_nll": 4.82513952255249,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 28,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.975832571302141,
+            0.0,
+            0.27567298284598757
+          ],
+          "validation": {
+            "negative_elbo": 4.825388431549072,
+            "reconstruction_nll": 4.825388431549072,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 29,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.975073773520333,
+            0.0,
+            0.2838505263839449
+          ],
+          "validation": {
+            "negative_elbo": 4.826255798339844,
+            "reconstruction_nll": 4.826255798339844,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 30,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.974781799316406,
+            0.0,
+            0.2721550783940724
+          ],
+          "validation": {
+            "negative_elbo": 4.824377536773682,
+            "reconstruction_nll": 4.824377536773682,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 31,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.975399684906006,
+            0.0,
+            0.2755107636962618
+          ],
+          "validation": {
+            "negative_elbo": 4.830492973327637,
+            "reconstruction_nll": 4.830492973327637,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 32,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.975154549734933,
+            0.0,
+            0.2767724122319903
+          ],
+          "validation": {
+            "negative_elbo": 4.82909631729126,
+            "reconstruction_nll": 4.82909631729126,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 33,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.974597985403879,
+            0.0,
+            0.2604957359177726
+          ],
+          "validation": {
+            "negative_elbo": 4.824916362762451,
+            "reconstruction_nll": 4.824916362762451,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 34,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.975212138039725,
+            0.0,
+            0.2771307221480778
+          ],
+          "validation": {
+            "negative_elbo": 4.825423240661621,
+            "reconstruction_nll": 4.825423240661621,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 35,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.974243709019253,
+            0.0,
+            0.28446251707417625
+          ],
+          "validation": {
+            "negative_elbo": 4.825131893157959,
+            "reconstruction_nll": 4.825131893157959,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 36,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.973901530674525,
+            0.0,
+            0.26343276372977664
+          ],
+          "validation": {
+            "negative_elbo": 4.825397968292236,
+            "reconstruction_nll": 4.825397968292236,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 37,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.9738973617553714,
+            0.0,
+            0.26815670558384486
+          ],
+          "validation": {
+            "negative_elbo": 4.83103609085083,
+            "reconstruction_nll": 4.83103609085083,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 38,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.974205466679164,
+            0.0,
+            0.2848233163356781
+          ],
+          "validation": {
+            "negative_elbo": 4.818317890167236,
+            "reconstruction_nll": 4.818317890167236,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 39,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.9744185447692875,
+            0.0,
+            0.2704505588327135
+          ],
+          "validation": {
+            "negative_elbo": 4.823190212249756,
+            "reconstruction_nll": 4.823190212249756,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 40,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.974595260620117,
+            0.0,
+            0.27837337936673845
+          ],
+          "validation": {
+            "negative_elbo": 4.824594974517822,
+            "reconstruction_nll": 4.824594974517822,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 41,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.973779923575265,
+            0.0,
+            0.26770231681210654
+          ],
+          "validation": {
+            "negative_elbo": 4.827383995056152,
+            "reconstruction_nll": 4.827383995056152,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 42,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.9739265033176965,
+            0.0,
+            0.26994443833827975
+          ],
+          "validation": {
+            "negative_elbo": 4.824667453765869,
+            "reconstruction_nll": 4.824667453765869,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 43,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.973207569122314,
+            0.0,
+            0.2649855383804866
+          ],
+          "validation": {
+            "negative_elbo": 4.832130432128906,
+            "reconstruction_nll": 4.832130432128906,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 44,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.973388399396624,
+            0.0,
+            0.27864471759114945
+          ],
+          "validation": {
+            "negative_elbo": 4.822545051574707,
+            "reconstruction_nll": 4.822545051574707,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 45,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.974082796914237,
+            0.0,
+            0.2785456316811698
+          ],
+          "validation": {
+            "negative_elbo": 4.83759069442749,
+            "reconstruction_nll": 4.83759069442749,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 46,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.974209363119943,
+            0.0,
+            0.2702228716441563
+          ],
+          "validation": {
+            "negative_elbo": 4.825814723968506,
+            "reconstruction_nll": 4.825814723968506,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 47,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.973353167942592,
+            0.0,
+            0.26643185445240564
+          ],
+          "validation": {
+            "negative_elbo": 4.825257778167725,
+            "reconstruction_nll": 4.825257778167725,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 48,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.973302732195173,
+            0.0,
+            0.27852800701345715
+          ],
+          "validation": {
+            "negative_elbo": 4.830296993255615,
+            "reconstruction_nll": 4.830296993255615,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 49,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.973622376578195,
+            0.0,
+            0.27052378782204217
+          ],
+          "validation": {
+            "negative_elbo": 4.82784366607666,
+            "reconstruction_nll": 4.82784366607666,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 50,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.973487717764718,
+            0.0,
+            0.27169398963451385
+          ],
+          "validation": {
+            "negative_elbo": 4.8247809410095215,
+            "reconstruction_nll": 4.8247809410095215,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 51,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.974141679491315,
+            0.0,
+            0.2855218755347388
+          ],
+          "validation": {
+            "negative_elbo": 4.822395324707031,
+            "reconstruction_nll": 4.822395324707031,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 52,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.9733154296875,
+            0.0,
+            0.27999800869396757
+          ],
+          "validation": {
+            "negative_elbo": 4.831460475921631,
+            "reconstruction_nll": 4.831460475921631,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 53,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.9728770937238425,
+            0.0,
+            0.2676692485809326
+          ],
+          "validation": {
+            "negative_elbo": 4.824683666229248,
+            "reconstruction_nll": 4.824683666229248,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 54,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.97296917779105,
+            0.0,
+            0.2739540155444826
+          ],
+          "validation": {
+            "negative_elbo": 4.827937602996826,
+            "reconstruction_nll": 4.827937602996826,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 55,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.972773497445242,
+            0.0,
+            0.25943026925836293
+          ],
+          "validation": {
+            "negative_elbo": 4.831103801727295,
+            "reconstruction_nll": 4.831103801727295,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 56,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.9732822281973705,
+            0.0,
+            0.27035628727504185
+          ],
+          "validation": {
+            "negative_elbo": 4.830471515655518,
+            "reconstruction_nll": 4.830471515655518,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 57,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.97286319732666,
+            0.0,
+            0.2723175938640322
+          ],
+          "validation": {
+            "negative_elbo": 4.821063995361328,
+            "reconstruction_nll": 4.821063995361328,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 58,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.973227146693638,
+            0.0,
+            0.2796170111213412
+          ],
+          "validation": {
+            "negative_elbo": 4.833294868469238,
+            "reconstruction_nll": 4.833294868469238,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 59,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.973692880358015,
+            0.0,
+            0.27866757682391574
+          ],
+          "validation": {
+            "negative_elbo": 4.830025672912598,
+            "reconstruction_nll": 4.830025672912598,
+            "kl": 0.0
+          }
+        },
+        {
+          "epoch": 60,
+          "beta": 1.0,
+          "train_mean_recon_kl_gradnorm": [
+            4.97274957384382,
+            0.0,
+            0.2745284370013646
+          ],
+          "validation": {
+            "negative_elbo": 4.826865196228027,
+            "reconstruction_nll": 4.826865196228027,
+            "kl": 0.0
+          }
+        }
+      ]
+    }
+  },
+  "source_sha256": "dc2812fac4a1e07e37b16aed78138ec8a924119cc77028ef0b35788238623132",
+  "physics_source_sha256": "466ebc0fbf4ab243b956d2f577ee3f07b2e0030a85689e9e025f59b9925d9d03",
+  "samples_sha256": "bee43cede788f12f1555cd2c207de41df82dcde37ce889d468deaaeb2648ed3c",
+  "direct_estimator_rmse_C1_C2_m2": [
+    0.02453650947550068,
+    0.01554335735989351,
+    0.01694885922433736
+  ],
+  "pca_probe": {
+    "ridge_alpha": 0.1,
+    "development_rmse_C1_C2_m2": [
+      0.02479140736222851,
+      0.04331097218348484,
+      0.019147376066575128
+    ]
+  },
+  "random_encoder": {
+    "ridge_alpha": 1.0,
+    "development_rmse_C1_C2_m2": [
+      0.07338451745532819,
+      0.13524552132861584,
+      0.061157699312765774
+    ],
+    "shuffle_latent_nll_change_nats": -0.0033840409014374018,
+    "shuffle_probability_change": 0.07976855337619781,
+    "holdout_kl_nats": 0.05931631103157997
+  },
+  "wall_seconds": 5.757676834007725,
+  "process_peak_rss_bytes": 338132992
+}

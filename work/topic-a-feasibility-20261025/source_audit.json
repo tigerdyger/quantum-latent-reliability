@@ -1,0 +1,36 @@
+{
+  "repo": "PaulinDS/Representation-learning-of-quantum-data-with-probabilistic-VAE",
+  "revision": "aa3c960567871185a56a03c8b436503f4e23af2b",
+  "commit_date": "2025-06-18T11:30:58Z",
+  "root_entries": [
+    "README.md",
+    "VAE_spins_LRTFIM.ipynb",
+    "VAE_spins_NNNTFIM.ipynb",
+    "VAE_spins_Rydberg.ipynb",
+    "modified_nk_ARNN.py",
+    "spinVAE_schema_archi2.jpg"
+  ],
+  "executed_author_code": false,
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/PaulinDS/Representation-learning-of-quantum-data-with-probabilistic-VAE/aa3c960567871185a56a03c8b436503f4e23af2b/README.md",
+      "sha256": "002eda10fca8281d83705bc3ba6a748e0cfc65f0d1b69224bebfcf60ab7b58d4",
+      "bytes": 2198
+    },
+    {
+      "path": "VAE_spins_NNNTFIM.ipynb",
+      "url": "https://raw.githubusercontent.com/PaulinDS/Representation-learning-of-quantum-data-with-probabilistic-VAE/aa3c960567871185a56a03c8b436503f4e23af2b/VAE_spins_NNNTFIM.ipynb",
+      "sha256": "1d108b8aaddfd899229af45cce2e2cc49df40d76b27a30efd47e1579d13c7708",
+      "bytes": 1036370,
+      "code_cells": 64,
+      "code_lines": 2030
+    },
+    {
+      "path": "modified_nk_ARNN.py",
+      "url": "https://raw.githubusercontent.com/PaulinDS/Representation-learning-of-quantum-data-with-probabilistic-VAE/aa3c960567871185a56a03c8b436503f4e23af2b/modified_nk_ARNN.py",
+      "sha256": "9664fed4763d9c629071a09d0c13a06aae3a78afe930402a4b1e562c96bb79d0",
+      "bytes": 11673
+    }
+  ]
+}
