@@ -1,0 +1,30 @@
+{
+  "status": "verified",
+  "source_revision": "2282927c2479e4d98fe120c0b6dd78997a1c7f4a",
+  "runs": [
+    {
+      "survey": "broad",
+      "queries": 9,
+      "raw": 180,
+      "unique": 178,
+      "source_failures": 0
+    },
+    {
+      "survey": "refined",
+      "queries": 4,
+      "raw": 80,
+      "unique": 79,
+      "source_failures": 0
+    },
+    {
+      "survey": "focused",
+      "queries": 3,
+      "raw": 17,
+      "unique": 17,
+      "source_failures": 0
+    }
+  ],
+  "combined_broad_refined_unique": 249,
+  "archive_files_checked": 37,
+  "scope": "Saved metadata integrity only; no network, exhaustive-search or paper-quality claim."
+}

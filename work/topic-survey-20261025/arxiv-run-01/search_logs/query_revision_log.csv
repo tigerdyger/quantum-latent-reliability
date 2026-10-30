@@ -1,0 +1,1 @@
+run_id,query_id,topic_track,concept_group,query_family,query_variant,query_purpose,platform,query_semantics,expected_entities,safety_level,query_string,pilot_decision,recommended_action,revised_query_string,revision_status,revision_notes

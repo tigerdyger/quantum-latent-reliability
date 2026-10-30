@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "cutoff_date": "2026-10-26",
+  "limit_per_query": 20,
+  "scope": "Targeted nearest-work search for quantum snapshot latent reliability and autoregressive decoder context. Includes classic VAE/local-decoder precedents from 1991 onward. arXiv top-relevance metadata only, at most 20 records per query; not an exhaustive novelty audit. No paper PDF, author dataset or weights download.",
+  "queries": [
+    {
+      "query_id": "targeted_quantum_probabilistic_vae",
+      "topic_track": "scientific_representation",
+      "concept_group": "quantum_probabilistic_vae",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "(all:quantum AND (all:\"variational autoencoder\" OR all:\"variational autoencoders\") AND (all:probabilistic OR all:interpretable OR all:physical)) AND submittedDate:[199101010000 TO 202610262359]"
+    },
+    {
+      "query_id": "targeted_quantum_autoregressive_latent",
+      "topic_track": "scientific_representation",
+      "concept_group": "quantum_autoregressive_latent",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "(all:quantum AND all:autoregressive AND (all:latent OR all:representation OR all:autoencoder)) AND submittedDate:[199101010000 TO 202610262359]"
+    },
+    {
+      "query_id": "targeted_quantum_posterior_collapse",
+      "topic_track": "scientific_representation",
+      "concept_group": "quantum_posterior_collapse",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "(all:quantum AND (all:\"posterior collapse\" OR all:\"information preference\" OR all:\"latent collapse\")) AND submittedDate:[199101010000 TO 202610262359]"
+    },
+    {
+      "query_id": "targeted_quantum_snapshot_representations",
+      "topic_track": "scientific_representation",
+      "concept_group": "quantum_snapshot_representations",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "((all:\"quantum snapshots\" OR all:\"measurement snapshots\" OR all:\"classical shadows\") AND (all:latent OR all:representation OR all:autoencoder)) AND submittedDate:[199101010000 TO 202610262359]"
+    },
+    {
+      "query_id": "targeted_variational_lossy_autoencoders",
+      "topic_track": "scientific_representation",
+      "concept_group": "variational_lossy_autoencoders",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "(ti:\"variational lossy autoencoder\" OR all:\"variational lossy autoencoders\") AND submittedDate:[199101010000 TO 202610262359]"
+    },
+    {
+      "query_id": "targeted_pixelvae_local_context",
+      "topic_track": "scientific_representation",
+      "concept_group": "pixelvae_local_context",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "(all:PixelVAE OR (all:PixelCNN AND all:latent AND (all:\"receptive field\" OR all:local))) AND submittedDate:[199101010000 TO 202610262359]"
+    },
+    {
+      "query_id": "targeted_autoregressive_information_preference",
+      "topic_track": "scientific_representation",
+      "concept_group": "autoregressive_information_preference",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "(all:autoregressive AND (all:\"information preference\" OR all:\"posterior collapse\")) AND submittedDate:[199101010000 TO 202610262359]"
+    },
+    {
+      "query_id": "targeted_vae_decoder_context",
+      "topic_track": "scientific_representation",
+      "concept_group": "vae_decoder_context",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "((all:\"variational autoencoder\" OR all:VAE) AND (all:\"local decoder\" OR all:\"decoder context\" OR all:\"context size\" OR all:\"receptive field\")) AND submittedDate:[199101010000 TO 202610262359]"
+    },
+    {
+      "query_id": "targeted_latent_usage_probe",
+      "topic_track": "scientific_representation",
+      "concept_group": "latent_usage_probe",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "((all:\"variational autoencoder\" OR all:VAE) AND (all:\"latent information\" OR all:\"latent usage\" OR all:\"mutual information\") AND (all:decoder OR all:autoregressive)) AND submittedDate:[199101010000 TO 202610262359]"
+    },
+    {
+      "query_id": "targeted_physical_random_encoder_controls",
+      "topic_track": "scientific_representation",
+      "concept_group": "physical_random_encoder_controls",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "((all:physics OR all:quantum OR all:scientific OR all:molecular) AND (all:\"random encoder\" OR all:\"untrained network\" OR all:\"random features\") AND (all:probe OR all:interpretability OR all:representation)) AND submittedDate:[199101010000 TO 202610262359]"
+    }
+  ]
+}

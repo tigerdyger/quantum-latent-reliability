@@ -1,0 +1,218 @@
+{
+  "status": "completed_with_source_failures",
+  "started_at_utc": "2026-10-25T16:45:50.116511+00:00",
+  "cutoff_date": "2026-10-26",
+  "limit_per_query": 20,
+  "source_repo": "https://github.com/AI4QC/SFMSafeLens.git",
+  "source_revision": "2282927c2479e4d98fe120c0b6dd78997a1c7f4a",
+  "vendor_provenance_sha256": "fb274d53ecc06a72959a7601d2d9a03f1a119564ad044d1a1970d2a5684a5bc2",
+  "source_sha256": {
+    "src/sfmsafelens_literature/__init__.py": "0fcf985a5bc72bf76c46b9ca9c7b1713f992520a961daf0e23c10dc05a665e76",
+    "src/sfmsafelens_literature/_runtime.py": "8fd9f97e7a3af17f392427bf275bc7469d46034772e91988384afe296e9ebc23",
+    "src/sfmsafelens_literature/discovery/__init__.py": "2f33094f95e1466bac0b0bfdba02ebf62c96912161e1ce046f0d566b8bc44486",
+    "src/sfmsafelens_literature/discovery/cli.py": "d6a18f4788ff2bf1fec4d5862d50369a8042f2377b9fa3393629b6c8ed276d57",
+    "src/sfmsafelens_literature/discovery/io.py": "8f333e343145659f8be892e9cd7397be3f2e1bfc9c338634be45f3c8da6153a3",
+    "src/sfmsafelens_literature/discovery/models.py": "9b4403573499bc992e1e4a38997cafa98a794ea9dea2c79d219228ff3ccc4127",
+    "src/sfmsafelens_literature/discovery/network.py": "72ef2237957a579dc1d0ad2027e27ea8fb801dbd20cd731458e2b9aed925ad2c",
+    "src/sfmsafelens_literature/discovery/runner.py": "5f60cfe2508d6d033d613b080411591fa4e88e1f8543f56fbc23e8113d3f2ebe",
+    "src/sfmsafelens_literature/query_builder.py": "3bf83e75736ba48bc94670f20a2561232c500ffeb2af0b31d84cd70b72c7c721",
+    "src/sfmsafelens_literature/sources/__init__.py": "2cd239ec9b6bc3751904de52ee7eae443b5156e7006c90ccc3f4a574be36ee59",
+    "src/sfmsafelens_literature/sources/arxiv.py": "3a4dff513ca9a7b485d459e81a85bca31dbc54c419a723a8ff0ddac30060057a",
+    "src/sfmsafelens_literature/sources/common.py": "06638f2cf1b3639016de4ffb5f8c47d1b02d8413e0ced43b555c380058afce69",
+    "src/sfmsafelens_literature/sources/crossref.py": "653b3b94bb86035474c041cabbca36f096a80475ff0d2d35118b8df45a3537ef",
+    "src/sfmsafelens_literature/sources/csv_import.py": "d9dc9770e38f20da6355a562e9a64e8c69d37d91ec776c350b1a0b2df6eb3008",
+    "src/sfmsafelens_literature/sources/openalex.py": "9b1d3aeb9019910878b50fd63c9c9d90df1290f2de7640b713157016107e5635",
+    "LICENSE": "667f3d90a6f011e8b8aa784005ef09ae01057956a6ffde89a10dcd783fab19cb"
+  },
+  "entrypoint_sha256": "1998e3ae6d4948703257fcfbfac5373a3c60f60f58a8dcc4c656ff5062aa4fc5",
+  "queries": [
+    {
+      "query_id": "targeted_quantum_probabilistic_vae",
+      "topic_track": "scientific_representation",
+      "concept_group": "quantum_probabilistic_vae",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "(all:quantum AND (all:\"variational autoencoder\" OR all:\"variational autoencoders\") AND (all:probabilistic OR all:interpretable OR all:physical)) AND submittedDate:[199101010000 TO 202610262359]"
+    },
+    {
+      "query_id": "targeted_quantum_autoregressive_latent",
+      "topic_track": "scientific_representation",
+      "concept_group": "quantum_autoregressive_latent",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "(all:quantum AND all:autoregressive AND (all:latent OR all:representation OR all:autoencoder)) AND submittedDate:[199101010000 TO 202610262359]"
+    },
+    {
+      "query_id": "targeted_quantum_posterior_collapse",
+      "topic_track": "scientific_representation",
+      "concept_group": "quantum_posterior_collapse",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "(all:quantum AND (all:\"posterior collapse\" OR all:\"information preference\" OR all:\"latent collapse\")) AND submittedDate:[199101010000 TO 202610262359]"
+    },
+    {
+      "query_id": "targeted_quantum_snapshot_representations",
+      "topic_track": "scientific_representation",
+      "concept_group": "quantum_snapshot_representations",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "((all:\"quantum snapshots\" OR all:\"measurement snapshots\" OR all:\"classical shadows\") AND (all:latent OR all:representation OR all:autoencoder)) AND submittedDate:[199101010000 TO 202610262359]"
+    },
+    {
+      "query_id": "targeted_variational_lossy_autoencoders",
+      "topic_track": "scientific_representation",
+      "concept_group": "variational_lossy_autoencoders",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "(ti:\"variational lossy autoencoder\" OR all:\"variational lossy autoencoders\") AND submittedDate:[199101010000 TO 202610262359]"
+    },
+    {
+      "query_id": "targeted_pixelvae_local_context",
+      "topic_track": "scientific_representation",
+      "concept_group": "pixelvae_local_context",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "(all:PixelVAE OR (all:PixelCNN AND all:latent AND (all:\"receptive field\" OR all:local))) AND submittedDate:[199101010000 TO 202610262359]"
+    },
+    {
+      "query_id": "targeted_autoregressive_information_preference",
+      "topic_track": "scientific_representation",
+      "concept_group": "autoregressive_information_preference",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "(all:autoregressive AND (all:\"information preference\" OR all:\"posterior collapse\")) AND submittedDate:[199101010000 TO 202610262359]"
+    },
+    {
+      "query_id": "targeted_vae_decoder_context",
+      "topic_track": "scientific_representation",
+      "concept_group": "vae_decoder_context",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "((all:\"variational autoencoder\" OR all:VAE) AND (all:\"local decoder\" OR all:\"decoder context\" OR all:\"context size\" OR all:\"receptive field\")) AND submittedDate:[199101010000 TO 202610262359]"
+    },
+    {
+      "query_id": "targeted_latent_usage_probe",
+      "topic_track": "scientific_representation",
+      "concept_group": "latent_usage_probe",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "((all:\"variational autoencoder\" OR all:VAE) AND (all:\"latent information\" OR all:\"latent usage\" OR all:\"mutual information\") AND (all:decoder OR all:autoregressive)) AND submittedDate:[199101010000 TO 202610262359]"
+    },
+    {
+      "query_id": "targeted_physical_random_encoder_controls",
+      "topic_track": "scientific_representation",
+      "concept_group": "physical_random_encoder_controls",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "((all:physics OR all:quantum OR all:scientific OR all:molecular) AND (all:\"random encoder\" OR all:\"untrained network\" OR all:\"random features\") AND (all:probe OR all:interpretability OR all:representation)) AND submittedDate:[199101010000 TO 202610262359]"
+    }
+  ],
+  "scope": "New arXiv metadata run; top relevance results, not exhaustive. No full texts or model data.",
+  "offline_adapter_test": false,
+  "query_plan": "work/targeted-literature-20261026/queries.json",
+  "query_plan_sha256": "0a6ed1ef103ae0425ba315893b7fa7ca5ee3b37d7e33f5235730016f32abacac",
+  "query_plan_scope": "Targeted nearest-work search for quantum snapshot latent reliability and autoregressive decoder context. Includes classic VAE/local-decoder precedents from 1991 onward. arXiv top-relevance metadata only, at most 20 records per query; not an exhaustive novelty audit. No paper PDF, author dataset or weights download.",
+  "completed_at_utc": "2026-10-25T16:46:08.825174+00:00",
+  "exported_records": 0,
+  "unique_records": 0,
+  "source_failures": 2,
+  "failures": [
+    {
+      "query_id": "targeted_quantum_probabilistic_vae",
+      "mode": "hit_count"
+    },
+    {
+      "query_id": "targeted_quantum_autoregressive_latent",
+      "mode": "hit_count"
+    }
+  ],
+  "processed_queries": 2,
+  "stopped_after_two_source_failures": true,
+  "artifact_sha256": {
+    "deduplicated.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "queries.json": "0a6ed1ef103ae0425ba315893b7fa7ca5ee3b37d7e33f5235730016f32abacac",
+    "search_logs/hit_count_pilot.csv": "e1831150ed1b97019490f50f763bfc4d7d849ab670a5d1e5385206d9ef7709a2",
+    "search_logs/query_revision_log.csv": "6374c9e05354805b55f920828c307c5781b7841d9602a43a284429e4dfd10fd3",
+    "search_logs/search_log.csv": "c713888fba4cb374bdd9b97d74bc8abb1bd508a16f3f3713fbe4599f176d2319"
+  }
+}

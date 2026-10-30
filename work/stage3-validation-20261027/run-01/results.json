@@ -1,0 +1,471 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "created_at_utc": "2026-10-27T15:22:04.628518+00:00",
+  "purpose": "stage3_development_validation",
+  "scope": "Short optimizer and generation checks, not a performance comparison or multi-seed experiment",
+  "final_test_used": false,
+  "evaluation_labels_used_in_training": false,
+  "config": {
+    "steps_per_model": 8,
+    "batch_size": 64,
+    "learning_rate": 0.002,
+    "beta": 1.0,
+    "gradient_clip": 10.0,
+    "encoder_width": 32,
+    "decoder_width": 32,
+    "vae_latent_dim": 2,
+    "initialization_seed": 2026102701,
+    "batch_order_seed": 2026102702,
+    "posterior_seed": 2026102703,
+    "generation_seed": 2026102704,
+    "n": 8
+  },
+  "models": {
+    "factorized": {
+      "status": "complete",
+      "context": 0,
+      "latent_dim": 2,
+      "parameter_counts": {
+        "allocated": 4556,
+        "effective": 2508,
+        "encoder_allocated": 1476,
+        "encoder_effective": 1476,
+        "decoder_allocated": 3080,
+        "decoder_effective": 1032
+      },
+      "history": [
+        {
+          "step": 1,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.662846088409424,
+          "reconstruction_nll_nats_per_snapshot": 5.593573570251465,
+          "kl_rate_nats_per_snapshot": 0.06927233189344406,
+          "gradient_norm_before_clipping": 0.7338853478431702
+        },
+        {
+          "step": 2,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.604608535766602,
+          "reconstruction_nll_nats_per_snapshot": 5.548860549926758,
+          "kl_rate_nats_per_snapshot": 0.05574803054332733,
+          "gradient_norm_before_clipping": 0.6646460890769958
+        },
+        {
+          "step": 3,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.704702377319336,
+          "reconstruction_nll_nats_per_snapshot": 5.660046577453613,
+          "kl_rate_nats_per_snapshot": 0.04465585947036743,
+          "gradient_norm_before_clipping": 0.6838119626045227
+        },
+        {
+          "step": 4,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.639766693115234,
+          "reconstruction_nll_nats_per_snapshot": 5.602456092834473,
+          "kl_rate_nats_per_snapshot": 0.03731083124876022,
+          "gradient_norm_before_clipping": 0.7180898785591125
+        },
+        {
+          "step": 5,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.64646053314209,
+          "reconstruction_nll_nats_per_snapshot": 5.613480567932129,
+          "kl_rate_nats_per_snapshot": 0.03298008441925049,
+          "gradient_norm_before_clipping": 0.6187833547592163
+        },
+        {
+          "step": 6,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.551978588104248,
+          "reconstruction_nll_nats_per_snapshot": 5.515897750854492,
+          "kl_rate_nats_per_snapshot": 0.03608071058988571,
+          "gradient_norm_before_clipping": 0.59707111120224
+        },
+        {
+          "step": 7,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.552274227142334,
+          "reconstruction_nll_nats_per_snapshot": 5.514342784881592,
+          "kl_rate_nats_per_snapshot": 0.037931427359580994,
+          "gradient_norm_before_clipping": 0.5310076475143433
+        },
+        {
+          "step": 8,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.618986129760742,
+          "reconstruction_nll_nats_per_snapshot": 5.582015037536621,
+          "kl_rate_nats_per_snapshot": 0.036971207708120346,
+          "gradient_norm_before_clipping": 0.6076312065124512
+        }
+      ],
+      "checks": {
+        "conditional_normalization_absolute_errors": [
+          7.281584197961492e-09,
+          6.351609347711769e-08
+        ],
+        "generated_shape": [
+          128,
+          8
+        ],
+        "generation_repeat_equal": true,
+        "disabled_latent_max_logit_change": 0.0
+      },
+      "checkpoint_sha256": "530b0bcecd261b599e2857ee4a2fc657644bad4f75cce8f6439ce5afeae6489b",
+      "checkpoint_roundtrip_equal": true
+    },
+    "short_prefix": {
+      "status": "complete",
+      "context": 2,
+      "latent_dim": 2,
+      "parameter_counts": {
+        "allocated": 4556,
+        "effective": 2924,
+        "encoder_allocated": 1476,
+        "encoder_effective": 1476,
+        "decoder_allocated": 3080,
+        "decoder_effective": 1448
+      },
+      "history": [
+        {
+          "step": 1,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.879514217376709,
+          "reconstruction_nll_nats_per_snapshot": 5.81024169921875,
+          "kl_rate_nats_per_snapshot": 0.06927233189344406,
+          "gradient_norm_before_clipping": 1.1899449825286865
+        },
+        {
+          "step": 2,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.642629146575928,
+          "reconstruction_nll_nats_per_snapshot": 5.586320877075195,
+          "kl_rate_nats_per_snapshot": 0.056308284401893616,
+          "gradient_norm_before_clipping": 1.0306196212768555
+        },
+        {
+          "step": 3,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.795331954956055,
+          "reconstruction_nll_nats_per_snapshot": 5.749401092529297,
+          "kl_rate_nats_per_snapshot": 0.045930877327919006,
+          "gradient_norm_before_clipping": 0.9427723288536072
+        },
+        {
+          "step": 4,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.739449501037598,
+          "reconstruction_nll_nats_per_snapshot": 5.700636863708496,
+          "kl_rate_nats_per_snapshot": 0.03881276026368141,
+          "gradient_norm_before_clipping": 1.1751576662063599
+        },
+        {
+          "step": 5,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.757795333862305,
+          "reconstruction_nll_nats_per_snapshot": 5.723483562469482,
+          "kl_rate_nats_per_snapshot": 0.03431199491024017,
+          "gradient_norm_before_clipping": 1.012067198753357
+        },
+        {
+          "step": 6,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.769902229309082,
+          "reconstruction_nll_nats_per_snapshot": 5.731407165527344,
+          "kl_rate_nats_per_snapshot": 0.03849506378173828,
+          "gradient_norm_before_clipping": 1.107439637184143
+        },
+        {
+          "step": 7,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.64479398727417,
+          "reconstruction_nll_nats_per_snapshot": 5.604856967926025,
+          "kl_rate_nats_per_snapshot": 0.039937183260917664,
+          "gradient_norm_before_clipping": 0.9938451647758484
+        },
+        {
+          "step": 8,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.63815450668335,
+          "reconstruction_nll_nats_per_snapshot": 5.599470138549805,
+          "kl_rate_nats_per_snapshot": 0.03868444636464119,
+          "gradient_norm_before_clipping": 0.9757066965103149
+        }
+      ],
+      "checks": {
+        "conditional_normalization_absolute_errors": [
+          8.200253523816534e-08,
+          7.222970482788246e-08
+        ],
+        "generated_shape": [
+          128,
+          8
+        ],
+        "generation_repeat_equal": true,
+        "disabled_latent_max_logit_change": 0.0
+      },
+      "checkpoint_sha256": "413a37cdaa87622ef0bdbff51ef19d24fe4f2981f087631fdffbc11738864a0b",
+      "checkpoint_roundtrip_equal": true
+    },
+    "full_prefix": {
+      "status": "complete",
+      "context": 7,
+      "latent_dim": 2,
+      "parameter_counts": {
+        "allocated": 4556,
+        "effective": 3404,
+        "encoder_allocated": 1476,
+        "encoder_effective": 1476,
+        "decoder_allocated": 3080,
+        "decoder_effective": 1928
+      },
+      "history": [
+        {
+          "step": 1,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.986767292022705,
+          "reconstruction_nll_nats_per_snapshot": 5.917494773864746,
+          "kl_rate_nats_per_snapshot": 0.06927233189344406,
+          "gradient_norm_before_clipping": 1.2259060144424438
+        },
+        {
+          "step": 2,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.6312642097473145,
+          "reconstruction_nll_nats_per_snapshot": 5.575599670410156,
+          "kl_rate_nats_per_snapshot": 0.05566468462347984,
+          "gradient_norm_before_clipping": 1.0367109775543213
+        },
+        {
+          "step": 3,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.796896934509277,
+          "reconstruction_nll_nats_per_snapshot": 5.752126693725586,
+          "kl_rate_nats_per_snapshot": 0.04477016627788544,
+          "gradient_norm_before_clipping": 0.9148002862930298
+        },
+        {
+          "step": 4,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.804530143737793,
+          "reconstruction_nll_nats_per_snapshot": 5.767704963684082,
+          "kl_rate_nats_per_snapshot": 0.036824941635131836,
+          "gradient_norm_before_clipping": 1.249985933303833
+        },
+        {
+          "step": 5,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.830934047698975,
+          "reconstruction_nll_nats_per_snapshot": 5.7987236976623535,
+          "kl_rate_nats_per_snapshot": 0.0322105810046196,
+          "gradient_norm_before_clipping": 1.1393638849258423
+        },
+        {
+          "step": 6,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.800097942352295,
+          "reconstruction_nll_nats_per_snapshot": 5.765285491943359,
+          "kl_rate_nats_per_snapshot": 0.03481239452958107,
+          "gradient_norm_before_clipping": 1.0722297430038452
+        },
+        {
+          "step": 7,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.674990653991699,
+          "reconstruction_nll_nats_per_snapshot": 5.6398420333862305,
+          "kl_rate_nats_per_snapshot": 0.03514877334237099,
+          "gradient_norm_before_clipping": 1.0462355613708496
+        },
+        {
+          "step": 8,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.534587383270264,
+          "reconstruction_nll_nats_per_snapshot": 5.501668930053711,
+          "kl_rate_nats_per_snapshot": 0.03291858732700348,
+          "gradient_norm_before_clipping": 0.9906498789787292
+        }
+      ],
+      "checks": {
+        "conditional_normalization_absolute_errors": [
+          5.322946758483567e-08,
+          6.46984334867935e-09
+        ],
+        "generated_shape": [
+          128,
+          8
+        ],
+        "generation_repeat_equal": true,
+        "disabled_latent_max_logit_change": 0.0
+      },
+      "checkpoint_sha256": "9481cbd713a28ad23d7d6edb131d189c2d096ce08df3eb5c0be9554c3cabead1",
+      "checkpoint_roundtrip_equal": true
+    },
+    "no_latent_ar": {
+      "status": "complete",
+      "context": 7,
+      "latent_dim": 0,
+      "parameter_counts": {
+        "allocated": 2568,
+        "effective": 1416,
+        "encoder_allocated": 0,
+        "encoder_effective": 0,
+        "decoder_allocated": 2568,
+        "decoder_effective": 1416
+      },
+      "history": [
+        {
+          "step": 1,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.7815842628479,
+          "reconstruction_nll_nats_per_snapshot": 5.7815842628479,
+          "kl_rate_nats_per_snapshot": 0.0,
+          "gradient_norm_before_clipping": 1.175514817237854
+        },
+        {
+          "step": 2,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.8298516273498535,
+          "reconstruction_nll_nats_per_snapshot": 5.8298516273498535,
+          "kl_rate_nats_per_snapshot": 0.0,
+          "gradient_norm_before_clipping": 1.1851603984832764
+        },
+        {
+          "step": 3,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.729679107666016,
+          "reconstruction_nll_nats_per_snapshot": 5.729679107666016,
+          "kl_rate_nats_per_snapshot": 0.0,
+          "gradient_norm_before_clipping": 0.9577493667602539
+        },
+        {
+          "step": 4,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.768786430358887,
+          "reconstruction_nll_nats_per_snapshot": 5.768786430358887,
+          "kl_rate_nats_per_snapshot": 0.0,
+          "gradient_norm_before_clipping": 1.3804404735565186
+        },
+        {
+          "step": 5,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.813414573669434,
+          "reconstruction_nll_nats_per_snapshot": 5.813414573669434,
+          "kl_rate_nats_per_snapshot": 0.0,
+          "gradient_norm_before_clipping": 1.1260628700256348
+        },
+        {
+          "step": 6,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.769113540649414,
+          "reconstruction_nll_nats_per_snapshot": 5.769113540649414,
+          "kl_rate_nats_per_snapshot": 0.0,
+          "gradient_norm_before_clipping": 1.150373935699463
+        },
+        {
+          "step": 7,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.904973983764648,
+          "reconstruction_nll_nats_per_snapshot": 5.904973983764648,
+          "kl_rate_nats_per_snapshot": 0.0,
+          "gradient_norm_before_clipping": 1.2339789867401123
+        },
+        {
+          "step": 8,
+          "batch_samples": 64,
+          "beta": 1.0,
+          "loss_nats_per_snapshot": 5.5381999015808105,
+          "reconstruction_nll_nats_per_snapshot": 5.5381999015808105,
+          "kl_rate_nats_per_snapshot": 0.0,
+          "gradient_norm_before_clipping": 1.0939472913742065
+        }
+      ],
+      "checks": {
+        "conditional_normalization_absolute_errors": [
+          2.2838397865643714e-09
+        ],
+        "generated_shape": [
+          128,
+          8
+        ],
+        "generation_repeat_equal": true,
+        "disabled_latent_max_logit_change": 0.0
+      },
+      "checkpoint_sha256": "a0505d3b80c7866fcf99fc111b1615c800a7ff5f8f5e7f7770e320d1b9036311",
+      "checkpoint_roundtrip_equal": true
+    }
+  },
+  "data": {
+    "dataset_id": "bc41b597b81d72f8141b3ad05fb2a98e7da1cbf7806e0c8444416cb5a569aff3",
+    "purpose": "development_only",
+    "manifest_sha256": "8c10671746b993e68001520c63f0c71663e7c9839d5f82798eac3271f0835c43",
+    "arrays_sha256": "1864f8f2b81937e3aa53a2ab69c9e64bffdb6e6e1b41ff11c4b8a5793caad698",
+    "samples_shape": [
+      9,
+      256,
+      8
+    ],
+    "training_point_ids": [
+      "qpoint-v1-a7636814a9753b61e2906ec4c529d7628315378dfcb4a2833986718dc5cecab0",
+      "qpoint-v1-3cccc65c179314413a54369f95cf55e3c4e305cf64427e94f81d68a2e819add4",
+      "qpoint-v1-f06e35d0e4b5b82e3869608a560cfe5ebbcf12a8e1220421864527b0924e9a9a",
+      "qpoint-v1-c07b40b9533403656632e4ad68abf05f2d008ec3b08c98a16500173c6f6407b2",
+      "qpoint-v1-9bd3298d403203662c2c97fa79a1c751bd300b9220c82dcbbf83172425fbac84"
+    ],
+    "training_snapshots": 1280,
+    "model_input_fields": [
+      "samples"
+    ]
+  },
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.2",
+    "torch": "2.13.0",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "executable": "/Users/shaokang/workplace/quantum-latent-reliability/.venv/bin/python",
+    "device": "cpu",
+    "threads": 1,
+    "deterministic_algorithms": true
+  },
+  "source_sha256": {
+    "quantum_latent/models.py": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a",
+    "quantum_latent/training.py": "68290004cc356f46eae3b994681ffada87b00a5f6f0bcf947121794fbbb2fa00",
+    "tools/check_stage3.py": "25e15f97031b73a43425653a43b5df66eef6a02a618f47d8aafc7c2f1ed6da3f",
+    "tools/build_development_data.py": "c408d1228113c7ba52361fd8f392bd7d9a85fe2201e1ff3c1623edf6d1a4a5f7",
+    "quantum_latent/data.py": "b4e90ce68a5bc074b090ebaa35090eb9e8ca2dcc38649c2c02c88c1b3fc2a289",
+    "quantum_latent/physics.py": "639b5aaf2ed0c32b478868cd47435aca35a42e18d89bc3588be106eebc6c0e2f"
+  },
+  "wall_seconds": 0.6520405830233358,
+  "completed_development_model_runs": 4
+}

@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-10-26",
+  "source_repo": "https://github.com/AI4QC/SFMSafeLens.git",
+  "source_revision": "2282927c2479e4d98fe120c0b6dd78997a1c7f4a",
+  "license": "MIT",
+  "copyright": "2026 AI4PhysSci Lab @ HKUST",
+  "scope": "Unmodified metadata-discovery import closure, including the CLI recorded in historical source hashes. No LLM extraction or paid API calls performed.",
+  "files": {
+    "src/sfmsafelens_literature/__init__.py": {
+      "source_path": "packages/literature-mining/src/sfmsafelens_literature/__init__.py",
+      "sha256": "0fcf985a5bc72bf76c46b9ca9c7b1713f992520a961daf0e23c10dc05a665e76",
+      "modified": false
+    },
+    "src/sfmsafelens_literature/_runtime.py": {
+      "source_path": "packages/literature-mining/src/sfmsafelens_literature/_runtime.py",
+      "sha256": "8fd9f97e7a3af17f392427bf275bc7469d46034772e91988384afe296e9ebc23",
+      "modified": false
+    },
+    "src/sfmsafelens_literature/discovery/__init__.py": {
+      "source_path": "packages/literature-mining/src/sfmsafelens_literature/discovery/__init__.py",
+      "sha256": "2f33094f95e1466bac0b0bfdba02ebf62c96912161e1ce046f0d566b8bc44486",
+      "modified": false
+    },
+    "src/sfmsafelens_literature/discovery/cli.py": {
+      "source_path": "packages/literature-mining/src/sfmsafelens_literature/discovery/cli.py",
+      "sha256": "d6a18f4788ff2bf1fec4d5862d50369a8042f2377b9fa3393629b6c8ed276d57",
+      "modified": false
+    },
+    "src/sfmsafelens_literature/discovery/io.py": {
+      "source_path": "packages/literature-mining/src/sfmsafelens_literature/discovery/io.py",
+      "sha256": "8f333e343145659f8be892e9cd7397be3f2e1bfc9c338634be45f3c8da6153a3",
+      "modified": false
+    },
+    "src/sfmsafelens_literature/discovery/models.py": {
+      "source_path": "packages/literature-mining/src/sfmsafelens_literature/discovery/models.py",
+      "sha256": "9b4403573499bc992e1e4a38997cafa98a794ea9dea2c79d219228ff3ccc4127",
+      "modified": false
+    },
+    "src/sfmsafelens_literature/discovery/network.py": {
+      "source_path": "packages/literature-mining/src/sfmsafelens_literature/discovery/network.py",
+      "sha256": "72ef2237957a579dc1d0ad2027e27ea8fb801dbd20cd731458e2b9aed925ad2c",
+      "modified": false
+    },
+    "src/sfmsafelens_literature/discovery/runner.py": {
+      "source_path": "packages/literature-mining/src/sfmsafelens_literature/discovery/runner.py",
+      "sha256": "5f60cfe2508d6d033d613b080411591fa4e88e1f8543f56fbc23e8113d3f2ebe",
+      "modified": false
+    },
+    "src/sfmsafelens_literature/query_builder.py": {
+      "source_path": "packages/literature-mining/src/sfmsafelens_literature/query_builder.py",
+      "sha256": "3bf83e75736ba48bc94670f20a2561232c500ffeb2af0b31d84cd70b72c7c721",
+      "modified": false
+    },
+    "src/sfmsafelens_literature/sources/__init__.py": {
+      "source_path": "packages/literature-mining/src/sfmsafelens_literature/sources/__init__.py",
+      "sha256": "2cd239ec9b6bc3751904de52ee7eae443b5156e7006c90ccc3f4a574be36ee59",
+      "modified": false
+    },
+    "src/sfmsafelens_literature/sources/arxiv.py": {
+      "source_path": "packages/literature-mining/src/sfmsafelens_literature/sources/arxiv.py",
+      "sha256": "3a4dff513ca9a7b485d459e81a85bca31dbc54c419a723a8ff0ddac30060057a",
+      "modified": false
+    },
+    "src/sfmsafelens_literature/sources/common.py": {
+      "source_path": "packages/literature-mining/src/sfmsafelens_literature/sources/common.py",
+      "sha256": "06638f2cf1b3639016de4ffb5f8c47d1b02d8413e0ced43b555c380058afce69",
+      "modified": false
+    },
+    "src/sfmsafelens_literature/sources/crossref.py": {
+      "source_path": "packages/literature-mining/src/sfmsafelens_literature/sources/crossref.py",
+      "sha256": "653b3b94bb86035474c041cabbca36f096a80475ff0d2d35118b8df45a3537ef",
+      "modified": false
+    },
+    "src/sfmsafelens_literature/sources/csv_import.py": {
+      "source_path": "packages/literature-mining/src/sfmsafelens_literature/sources/csv_import.py",
+      "sha256": "d9dc9770e38f20da6355a562e9a64e8c69d37d91ec776c350b1a0b2df6eb3008",
+      "modified": false
+    },
+    "src/sfmsafelens_literature/sources/openalex.py": {
+      "source_path": "packages/literature-mining/src/sfmsafelens_literature/sources/openalex.py",
+      "sha256": "9b1d3aeb9019910878b50fd63c9c9d90df1290f2de7640b713157016107e5635",
+      "modified": false
+    },
+    "LICENSE": {
+      "source_path": "LICENSE",
+      "sha256": "667f3d90a6f011e8b8aa784005ef09ae01057956a6ffde89a10dcd783fab19cb",
+      "modified": false
+    }
+  },
+  "archive_sha256": {
+    "work/topic-a-feasibility-20261025/arxiv-focused/deduplicated.jsonl": "367d16fc5f908f60ac067b25997eaac7e5b579b465e2c5bca680ce13e12b953a",
+    "work/topic-a-feasibility-20261025/arxiv-focused/manifest.json": "b8417b909dfb7ebb5407e909de5740566465d339c0f456dd254015e9c1553950",
+    "work/topic-a-feasibility-20261025/arxiv-focused/raw/scientific_representation/arxiv/survey-discovery__survey_quantum_collapse.jsonl": "efb5bc28147c1e4bb6dfd3697ef84229d50b697d7ecd2fcefda67a47b3e33c18",
+    "work/topic-a-feasibility-20261025/arxiv-focused/raw/scientific_representation/arxiv/survey-discovery__survey_quantum_vae.jsonl": "8cb7eb3c2ae2ae50a1fb97e655b1f84983f881c65e0a1de786279aa476c5fd18",
+    "work/topic-a-feasibility-20261025/arxiv-focused/raw/scientific_representation/arxiv/survey-discovery__survey_snapshot_representation.jsonl": "dd66b9d64124564aa26bfd4b84ceeaac911355db4dac264f030a397ea1152d77",
+    "work/topic-a-feasibility-20261025/arxiv-focused/search_logs/hit_count_pilot.csv": "3406c547fe3902a60a77ff5a6d652c0588bda64904fc167ae9738564500b0896",
+    "work/topic-a-feasibility-20261025/arxiv-focused/search_logs/query_revision_log.csv": "6374c9e05354805b55f920828c307c5781b7841d9602a43a284429e4dfd10fd3",
+    "work/topic-a-feasibility-20261025/arxiv-focused/search_logs/search_log.csv": "6ece464caa5bfb8170701779f088594398d55a9b5e1ab21d22ba51571511bb5c",
+    "work/topic-a-feasibility-20261025/focused_discovery.py": "a777e644ad2ee625a3ef3b99890f0f6f3e207c9de58aa557f10e7458a60bde2f",
+    "work/topic-survey-20261025/arxiv-run-01/deduplicated.jsonl": "8fd07270f68b06ebbef77563af9ad98236f98dba8c95e654fa3e254c5d4c6190",
+    "work/topic-survey-20261025/arxiv-run-01/manifest.json": "26ef852e864b81bc8c407662614d765e3866337b5f2e219d49492b0e99324f93",
+    "work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_concepts.jsonl": "75d4b29a348c240f92dca8d751f29c36b68d51eabcb5543b80aab534856bb759",
+    "work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_control.jsonl": "1327bb34864b253cb6340f98b74de20ecd11e71c8637737164c8af408ba7aaed",
+    "work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_dynamics.jsonl": "8c974faaac51b529fb27a99dd26be4a428d56c0dc1ce39741a702bbf98bcf554",
+    "work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_explanations.jsonl": "9f0d98c5ea2ae052a7e70f28ab04ac421e74ce38086a8e4dcc24fa433b257e4f",
+    "work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_graph_language.jsonl": "7200af3c0bcf56a2aeeabc85d6d79de66fe96e2aaec6427edf6db0c5b105c481",
+    "work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_latent_physics.jsonl": "dbafbfc04847e446734156e39127134f4c98699810a51ee88d3f74ab9e86e90e",
+    "work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_phases.jsonl": "680b39a72c95988c75e0efe6ce801376a65e46615908f6aeccf01482d702df0d",
+    "work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_states.jsonl": "171ba869141f95e00612094d68581c16a5359f9d78a975a4c0754c0469fdf0ef",
+    "work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_tomography.jsonl": "c7d3cb0eb57f9937b19c6553a6acaa8fc82c77be2a05cb2bb416de85336771a4",
+    "work/topic-survey-20261025/arxiv-run-01/search_logs/hit_count_pilot.csv": "ecd08b46d2d5a83b2e096f3289ec26e467b598736d2bc51e8eeb65adc2d1e027",
+    "work/topic-survey-20261025/arxiv-run-01/search_logs/query_revision_log.csv": "6374c9e05354805b55f920828c307c5781b7841d9602a43a284429e4dfd10fd3",
+    "work/topic-survey-20261025/arxiv-run-01/search_logs/search_log.csv": "3c74652454a985e80adc74d848f48ffc47f734db0bd6c99b7cb801134159a830",
+    "work/topic-survey-20261025/arxiv-run-02/deduplicated.jsonl": "d9733c02d35cbc7b2a555c17b943b39e5434859410e303a3bd79e86ca856aaa1",
+    "work/topic-survey-20261025/arxiv-run-02/manifest.json": "3a1c3bf54d432691e34be3617bcbdb05862364c4602d52db1fa4db32696353cd",
+    "work/topic-survey-20261025/arxiv-run-02/raw/scientific_representation/arxiv/survey-discovery__survey_physical_latents_precise.jsonl": "2b9434a3a0bb4cb05b5bdaec03966641cd8a432399851cdb15bdc6a9f1b5c9fe",
+    "work/topic-survey-20261025/arxiv-run-02/raw/scientific_representation/arxiv/survey-discovery__survey_physics_discovery_precise.jsonl": "5fa15375700c52ffdd48d3082990ebab1fdae8225e400cb55ed8ff0e87122a56",
+    "work/topic-survey-20261025/arxiv-run-02/raw/scientific_representation/arxiv/survey-discovery__survey_state_models_precise.jsonl": "6345681a73d4a847a2017be2f1e6a7d61cc97633e52fadc4025958b50bd25f81",
+    "work/topic-survey-20261025/arxiv-run-02/raw/scientific_representation/arxiv/survey-discovery__survey_tomography_precise.jsonl": "2f44ae14f08fa0dd032eb12df384eefacfadf6d7b99dab9c2c9205829297b78d",
+    "work/topic-survey-20261025/arxiv-run-02/search_logs/hit_count_pilot.csv": "5f8d985e4c36de18c696c6ce6aa3e1948f1fd591b3154bd131f191de97160aef",
+    "work/topic-survey-20261025/arxiv-run-02/search_logs/query_revision_log.csv": "6374c9e05354805b55f920828c307c5781b7841d9602a43a284429e4dfd10fd3",
+    "work/topic-survey-20261025/arxiv-run-02/search_logs/search_log.csv": "0c7305b2eb685b50a99f58915021bba2195265f856de3ed970f83d965ac1c9c3",
+    "work/topic-survey-20261025/audit.json": "9d9d3c2cca327925ca7c7369d335c008b3d13eecd402ba12dfd60385a95a6e35",
+    "work/topic-survey-20261025/audit_survey.py": "c97ac5d9d5af0b20865869b9ddbeb22318cb33152fd27a5dac3e8918daf18d49",
+    "work/topic-survey-20261025/combined_metadata.jsonl": "e25e60828f24fb14d1ae2664c15aedbd5dfb1086850bd5d8300b34745ec269e6",
+    "work/topic-survey-20261025/mine_literature.py": "58535acca2208da158849133e08c85b41f0e03ad991e225426a43f01bdb0c3c3",
+    "work/topic-survey-20261025/refine_literature.py": "0edcf397fa6bfb190c30b2194243d0ed69eb7a253c4bfa7bedeca5cde29efc34"
+  }
+}

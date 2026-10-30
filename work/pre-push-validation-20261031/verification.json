@@ -1,0 +1,108 @@
+{
+  "date": "2026-10-31",
+  "timezone": "Asia/Singapore",
+  "purpose": "Fresh checks before user-authorized publication of stage 2/3 development work and stage 4 reviewed design",
+  "status": "passed",
+  "python_version": "3.12.13",
+  "base_commit": "de0cf2d0eee164c2f7e784dc94455c6c14e2286d",
+  "commands": [
+    {
+      "command": ".venv/bin/python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "tests_passed": 67,
+      "log": "unit-tests.log"
+    },
+    {
+      "command": ".venv/bin/python -m unittest discover -s work/topic-a-pilot-20261025 -p test_pilot.py -v",
+      "exit_code": 0,
+      "tests_passed": 5,
+      "log": "pilot-tests.log"
+    },
+    {
+      "command": ".venv/bin/python tools/literature_discovery.py --verify-archive",
+      "exit_code": 0,
+      "archive_files_checked": 37,
+      "log": "archive-check.json"
+    },
+    {
+      "command": "uv pip check --python .venv/bin/python",
+      "exit_code": 0,
+      "packages_checked": 11,
+      "log": "environment-check.log"
+    }
+  ],
+  "text_and_syntax_checks": {
+    "utf8": 120,
+    "python_syntax": 37,
+    "json": 20,
+    "jsonl_records": 800
+  },
+  "stage4_source_hashes_match": true,
+  "source_sha256": {
+    "quantum_latent/__init__.py": "88afeeec70ac493429a40236e6ed05ee664ab156626de79c1c34539272768449",
+    "quantum_latent/data.py": "b4e90ce68a5bc074b090ebaa35090eb9e8ca2dcc38649c2c02c88c1b3fc2a289",
+    "quantum_latent/models.py": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a",
+    "quantum_latent/physics.py": "26ae8e2dc4a6d0af5592ef64e873dff4355319467c65bf8a2631c4857dc69236",
+    "quantum_latent/training.py": "68290004cc356f46eae3b994681ffada87b00a5f6f0bcf947121794fbbb2fa00",
+    "tests/test_data_artifacts.py": "196c01026315015048f5fe7d0aaeb24b1025601ab20ddf4933845a23e0b5e75a",
+    "tests/test_literature_discovery.py": "c4596c77ea0080f2cf292abfa90d11ad3fc024b97d6ff00cdae29fcb7b4bd7f6",
+    "tests/test_models.py": "74b93a19032206cf372e7e4605929dfc5a7972f83b0955b51c0cc0b3f5439fdb",
+    "tests/test_physics_data.py": "c589701349853bef5ce487c569a445948e1621698fd3de7d9f005d344c98a445",
+    "tests/test_training.py": "372ee0d6013611e165aafc92ef7efab7dfb425b9ad4330e8f5dc6c7986d395cd",
+    "tools/build_development_data.py": "c408d1228113c7ba52361fd8f392bd7d9a85fe2201e1ff3c1623edf6d1a4a5f7",
+    "tools/check_stage3.py": "25e15f97031b73a43425653a43b5df66eef6a02a618f47d8aafc7c2f1ed6da3f",
+    "tools/literature_discovery.py": "1998e3ae6d4948703257fcfbfac5373a3c60f60f58a8dcc4c656ff5062aa4fc5",
+    "vendor/sfm-discovery/src/sfmsafelens_literature/__init__.py": "0fcf985a5bc72bf76c46b9ca9c7b1713f992520a961daf0e23c10dc05a665e76",
+    "vendor/sfm-discovery/src/sfmsafelens_literature/_runtime.py": "8fd9f97e7a3af17f392427bf275bc7469d46034772e91988384afe296e9ebc23",
+    "vendor/sfm-discovery/src/sfmsafelens_literature/discovery/__init__.py": "2f33094f95e1466bac0b0bfdba02ebf62c96912161e1ce046f0d566b8bc44486",
+    "vendor/sfm-discovery/src/sfmsafelens_literature/discovery/cli.py": "d6a18f4788ff2bf1fec4d5862d50369a8042f2377b9fa3393629b6c8ed276d57",
+    "vendor/sfm-discovery/src/sfmsafelens_literature/discovery/io.py": "8f333e343145659f8be892e9cd7397be3f2e1bfc9c338634be45f3c8da6153a3",
+    "vendor/sfm-discovery/src/sfmsafelens_literature/discovery/models.py": "9b4403573499bc992e1e4a38997cafa98a794ea9dea2c79d219228ff3ccc4127",
+    "vendor/sfm-discovery/src/sfmsafelens_literature/discovery/network.py": "72ef2237957a579dc1d0ad2027e27ea8fb801dbd20cd731458e2b9aed925ad2c",
+    "vendor/sfm-discovery/src/sfmsafelens_literature/discovery/runner.py": "5f60cfe2508d6d033d613b080411591fa4e88e1f8543f56fbc23e8113d3f2ebe",
+    "vendor/sfm-discovery/src/sfmsafelens_literature/query_builder.py": "3bf83e75736ba48bc94670f20a2561232c500ffeb2af0b31d84cd70b72c7c721",
+    "vendor/sfm-discovery/src/sfmsafelens_literature/sources/__init__.py": "2cd239ec9b6bc3751904de52ee7eae443b5156e7006c90ccc3f4a574be36ee59",
+    "vendor/sfm-discovery/src/sfmsafelens_literature/sources/arxiv.py": "3a4dff513ca9a7b485d459e81a85bca31dbc54c419a723a8ff0ddac30060057a",
+    "vendor/sfm-discovery/src/sfmsafelens_literature/sources/common.py": "06638f2cf1b3639016de4ffb5f8c47d1b02d8413e0ced43b555c380058afce69",
+    "vendor/sfm-discovery/src/sfmsafelens_literature/sources/crossref.py": "653b3b94bb86035474c041cabbca36f096a80475ff0d2d35118b8df45a3537ef",
+    "vendor/sfm-discovery/src/sfmsafelens_literature/sources/csv_import.py": "d9dc9770e38f20da6355a562e9a64e8c69d37d91ec776c350b1a0b2df6eb3008",
+    "vendor/sfm-discovery/src/sfmsafelens_literature/sources/openalex.py": "9b1d3aeb9019910878b50fd63c9c9d90df1290f2de7640b713157016107e5635",
+    "work/topic-a-feasibility-20261025/focused_discovery.py": "a777e644ad2ee625a3ef3b99890f0f6f3e207c9de58aa557f10e7458a60bde2f",
+    "work/topic-a-feasibility-20261025/inspect_sources.py": "7a14e3fae7d9a16fc8ae3e66d4f62dd25203b40e20d72aa28688a95b09c1e730",
+    "work/topic-a-feasibility-20261025/numerical_preflight.py": "466ebc0fbf4ab243b956d2f577ee3f07b2e0030a85689e9e025f59b9925d9d03",
+    "work/topic-a-pilot-20261025/audit_pilot.py": "13801d341e2f015e7b4120129303c5c227a833b4d660d9b217a692615e7467d6",
+    "work/topic-a-pilot-20261025/pilot.py": "dc2812fac4a1e07e37b16aed78138ec8a924119cc77028ef0b35788238623132",
+    "work/topic-a-pilot-20261025/test_pilot.py": "d09748f104deb1b4607656e068f9a544b0baf7a0507e2a48e23f742aa8644302",
+    "work/topic-survey-20261025/audit_survey.py": "c97ac5d9d5af0b20865869b9ddbeb22318cb33152fd27a5dac3e8918daf18d49",
+    "work/topic-survey-20261025/mine_literature.py": "58535acca2208da158849133e08c85b41f0e03ad991e225426a43f01bdb0c3c3",
+    "work/topic-survey-20261025/refine_literature.py": "0edcf397fa6bfb190c30b2194243d0ed69eb7a253c4bfa7bedeca5cde29efc34"
+  },
+  "evidence_sha256": {
+    "unit-tests.log": "5287235cd8257757be252d53a786b9f51777e55495633c9b48469396b0824c5a",
+    "pilot-tests.log": "df9f98743288e9f82a2aacf51a005c9ee82472d3e2b0a40e07c5c404d0079291",
+    "archive-check.json": "73c1fde6f6cfdb4ec70e1737f4399d0d20218f4b8eb64d3450b29f43f407891c",
+    "environment-check.log": "5a0e0348f95aab2a232089078aeb00758c6c8e25ba023f37ad32a89c4afad84a"
+  },
+  "boundaries": {
+    "tests_include_temporary_synthetic_data_and_short_optimizer_steps": true,
+    "stage3_four_model_eight_step_entrypoint_rerun": false,
+    "new_formal_training_runs": 0,
+    "final_test_used": false,
+    "protocol_frozen": false,
+    "coursework_submitted": false,
+    "push_status": "Check Git commit and remote ref; this is a pre-push record."
+  },
+  "publication_cleanup": {
+    "files": [
+      "quantum_latent/__init__.py",
+      "quantum_latent/physics.py"
+    ],
+    "change": "Removed one redundant trailing blank line per file; AST unchanged; 67+5 tests rerun afterwards. Historical records preserved."
+  },
+  "checks_before_commit": {
+    "explicit_file_allowlist": true,
+    "no_binary_data_weights_environments_or_submission_packages": true,
+    "stage4_design_approved_protocol_unfrozen": true,
+    "note": "Common credential-pattern scan found no matches; not a proof of absence."
+  }
+}

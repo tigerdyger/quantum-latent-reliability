@@ -1,0 +1,168 @@
+{
+  "started_at_utc": "2026-10-25T11:39:58.411750+00:00",
+  "cutoff_date": "2026-10-25",
+  "limit_per_query": 20,
+  "source_repo": "/Users/shaokang/workplace/AI4QC/SFMSafeLens",
+  "source_revision": "2282927c2479e4d98fe120c0b6dd78997a1c7f4a",
+  "source_git_status": "",
+  "source_sha256": {
+    "packages/literature-mining/src/sfmsafelens_literature/discovery/__init__.py": "2f33094f95e1466bac0b0bfdba02ebf62c96912161e1ce046f0d566b8bc44486",
+    "packages/literature-mining/src/sfmsafelens_literature/discovery/cli.py": "d6a18f4788ff2bf1fec4d5862d50369a8042f2377b9fa3393629b6c8ed276d57",
+    "packages/literature-mining/src/sfmsafelens_literature/discovery/io.py": "8f333e343145659f8be892e9cd7397be3f2e1bfc9c338634be45f3c8da6153a3",
+    "packages/literature-mining/src/sfmsafelens_literature/discovery/models.py": "9b4403573499bc992e1e4a38997cafa98a794ea9dea2c79d219228ff3ccc4127",
+    "packages/literature-mining/src/sfmsafelens_literature/discovery/network.py": "72ef2237957a579dc1d0ad2027e27ea8fb801dbd20cd731458e2b9aed925ad2c",
+    "packages/literature-mining/src/sfmsafelens_literature/discovery/runner.py": "5f60cfe2508d6d033d613b080411591fa4e88e1f8543f56fbc23e8113d3f2ebe"
+  },
+  "script_sha256": "58535acca2208da158849133e08c85b41f0e03ad991e225426a43f01bdb0c3c3",
+  "queries": [
+    {
+      "query_id": "survey_states",
+      "topic_track": "scientific_representation",
+      "concept_group": "states",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "(all:\"neural quantum\" AND (all:ground OR all:excited OR all:wavefunction)) AND submittedDate:[202301010000 TO 202610252359]"
+    },
+    {
+      "query_id": "survey_dynamics",
+      "topic_track": "scientific_representation",
+      "concept_group": "dynamics",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "((all:\"neural operator\" OR all:\"neural network\") AND all:quantum AND all:dynamics) AND submittedDate:[202301010000 TO 202610252359]"
+    },
+    {
+      "query_id": "survey_tomography",
+      "topic_track": "scientific_representation",
+      "concept_group": "tomography",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "((all:\"neural network\" OR all:\"deep learning\") AND (all:tomography OR all:\"Hamiltonian learning\")) AND submittedDate:[202301010000 TO 202610252359]"
+    },
+    {
+      "query_id": "survey_phases",
+      "topic_track": "scientific_representation",
+      "concept_group": "phases",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "((all:\"neural network\" OR all:\"deep learning\") AND all:quantum AND (all:phase OR all:critical)) AND submittedDate:[202301010000 TO 202610252359]"
+    },
+    {
+      "query_id": "survey_control",
+      "topic_track": "scientific_representation",
+      "concept_group": "control",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "((all:\"reinforcement learning\" OR all:\"neural network\") AND all:\"quantum control\") AND submittedDate:[202301010000 TO 202610252359]"
+    },
+    {
+      "query_id": "survey_latent_physics",
+      "topic_track": "scientific_representation",
+      "concept_group": "latent_physics",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "((all:latent OR all:autoencoder) AND all:quantum AND (all:interpretable OR all:dynamics)) AND submittedDate:[202301010000 TO 202610252359]"
+    },
+    {
+      "query_id": "survey_graph_language",
+      "topic_track": "scientific_representation",
+      "concept_group": "graph_language",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "((all:molecular OR all:chemical) AND (all:\"graph language\" OR all:\"graph-language\" OR all:\"molecule-text\")) AND submittedDate:[202301010000 TO 202610252359]"
+    },
+    {
+      "query_id": "survey_concepts",
+      "topic_track": "scientific_representation",
+      "concept_group": "concepts",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "((all:molecular OR all:physics OR all:scientific) AND (all:\"concept bottleneck\" OR all:\"concept alignment\" OR all:\"latent representations\")) AND submittedDate:[202301010000 TO 202610252359]"
+    },
+    {
+      "query_id": "survey_explanations",
+      "topic_track": "scientific_representation",
+      "concept_group": "explanations",
+      "query_family": "representation",
+      "query_variant": "broad",
+      "query_purpose": "broad_discovery",
+      "platform": "arxiv",
+      "query_semantics": "boolean",
+      "expected_entities": [
+        "paper",
+        "representation"
+      ],
+      "safety_level": "non_operational",
+      "query_string": "((all:molecular OR all:chemical) AND (all:faithful OR all:counterfactual) AND (all:explanation OR all:interpretability)) AND submittedDate:[202301010000 TO 202610252359]"
+    }
+  ],
+  "scope": "Metadata only; no LLM calls, no paid API, no PDF or model download; top relevance results, not exhaustive.",
+  "completed_at_utc": "2026-10-25T11:41:06.838248+00:00",
+  "exported_records": 180,
+  "unique_records": 178,
+  "source_failures": 0
+}
