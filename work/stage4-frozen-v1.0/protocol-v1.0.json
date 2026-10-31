@@ -1,0 +1,859 @@
+{
+  "schema_kind": "stage4_protocol_review_draft",
+  "version": "1.0",
+  "status": "frozen_before_main_experiments",
+  "created_date": "2026-10-29",
+  "reviewed_date": "2026-10-31",
+  "timezone": "Asia/Singapore",
+  "scope": "N=8 Z-basis NNN-TFIM; course delivery; no new architecture, final test not generated",
+  "physics": {
+    "n": 8,
+    "j1": -1.0,
+    "boundary": "periodic",
+    "basis": "Z",
+    "bit0_spin": 1,
+    "site0": "least_significant_bit",
+    "energy_unit": "abs(J1)",
+    "gap_reject_at_or_below": 1e-08
+  },
+  "data": {
+    "development": {
+      "points": [
+        {
+          "j2": 0.0,
+          "h": 0.6
+        },
+        {
+          "j2": 0.0,
+          "h": 0.7666666666666666
+        },
+        {
+          "j2": 0.0,
+          "h": 0.9333333333333333
+        },
+        {
+          "j2": 0.0,
+          "h": 1.1
+        },
+        {
+          "j2": 0.0,
+          "h": 1.2666666666666666
+        },
+        {
+          "j2": 0.0,
+          "h": 1.4333333333333331
+        },
+        {
+          "j2": 0.0,
+          "h": 1.6
+        },
+        {
+          "j2": 0.13333333333333333,
+          "h": 0.6
+        },
+        {
+          "j2": 0.13333333333333333,
+          "h": 0.7666666666666666
+        },
+        {
+          "j2": 0.13333333333333333,
+          "h": 0.9333333333333333
+        },
+        {
+          "j2": 0.13333333333333333,
+          "h": 1.1
+        },
+        {
+          "j2": 0.13333333333333333,
+          "h": 1.2666666666666666
+        },
+        {
+          "j2": 0.13333333333333333,
+          "h": 1.4333333333333331
+        },
+        {
+          "j2": 0.13333333333333333,
+          "h": 1.6
+        },
+        {
+          "j2": 0.26666666666666666,
+          "h": 0.6
+        },
+        {
+          "j2": 0.26666666666666666,
+          "h": 0.7666666666666666
+        },
+        {
+          "j2": 0.26666666666666666,
+          "h": 0.9333333333333333
+        },
+        {
+          "j2": 0.26666666666666666,
+          "h": 1.1
+        },
+        {
+          "j2": 0.26666666666666666,
+          "h": 1.2666666666666666
+        },
+        {
+          "j2": 0.26666666666666666,
+          "h": 1.4333333333333331
+        },
+        {
+          "j2": 0.26666666666666666,
+          "h": 1.6
+        },
+        {
+          "j2": 0.4,
+          "h": 0.6
+        },
+        {
+          "j2": 0.4,
+          "h": 0.7666666666666666
+        },
+        {
+          "j2": 0.4,
+          "h": 0.9333333333333333
+        },
+        {
+          "j2": 0.4,
+          "h": 1.1
+        },
+        {
+          "j2": 0.4,
+          "h": 1.2666666666666666
+        },
+        {
+          "j2": 0.4,
+          "h": 1.4333333333333331
+        },
+        {
+          "j2": 0.4,
+          "h": 1.6
+        },
+        {
+          "j2": 0.5333333333333333,
+          "h": 0.6
+        },
+        {
+          "j2": 0.5333333333333333,
+          "h": 0.7666666666666666
+        },
+        {
+          "j2": 0.5333333333333333,
+          "h": 0.9333333333333333
+        },
+        {
+          "j2": 0.5333333333333333,
+          "h": 1.1
+        },
+        {
+          "j2": 0.5333333333333333,
+          "h": 1.2666666666666666
+        },
+        {
+          "j2": 0.5333333333333333,
+          "h": 1.4333333333333331
+        },
+        {
+          "j2": 0.5333333333333333,
+          "h": 1.6
+        },
+        {
+          "j2": 0.6666666666666666,
+          "h": 0.6
+        },
+        {
+          "j2": 0.6666666666666666,
+          "h": 0.7666666666666666
+        },
+        {
+          "j2": 0.6666666666666666,
+          "h": 0.9333333333333333
+        },
+        {
+          "j2": 0.6666666666666666,
+          "h": 1.1
+        },
+        {
+          "j2": 0.6666666666666666,
+          "h": 1.2666666666666666
+        },
+        {
+          "j2": 0.6666666666666666,
+          "h": 1.4333333333333331
+        },
+        {
+          "j2": 0.6666666666666666,
+          "h": 1.6
+        },
+        {
+          "j2": 0.8,
+          "h": 0.6
+        },
+        {
+          "j2": 0.8,
+          "h": 0.7666666666666666
+        },
+        {
+          "j2": 0.8,
+          "h": 0.9333333333333333
+        },
+        {
+          "j2": 0.8,
+          "h": 1.1
+        },
+        {
+          "j2": 0.8,
+          "h": 1.2666666666666666
+        },
+        {
+          "j2": 0.8,
+          "h": 1.4333333333333331
+        },
+        {
+          "j2": 0.8,
+          "h": 1.6
+        }
+      ],
+      "point_ids": [
+        "qpoint-v1-afd9ad6ba97cb78790fd4945f88a2187ed71ff5ed3a1d60ccd245136efd8a79a",
+        "qpoint-v1-c326a3807e87677933f508cda6c3109ff599e3256ab11d96a2aa43dd8a3fc203",
+        "qpoint-v1-8f6ca1fd152c0ec498b80654e579ea395157a0f3e9a8e237906858be4e05f81b",
+        "qpoint-v1-533c5ddf5071edb40dffec7bc795f0d8d6d6240d011d2dc4f6b9cc108b1e6daf",
+        "qpoint-v1-81667b3b03f68672a250df858b85bf57f99d25ad93b741f902784c6fcb4647ea",
+        "qpoint-v1-fb5f815ee91a42a81468f85e26e2c82fdc0651502a5839bc7ac955364b4104f2",
+        "qpoint-v1-2a18b0f892fa18ed65de577749ba5620511ade64726f63efa6ac2801888c871d",
+        "qpoint-v1-941c95d0d2838934751c9dafebdf2e60804fca736784b1fdbbcaded2dbb194f8",
+        "qpoint-v1-c074b0ef0f49cdb2ebb9dbb7749f91f2fc0e1e4d73e7e4362fbed4e2b3d8ebd6",
+        "qpoint-v1-9d5c512fa7a67ece7361381034c8f50f7caeb00aeb4cf20ea43b1dfa8299552c",
+        "qpoint-v1-faef512d8adeb7a2f2e3a8430b77dc1709b4cfd91a7647bf9c590c7bc7a1374c",
+        "qpoint-v1-20fa02b6ce04a2bd4a20c6b173f4575e67e18feed8604d3a0a2b7dff465719d9",
+        "qpoint-v1-c7e300b1631eb4c9831b489df491d902fadba73fa7822f2e78818a1efc3c1dda",
+        "qpoint-v1-17b384fa144b7c636b99e4046933008c6a5b2968e7d3447276c003fbd5706356",
+        "qpoint-v1-d7c99fea0a8c79c99ea41e86cc1a8dcd3d7927072868cc3dfb3fb5e941bd1723",
+        "qpoint-v1-a942be193c98973c1282ebed824aad79926a8745254fc6e1f32df70ab252f62a",
+        "qpoint-v1-3cb0567dd3b9e34720d57d6b8d4cef2a21bbc07173372332a50228a0870d508c",
+        "qpoint-v1-c549b473ec4952a23f8009e122e6aa9bc7de6340d5ae54bc1fa0006ae8425ac1",
+        "qpoint-v1-b52bcfe75360f2d651ff1609f303376dc761716459de487a07a443adebdc860a",
+        "qpoint-v1-daeb16d19e2e06e3f2660e235fec75b1535eef31aea432dabc8628a7676a58d9",
+        "qpoint-v1-c2640c601b5a7d6d09764185d201e5e2449b35fa5ec142447ab482ea79e3611c",
+        "qpoint-v1-09e7595748f4cfe1156cd47421f8af8dad73b4772bfb7c825eaa65ffb2b9ddfe",
+        "qpoint-v1-19327391926d5ff136663fd2dcc48f1875cd027d8390c575dc0fb1955cd9b8ec",
+        "qpoint-v1-e4c93bd1f33e375adf85ba12aba441107860e5f3ecf71a75ed1e4700438a47a1",
+        "qpoint-v1-7d2a349b263486590e380cfb002bd74f5ad3edaa21d6f4b1ed8cef5b44071a71",
+        "qpoint-v1-83e342dfc9f689f9145ffc621697ffacf1136f1ec21f28ae06814cf8ac337a4c",
+        "qpoint-v1-cee832149a35280a27e111b8ca8320ad1a1b818cab2b0e0534e747a8c41d8dd8",
+        "qpoint-v1-f2ddc7b3bc765765cca246a2c22eb95c99531113c4cb26fc12fd13cf5fd0bb14",
+        "qpoint-v1-7c02df1a678600d3bbd6e36a7ae37a2eda5b936da0269ece31e98e06249d6ff2",
+        "qpoint-v1-c831e71b7e5fd5cfc6e1c7b995015a1f488910f633b7632573dc694aa5bd493a",
+        "qpoint-v1-686ba200b4d04037e2ea203ecf1d87d39ffe9d132f6054b760ce66ce14d5e434",
+        "qpoint-v1-697f51ebebb99afdd04f171040af6a37ceaa3c673d5d3284772914fafe0cb64b",
+        "qpoint-v1-cecb3f26364322fb781d5683eab792c492381c09f4481716ff810d17e618a421",
+        "qpoint-v1-e3f110cb771c32368dfe207b5539b501846d943909a9e38213556100044025cf",
+        "qpoint-v1-ea16309c0c3bf9677aec060db56b677fe69a775739a1e8c0020a86fbb6a9bf8e",
+        "qpoint-v1-393cf73e0f45915c2cd356c9a020249289113381783b2c4bf6b95df28c84e2a4",
+        "qpoint-v1-e11030a016021b45b1d49d1f308e61d52f3477ff65466376849dd11bbaf99f45",
+        "qpoint-v1-147364082e505b440ad8654d318e95ab7a71294b01ff5d6702a9d4833ae37a95",
+        "qpoint-v1-0a6532a1d8a107eefb76a3ae6e8cbdecdb336a6aa69e5ff4b69c2370ffc28463",
+        "qpoint-v1-c129c37a9c0acccad2e1234502891c0aac2a4f5e3d44a7577f5a91ba44bf3c64",
+        "qpoint-v1-e658aed8f34969c213bb2e439a2aacfd265363b7f28ae81ea213140398e29883",
+        "qpoint-v1-171e82484b50d9ce42c29db44ab852766c1bfa4ccfe886b10a8634e3e8961e84",
+        "qpoint-v1-dac98fa0e132a32514c5fdcad2216cf5cad33b0d39cf92cb10191e301615e7e0",
+        "qpoint-v1-8c34af06439ed65ce9f4c2b32e276474b21c2e93a00390080ac7382c71cf1cdf",
+        "qpoint-v1-e5af8ebc332bc4983ba8efecab7cd63e5fbbc544a43204b80b93ccc8ccfd1d8b",
+        "qpoint-v1-54f5372eea6add07332c0df60476a590a8b916c52ac3cfb009371b782e57af4c",
+        "qpoint-v1-4336283520a8765c1853457b4b48e0bbae2bfb7e84ace76059b441ad62d8a6af",
+        "qpoint-v1-0e48083dea50e78654bd81d3edcb2bbbb1ca9ad034d7b4b6017057c99202d8bb",
+        "qpoint-v1-b9d1865df2b67085e61b6675ee2de06799878c5f1e274ca3963339764adb8e28"
+      ],
+      "fixed_training_anchor_ids": [
+        "qpoint-v1-2a18b0f892fa18ed65de577749ba5620511ade64726f63efa6ac2801888c871d",
+        "qpoint-v1-afd9ad6ba97cb78790fd4945f88a2187ed71ff5ed3a1d60ccd245136efd8a79a",
+        "qpoint-v1-b9d1865df2b67085e61b6675ee2de06799878c5f1e274ca3963339764adb8e28",
+        "qpoint-v1-dac98fa0e132a32514c5fdcad2216cf5cad33b0d39cf92cb10191e301615e7e0"
+      ],
+      "split_rule": "remove 4 corners, stage2 split_points over remaining 45 using counts 31/7/7; add corners to train",
+      "split_seed": 2026102902,
+      "splits": {
+        "train": [
+          "qpoint-v1-0a6532a1d8a107eefb76a3ae6e8cbdecdb336a6aa69e5ff4b69c2370ffc28463",
+          "qpoint-v1-0e48083dea50e78654bd81d3edcb2bbbb1ca9ad034d7b4b6017057c99202d8bb",
+          "qpoint-v1-147364082e505b440ad8654d318e95ab7a71294b01ff5d6702a9d4833ae37a95",
+          "qpoint-v1-19327391926d5ff136663fd2dcc48f1875cd027d8390c575dc0fb1955cd9b8ec",
+          "qpoint-v1-20fa02b6ce04a2bd4a20c6b173f4575e67e18feed8604d3a0a2b7dff465719d9",
+          "qpoint-v1-2a18b0f892fa18ed65de577749ba5620511ade64726f63efa6ac2801888c871d",
+          "qpoint-v1-3cb0567dd3b9e34720d57d6b8d4cef2a21bbc07173372332a50228a0870d508c",
+          "qpoint-v1-533c5ddf5071edb40dffec7bc795f0d8d6d6240d011d2dc4f6b9cc108b1e6daf",
+          "qpoint-v1-54f5372eea6add07332c0df60476a590a8b916c52ac3cfb009371b782e57af4c",
+          "qpoint-v1-7c02df1a678600d3bbd6e36a7ae37a2eda5b936da0269ece31e98e06249d6ff2",
+          "qpoint-v1-7d2a349b263486590e380cfb002bd74f5ad3edaa21d6f4b1ed8cef5b44071a71",
+          "qpoint-v1-81667b3b03f68672a250df858b85bf57f99d25ad93b741f902784c6fcb4647ea",
+          "qpoint-v1-83e342dfc9f689f9145ffc621697ffacf1136f1ec21f28ae06814cf8ac337a4c",
+          "qpoint-v1-8c34af06439ed65ce9f4c2b32e276474b21c2e93a00390080ac7382c71cf1cdf",
+          "qpoint-v1-8f6ca1fd152c0ec498b80654e579ea395157a0f3e9a8e237906858be4e05f81b",
+          "qpoint-v1-a942be193c98973c1282ebed824aad79926a8745254fc6e1f32df70ab252f62a",
+          "qpoint-v1-afd9ad6ba97cb78790fd4945f88a2187ed71ff5ed3a1d60ccd245136efd8a79a",
+          "qpoint-v1-b52bcfe75360f2d651ff1609f303376dc761716459de487a07a443adebdc860a",
+          "qpoint-v1-b9d1865df2b67085e61b6675ee2de06799878c5f1e274ca3963339764adb8e28",
+          "qpoint-v1-c129c37a9c0acccad2e1234502891c0aac2a4f5e3d44a7577f5a91ba44bf3c64",
+          "qpoint-v1-c2640c601b5a7d6d09764185d201e5e2449b35fa5ec142447ab482ea79e3611c",
+          "qpoint-v1-c549b473ec4952a23f8009e122e6aa9bc7de6340d5ae54bc1fa0006ae8425ac1",
+          "qpoint-v1-c7e300b1631eb4c9831b489df491d902fadba73fa7822f2e78818a1efc3c1dda",
+          "qpoint-v1-cecb3f26364322fb781d5683eab792c492381c09f4481716ff810d17e618a421",
+          "qpoint-v1-cee832149a35280a27e111b8ca8320ad1a1b818cab2b0e0534e747a8c41d8dd8",
+          "qpoint-v1-d7c99fea0a8c79c99ea41e86cc1a8dcd3d7927072868cc3dfb3fb5e941bd1723",
+          "qpoint-v1-dac98fa0e132a32514c5fdcad2216cf5cad33b0d39cf92cb10191e301615e7e0",
+          "qpoint-v1-daeb16d19e2e06e3f2660e235fec75b1535eef31aea432dabc8628a7676a58d9",
+          "qpoint-v1-e11030a016021b45b1d49d1f308e61d52f3477ff65466376849dd11bbaf99f45",
+          "qpoint-v1-e3f110cb771c32368dfe207b5539b501846d943909a9e38213556100044025cf",
+          "qpoint-v1-e5af8ebc332bc4983ba8efecab7cd63e5fbbc544a43204b80b93ccc8ccfd1d8b",
+          "qpoint-v1-e658aed8f34969c213bb2e439a2aacfd265363b7f28ae81ea213140398e29883",
+          "qpoint-v1-f2ddc7b3bc765765cca246a2c22eb95c99531113c4cb26fc12fd13cf5fd0bb14",
+          "qpoint-v1-faef512d8adeb7a2f2e3a8430b77dc1709b4cfd91a7647bf9c590c7bc7a1374c",
+          "qpoint-v1-fb5f815ee91a42a81468f85e26e2c82fdc0651502a5839bc7ac955364b4104f2"
+        ],
+        "validation": [
+          "qpoint-v1-171e82484b50d9ce42c29db44ab852766c1bfa4ccfe886b10a8634e3e8961e84",
+          "qpoint-v1-4336283520a8765c1853457b4b48e0bbae2bfb7e84ace76059b441ad62d8a6af",
+          "qpoint-v1-17b384fa144b7c636b99e4046933008c6a5b2968e7d3447276c003fbd5706356",
+          "qpoint-v1-c326a3807e87677933f508cda6c3109ff599e3256ab11d96a2aa43dd8a3fc203",
+          "qpoint-v1-393cf73e0f45915c2cd356c9a020249289113381783b2c4bf6b95df28c84e2a4",
+          "qpoint-v1-9d5c512fa7a67ece7361381034c8f50f7caeb00aeb4cf20ea43b1dfa8299552c",
+          "qpoint-v1-09e7595748f4cfe1156cd47421f8af8dad73b4772bfb7c825eaa65ffb2b9ddfe"
+        ],
+        "development_holdout": [
+          "qpoint-v1-941c95d0d2838934751c9dafebdf2e60804fca736784b1fdbbcaded2dbb194f8",
+          "qpoint-v1-c831e71b7e5fd5cfc6e1c7b995015a1f488910f633b7632573dc694aa5bd493a",
+          "qpoint-v1-c074b0ef0f49cdb2ebb9dbb7749f91f2fc0e1e4d73e7e4362fbed4e2b3d8ebd6",
+          "qpoint-v1-ea16309c0c3bf9677aec060db56b677fe69a775739a1e8c0020a86fbb6a9bf8e",
+          "qpoint-v1-686ba200b4d04037e2ea203ecf1d87d39ffe9d132f6054b760ce66ce14d5e434",
+          "qpoint-v1-697f51ebebb99afdd04f171040af6a37ceaa3c673d5d3284772914fafe0cb64b",
+          "qpoint-v1-e4c93bd1f33e375adf85ba12aba441107860e5f3ecf71a75ed1e4700438a47a1"
+        ]
+      },
+      "vae_training_bank": {
+        "shots_per_point": 256,
+        "measurement_seed": 2026102901
+      },
+      "independent_readout_bank": {
+        "shots_per_point": 256,
+        "measurement_seed": 2026102903
+      }
+    },
+    "final": {
+      "role": "fresh within-training-hull interpolation; no OOD claim",
+      "points": [
+        {
+          "j2": 0.06666666666666667,
+          "h": 0.6833333333333333
+        },
+        {
+          "j2": 0.06666666666666667,
+          "h": 0.85
+        },
+        {
+          "j2": 0.06666666666666667,
+          "h": 1.0166666666666666
+        },
+        {
+          "j2": 0.06666666666666667,
+          "h": 1.1833333333333333
+        },
+        {
+          "j2": 0.06666666666666667,
+          "h": 1.35
+        },
+        {
+          "j2": 0.06666666666666667,
+          "h": 1.5166666666666666
+        },
+        {
+          "j2": 0.20000000000000004,
+          "h": 0.6833333333333333
+        },
+        {
+          "j2": 0.20000000000000004,
+          "h": 0.85
+        },
+        {
+          "j2": 0.20000000000000004,
+          "h": 1.0166666666666666
+        },
+        {
+          "j2": 0.20000000000000004,
+          "h": 1.1833333333333333
+        },
+        {
+          "j2": 0.20000000000000004,
+          "h": 1.35
+        },
+        {
+          "j2": 0.20000000000000004,
+          "h": 1.5166666666666666
+        },
+        {
+          "j2": 0.3333333333333333,
+          "h": 0.6833333333333333
+        },
+        {
+          "j2": 0.3333333333333333,
+          "h": 0.85
+        },
+        {
+          "j2": 0.3333333333333333,
+          "h": 1.0166666666666666
+        },
+        {
+          "j2": 0.3333333333333333,
+          "h": 1.1833333333333333
+        },
+        {
+          "j2": 0.3333333333333333,
+          "h": 1.35
+        },
+        {
+          "j2": 0.3333333333333333,
+          "h": 1.5166666666666666
+        },
+        {
+          "j2": 0.46666666666666673,
+          "h": 0.6833333333333333
+        },
+        {
+          "j2": 0.46666666666666673,
+          "h": 0.85
+        },
+        {
+          "j2": 0.46666666666666673,
+          "h": 1.0166666666666666
+        },
+        {
+          "j2": 0.46666666666666673,
+          "h": 1.1833333333333333
+        },
+        {
+          "j2": 0.46666666666666673,
+          "h": 1.35
+        },
+        {
+          "j2": 0.46666666666666673,
+          "h": 1.5166666666666666
+        },
+        {
+          "j2": 0.6,
+          "h": 0.6833333333333333
+        },
+        {
+          "j2": 0.6,
+          "h": 0.85
+        },
+        {
+          "j2": 0.6,
+          "h": 1.0166666666666666
+        },
+        {
+          "j2": 0.6,
+          "h": 1.1833333333333333
+        },
+        {
+          "j2": 0.6,
+          "h": 1.35
+        },
+        {
+          "j2": 0.6,
+          "h": 1.5166666666666666
+        },
+        {
+          "j2": 0.7333333333333334,
+          "h": 0.6833333333333333
+        },
+        {
+          "j2": 0.7333333333333334,
+          "h": 0.85
+        },
+        {
+          "j2": 0.7333333333333334,
+          "h": 1.0166666666666666
+        },
+        {
+          "j2": 0.7333333333333334,
+          "h": 1.1833333333333333
+        },
+        {
+          "j2": 0.7333333333333334,
+          "h": 1.35
+        },
+        {
+          "j2": 0.7333333333333334,
+          "h": 1.5166666666666666
+        }
+      ],
+      "shots_per_point": 256,
+      "measurement_seed": 2026110901,
+      "generation_stage": 7,
+      "generated": false,
+      "excluded_if_gap_policy_fails": "retain rejection records; report accepted subset, no score-driven replacements"
+    }
+  },
+  "models": [
+    {
+      "id": "factorized_w32",
+      "context": 0,
+      "latent_dim": 2,
+      "encoder_width": 32,
+      "decoder_width": 32,
+      "parameter_counts": {
+        "allocated": 4556,
+        "effective": 2508,
+        "encoder_allocated": 1476,
+        "encoder_effective": 1476,
+        "decoder_allocated": 3080,
+        "decoder_effective": 1032
+      }
+    },
+    {
+      "id": "short_w32",
+      "context": 2,
+      "latent_dim": 2,
+      "encoder_width": 32,
+      "decoder_width": 32,
+      "parameter_counts": {
+        "allocated": 4556,
+        "effective": 2924,
+        "encoder_allocated": 1476,
+        "encoder_effective": 1476,
+        "decoder_allocated": 3080,
+        "decoder_effective": 1448
+      }
+    },
+    {
+      "id": "full_w32",
+      "context": 7,
+      "latent_dim": 2,
+      "encoder_width": 32,
+      "decoder_width": 32,
+      "parameter_counts": {
+        "allocated": 4556,
+        "effective": 3404,
+        "encoder_allocated": 1476,
+        "encoder_effective": 1476,
+        "decoder_allocated": 3080,
+        "decoder_effective": 1928
+      }
+    },
+    {
+      "id": "ar_w32",
+      "context": 7,
+      "latent_dim": 0,
+      "encoder_width": 32,
+      "decoder_width": 32,
+      "parameter_counts": {
+        "allocated": 2568,
+        "effective": 1416,
+        "encoder_allocated": 0,
+        "encoder_effective": 0,
+        "decoder_allocated": 2568,
+        "decoder_effective": 1416
+      }
+    },
+    {
+      "id": "factorized_w60",
+      "context": 0,
+      "latent_dim": 2,
+      "encoder_width": 32,
+      "decoder_width": 60,
+      "parameter_counts": {
+        "allocated": 7244,
+        "effective": 3404,
+        "encoder_allocated": 1476,
+        "encoder_effective": 1476,
+        "decoder_allocated": 5768,
+        "decoder_effective": 1928
+      }
+    },
+    {
+      "id": "short_w43",
+      "context": 2,
+      "latent_dim": 2,
+      "encoder_width": 32,
+      "decoder_width": 43,
+      "parameter_counts": {
+        "allocated": 5612,
+        "effective": 3419,
+        "encoder_allocated": 1476,
+        "encoder_effective": 1476,
+        "decoder_allocated": 4136,
+        "decoder_effective": 1943
+      }
+    }
+  ],
+  "comparison_panels": {
+    "same_width": [
+      "factorized_w32",
+      "short_w32",
+      "full_w32",
+      "ar_w32"
+    ],
+    "matched_effective": [
+      "factorized_w60",
+      "short_w43",
+      "full_w32"
+    ]
+  },
+  "training": {
+    "training_seed_ids": [
+      2026110101,
+      2026110102,
+      2026110103,
+      2026110104,
+      2026110105
+    ],
+    "rng": {
+      "initialization": "training_seed_id",
+      "batch_order": "training_seed_id + 1000",
+      "posterior_noise": "training_seed_id + 2000",
+      "evaluation": "training_seed_id + 3000"
+    },
+    "optimizer": "Adam",
+    "learning_rate": 0.002,
+    "batch_size": 256,
+    "kl_weight": 1.0,
+    "gradient_clip": 10.0,
+    "primary_checkpoint_epoch": 200,
+    "budget_check_epoch": 400,
+    "monitor_checkpoints": [
+      50,
+      100,
+      200,
+      400
+    ],
+    "vae_checkpoint_selection": "fixed epochs; no selection with physical targets",
+    "device": "local CPU",
+    "threads": 1,
+    "max_epoch_is_not_convergence_claim": true,
+    "checkpoint_contents": [
+      "model_state",
+      "optimizer_state",
+      "epoch",
+      "batch_order_rng_state",
+      "posterior_rng_state",
+      "evaluation_rng_state",
+      "source_hashes",
+      "data_identity"
+    ]
+  },
+  "distribution_evaluation": {
+    "target": "equal-weight exact mixture of 35 training parameter points",
+    "primary_metric": "KL(p_train || Q_model), nats per snapshot",
+    "secondary": [
+      "total_variation",
+      "absolute mixture mean errors C1 C2 m2"
+    ],
+    "binary_enumeration_states": 256,
+    "vae_marginalization": "2D standard-normal Gauss-Hermite; log-space weighted sum",
+    "quadrature_orders": [
+      40,
+      64,
+      96,
+      128,
+      192,
+      256,
+      384,
+      512
+    ],
+    "acceptance_requires_both": {
+      "KL_successive_absolute_change": 0.0001,
+      "successive_Q_total_variation": 0.0001
+    },
+    "normalization_abs_tolerance": 2e-05,
+    "normalization_alone_not_convergence": true,
+    "no_renormalization_or_probability_floor_for_scoring": true,
+    "failure_policy": "report unresolved integral; do not rank unresolved entries or tune on final test",
+    "final_new_parameter_conditional_generation_claim": false,
+    "stop_rule": "Require two consecutive adjacent-order comparisons to satisfy both tolerances; use first qualifying higher order (96 or 128). Otherwise unresolved; empirical stability, not a rigorous error bound.",
+    "quadrature_implementation": "scipy.special.roots_hermitenorm; standard-normal tensor product; float64 log-weight accumulation"
+  },
+  "probe": {
+    "unit": "one row per physical parameter point",
+    "encoder_output": "posterior mean only",
+    "features": [
+      "E_mu1",
+      "E_mu2",
+      "E_mu1_sq",
+      "E_mu1_mu2",
+      "E_mu2_sq"
+    ],
+    "targets": [
+      "C1",
+      "C2",
+      "m2"
+    ],
+    "model": "ridge with unpenalized intercept; objective mean squared error plus alpha coefficient norm squared",
+    "alpha_candidates": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "feature_and_target_standardization": "train points only; scale floor 1e-8",
+    "alpha_selection": "one alpha per representation and model seed, minimum mean standardized validation MSE across 3 targets; exact tie chooses largest alpha",
+    "refit_on_train_plus_validation": false,
+    "primary_scores": "per-target RMSE at each seed; exact physical units",
+    "secondary_score": "mean of RMSE divided by train target std",
+    "baselines": [
+      "untrained encoder with paired initialization",
+      "2D PCA fitted only on VAE training snapshots",
+      "direct sample estimates C1 C2 m2 using same readout shots, no fitted map"
+    ],
+    "readout_budget_sensitivity": {
+      "shots": 128,
+      "selection": "first 128 of same readout bank",
+      "refit": "reuse primary 256-shot standardizer and ridge; change only feature estimate",
+      "meaning": "frozen readout sensitivity, not retraining data efficiency"
+    },
+    "interpretation": "linear readability of these posterior-mean moment features, not all information in the posterior",
+    "fit_scope": "Separate scaler and ridge for each representation, training seed and checkpoint; freeze each before final evaluation",
+    "deterministic_baseline_reporting": "One PCA and direct-estimator result on fixed data, not five independent duplicates; random encoder has five initializations, reused across panels"
+  },
+  "latent_dependence": {
+    "recipient_prefix": "true observed prefix held fixed",
+    "latent": "one posterior draw per row held across all sites",
+    "donor_primary": "full latent vectors permuted within same evaluation split, no target matching",
+    "donor_control": "full latent vectors permuted within each physical point",
+    "permutation": "For pool size B, draw random order and offset in 1..B-1; donor[order[k]]=order[(k+offset)%B]; shuffled_z[i]=z[donor[i]]. Test bijection, no self and split/point membership.",
+    "mc_repeats": 20,
+    "metrics": [
+      "signed shuffled-minus-original conditional NLL in nats/snapshot",
+      "mean absolute Bernoulli probability change",
+      "posterior-to-prior KL rate"
+    ],
+    "aggregation": "shots within point, then equal-weight points, then training seeds; MC repeats not independent training seeds",
+    "no_latent_control": "shuffle sensitivity exactly zero; no representation probe",
+    "interpretation": "model dependence under stated perturbation, not use of a named physical concept or physical causality"
+  },
+  "robustness": {
+    "budget": "all 30 core runs continue to 400, preserving 200 checkpoint; both always reported",
+    "kl_schedule_control": {
+      "models": [
+        "factorized_w32",
+        "short_w32",
+        "full_w32"
+      ],
+      "training_seed_ids": [
+        2026110101,
+        2026110102,
+        2026110103
+      ],
+      "beta": "min(1, epoch / 10), epochs counted from 1",
+      "epochs": 400,
+      "reason": "historical pilot schedule; optimization sensitivity, not hyperparameter search",
+      "final_test_evaluation": false
+    },
+    "ordering": "natural [0,1,2,3,4,5,6,7] only; order-general conclusions excluded; extra retraining permutations require scope review"
+  },
+  "statistics": {
+    "main_comparison": "paired full-prefix minus factorized within each capacity panel; short-prefix secondary",
+    "report": [
+      "all seed values",
+      "mean",
+      "sample standard deviation ddof=1",
+      "paired differences"
+    ],
+    "no_significance_or_equivalence_claims_from_five_seeds": true,
+    "fixed_dataset_scope": true
+  },
+  "execution_counts": {
+    "unique_core_configs": 6,
+    "core_training_runs": 30,
+    "additional_warmup_runs": 9,
+    "total_candidate_training_runs": 39,
+    "core_continuations_are_not_new_independent_runs": true
+  },
+  "approval_and_gates": {
+    "review_required": false,
+    "design_approved": true,
+    "approved_by": "LI Shaokang",
+    "approved_date": "2026-10-31",
+    "approval_scope": "Proceed with reviewed v0.1 design through stage 4C implementation and 4D development acceptance; publish the plan. Not a protocol freeze or confirmation of full stage 3 code review.",
+    "main_experiments_started": false,
+    "protocol_frozen": true,
+    "remaining_before_freeze": [],
+    "final_eligible_models": "Six core configurations, all five training seeds, both fixed checkpoints 200 and 400; warmup variants remain development diagnostics"
+  },
+  "static_checks": {
+    "point_split_sizes": {
+      "train": 35,
+      "validation": 7,
+      "development_holdout": 7
+    },
+    "all_corners_in_train": true,
+    "final_within_training_convex_hull": true,
+    "final_point_count": 36,
+    "historical_overlap_at_absolute_tolerance_1e_12": false,
+    "minimum_linf_distance_to_historical_points": 0.016666666666666607,
+    "hamiltonians_solved": 0,
+    "snapshots_generated": 0,
+    "model_optimization_steps": 0,
+    "parameter_counts_method": "instantiate current SnapshotModel and parameter_counts only",
+    "source_sha256": {
+      "quantum_latent/models.py": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a",
+      "quantum_latent/data.py": "b4e90ce68a5bc074b090ebaa35090eb9e8ca2dcc38649c2c02c88c1b3fc2a289"
+    }
+  },
+  "implementation_progress": {
+    "stage4c": "implemented_and_development_checked",
+    "date": "2026-10-31",
+    "evidence": "work/stage4c-validation-20261031/verification.json",
+    "tests_passed": 132,
+    "historical_pilot_regression_passed": 5,
+    "short_integration_models": 6,
+    "short_integration_epochs_per_model": 2,
+    "short_integration_training_seeds": 1,
+    "main_experiments_started": false,
+    "final_test_used": false,
+    "protocol_frozen": false
+  },
+  "numerical_revision": {
+    "date": "2026-10-31",
+    "previous_version": "0.1",
+    "previous_protocol_sha256": "8188a2fb64d4d747fc79db88915f795b792c430666961859270a0ffd251b062b",
+    "reason": "Full-budget development acceptance left three 200/400 checkpoint marginals unresolved at order 128; expansion to 256 left factorized_w60 epoch 400 unresolved.",
+    "seen_data_scope": "Only the existing 49-point development data; one development training seed 2026103101; no formal seeds or final-point data.",
+    "change": "Extend fixed quadrature sequence to 512 with stable SciPy Hermite nodes; retain thresholds, two-consecutive-comparison rule, all model/training/split/probe/statistical choices.",
+    "implementation_approval_scope": "Numerical implementation correction during the user-authorized stage 4D acceptance; not a claim of separate user code review.",
+    "rejected_run": "work/stage4d-validation-20261031/run-01",
+    "prior_input_snapshot": "work/stage4d-validation-20261031/run-01/original-inputs"
+  },
+  "freeze": {
+    "schema_version": 1,
+    "created_utc": "2026-10-30T18:04:29.655014+00:00",
+    "original_draft_sha256": "900cbb5e5329bb0f1acb66b744ed00ee6504b9f6097a2378434ac2217fb368b0",
+    "acceptance_sha256": "d3f9bdb4b16491e4b3c21729e72db7925980b2a7e24cd6bba321f2381a87c4bf",
+    "dataset_id": "3e203487ab9fdb0b11d3b1034cde46b0f6bc183002b61e3682aec63cfbbe89b3",
+    "data_manifest_sha256": "5460a5bf01e104d4b97be7897f68fd028b8bc21a128cf2c4b229c64a4560863b",
+    "source_sha256": {
+      "quantum_latent/__init__.py": "88afeeec70ac493429a40236e6ed05ee664ab156626de79c1c34539272768449",
+      "quantum_latent/data.py": "b4e90ce68a5bc074b090ebaa35090eb9e8ca2dcc38649c2c02c88c1b3fc2a289",
+      "quantum_latent/physics.py": "26ae8e2dc4a6d0af5592ef64e873dff4355319467c65bf8a2631c4857dc69236",
+      "quantum_latent/models.py": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a",
+      "quantum_latent/training.py": "68290004cc356f46eae3b994681ffada87b00a5f6f0bcf947121794fbbb2fa00",
+      "quantum_latent/experiment.py": "c2665a6d61c22c453bec4b15e971c3184b156cd9869e476c4baaddc146a02fae",
+      "quantum_latent/evaluation.py": "4ade282b5ecc8b1f5b99993cd21938541769cba289a1d2b50d7b9ac93956c57d",
+      "quantum_latent/probes.py": "5f3338a0aabcc3778a6ccc82eab391dbf4d5360364b6a6eb76693857c1fb21dc",
+      "quantum_latent/protocol.py": "aad2e1ca6bd6542ec9baeb57c13aeba831b4a5a3e991c29d8699a45378393530",
+      "quantum_latent/freeze.py": "cb1287f7cef30d8898607f6f4c2bfd3a29a3aa3e54fefcf7106883076dbef0a6",
+      "tools/build_development_data.py": "76abb84013fecfc2699b2d951ee75c38b4c3fcfdf659d4e27ae0ebbae98ebdd6",
+      "tools/build_stage4_data.py": "3bdf6e5e6f2b0d211837793f17fe3bc532f5c8672a98faff1de9bce1c28bd38c",
+      "tools/check_stage3.py": "25e15f97031b73a43425653a43b5df66eef6a02a618f47d8aafc7c2f1ed6da3f",
+      "tools/check_stage4c.py": "12711ece33f5d8a9986deee25bc0c46ae89e22988efac8dc869d6d1c57ad93e0",
+      "tools/check_stage4d.py": "f6cc85fb2ffedd115394514064acdc16649ffea289c2f7e0b82eb2798da052e7",
+      "tools/freeze_protocol.py": "56ac253b63ac78dbc08b87ec739f9c460f7125b113ab1b449188c20ecd927dde",
+      "requirements-macos.in": "30527ff488a8c2726665cb8669d90032bfd1218405818a70ad66bd0cfd178bec",
+      "requirements-macos.lock": "f94b4ad33939deb8c4a5b9c377a2a53304c0933d0f6be72c8c3eebe6579646fe"
+    },
+    "main_experiments_started": false,
+    "final_test_used": false
+  }
+}

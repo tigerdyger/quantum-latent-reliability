@@ -1,0 +1,97 @@
+{
+  "status": "passed",
+  "purpose": "pre4d_development_physics_audit",
+  "created_at_utc": "2026-10-30T17:10:46.739325+00:00",
+  "data_path": "/Users/shaokang/workplace/quantum-latent-reliability/data/development-stage4c-20261031",
+  "artifact_verification": {
+    "status": "verified",
+    "purpose": "stage4_development_only",
+    "dataset_id": "3e203487ab9fdb0b11d3b1034cde46b0f6bc183002b61e3682aec63cfbbe89b3",
+    "points": 49,
+    "splits": {
+      "train": 35,
+      "validation": 7,
+      "development_holdout": 7
+    },
+    "bank_shapes": {
+      "samples": [
+        49,
+        256,
+        8
+      ],
+      "readout_samples": [
+        49,
+        256,
+        8
+      ]
+    },
+    "minimum_gap": 0.005884973029557372,
+    "maximum_residual": 1.868701973014786e-14,
+    "final_test_created": false
+  },
+  "precision": "NumPy float64; saved production probabilities, independent scalar bit arithmetic",
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.2"
+  },
+  "checks": {
+    "saved_targets_max_abs_error": {
+      "value": 0.0,
+      "absolute_tolerance": 1e-12,
+      "passed": true
+    },
+    "normalization_max_abs_error": {
+      "value": 4.440892098500626e-16,
+      "absolute_tolerance": 1e-12,
+      "passed": true
+    },
+    "spin_flip_max_abs_error": {
+      "value": 9.007239398783895e-13,
+      "absolute_tolerance": 1e-10,
+      "passed": true
+    },
+    "translation_max_abs_error": {
+      "value": 5.412337245047638e-16,
+      "absolute_tolerance": 1e-10,
+      "passed": true
+    },
+    "independent_center_energy_abs_error": {
+      "value": 1.7763568394002505e-14,
+      "absolute_tolerance": 1e-10,
+      "passed": true
+    },
+    "hellmann_feynman_C1_abs_error": {
+      "value": 6.261141605179432e-11,
+      "absolute_tolerance": 2e-07,
+      "passed": true
+    },
+    "hellmann_feynman_C2_abs_error": {
+      "value": 1.018868149571528e-10,
+      "absolute_tolerance": 2e-07,
+      "passed": true
+    }
+  },
+  "hellmann_feynman": {
+    "point_id": "qpoint-v1-e4c93bd1f33e375adf85ba12aba441107860e5f3ecf71a75ed1e4700438a47a1",
+    "parameters": {
+      "j1": -1.0,
+      "j2": 0.4,
+      "h": 0.9333333333333333
+    },
+    "central_difference_step": 1e-05,
+    "independent_eigensolves": 5,
+    "energy_derivatives_per_site": {
+      "C1": 0.33589480360474155,
+      "C2": 0.0012846272379185564
+    },
+    "limitations": "Single development point; float64 finite-difference consistency, not an analytic proof."
+  },
+  "tolerance_rationale": "Target/normalization checks are at float64 summation scale; symmetry tolerances allow eigensolver roundoff at finite gap. The 2e-7 derivative tolerance allows central-difference truncation and cancellation at step 1e-5.",
+  "snapshots_generated": 0,
+  "final_test_used": false,
+  "source_sha256": {
+    "work/pre4d-audit-20261031/physics_crosscheck.py": "933fd6e0617161907b39d6c0866eb44e27197768a02f9b6f24fc64952c61fde5",
+    "quantum_latent/physics.py": "26ae8e2dc4a6d0af5592ef64e873dff4355319467c65bf8a2631c4857dc69236",
+    "quantum_latent/protocol.py": "aad2e1ca6bd6542ec9baeb57c13aeba831b4a5a3e991c29d8699a45378393530"
+  }
+}

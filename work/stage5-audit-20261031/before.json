@@ -1,0 +1,19 @@
+{
+  "purpose": "stage5_review_baseline",
+  "created_at_utc": "2026-10-31T12:55:35.401709+00:00",
+  "git_head": "38547ebdb561d87efb0521222de26fa8f223008b",
+  "git_status": " M .gitignore\n M ENVIRONMENT.md\n M README.md\n M configs/stage4-draft.json\n M requirements-macos.in\n M requirements-macos.lock\n M tests/test_data_artifacts.py\n M tests/test_literature_discovery.py\n M tools/build_development_data.py\n M tools/literature_discovery.py\n M vendor/sfm-discovery/README.md\n M work/AI_USE_LOG.md\n M work/PROJECT_PLAN.md\n M work/STAGE2.md\n M work/STAGE3.md\n M work/STAGE4_DRAFT.md\n M work/stage4-literature-20261029/EVIDENCE.md\n?? quantum_latent/evaluation.py\n?? quantum_latent/experiment.py\n?? quantum_latent/freeze.py\n?? quantum_latent/probes.py\n?? quantum_latent/protocol.py\n?? tests/test_evaluation.py\n?? tests/test_experiment.py\n?? tests/test_freeze.py\n?? tests/test_probes.py\n?? tests/test_protocol.py\n?? tests/test_stage4c_check.py\n?? tests/test_stage4d.py\n?? tests/test_stage5_runner.py\n?? tests/test_stage5_summary.py\n?? tests/test_stage5_verify.py\n?? tools/build_stage4_data.py\n?? tools/check_stage4c.py\n?? tools/check_stage4d.py\n?? tools/freeze_protocol.py\n?? tools/plot_stage5.py\n?? tools/run_stage5.py\n?? tools/summarize_stage5.py\n?? tools/verify_stage5.py\n?? work/PRE4D_AUDIT.md\n?? work/STAGE4C.md\n?? work/STAGE4D.md\n?? work/STAGE5.md\n?? work/pre4d-audit-20261031/\n?? work/stage4-frozen-v1.0/\n?? work/stage4c-validation-20261031/\n?? work/stage4d-audit-20261031/\n?? work/stage4d-validation-20261031/\n?? work/stage5-main-20261031/\n?? work/stage5-validation-20261031/\n",
+  "sha256": {
+    "tools/run_stage5.py": "6dafe4bcff5e96cdcd347ee47d3505e5b27f2677f26a760e0c1148ec792fb2d9",
+    "tools/summarize_stage5.py": "c8edc173e44861032a97cdae1d03c0b683d584c380515bfbd1ddb85b09bdaae8",
+    "tools/verify_stage5.py": "17cfc0131edd5b17850ad654ff2fc855c3ae2f22e960a052e404bea60b8ee722",
+    "tools/plot_stage5.py": "89af9487d43aeca771658d574742e8780b7f9d59f0f0cf3a0e9d01746f465588",
+    "work/stage5-main-20261031/run-01/results.json": "7a830e3f34e4b51d5c78dc950c90200876413f2b05f9d52230a589c927accc77",
+    "work/stage5-main-20261031/run-01/completion.json": "132437ebc13c6a6e8c244377e8edb03c74d924571892dc1b9a130839287ec0b9",
+    "work/stage5-main-20261031/summary/summary.json": "027649d4b64773f0914dc2eb905fdf53f7d7a339810dc5546cc53aaded4ef8b0",
+    "work/stage5-main-20261031/summary/metrics.csv": "672ebb33df5d4db920003ad7f525b4b8e456187444519072b039c1a5db48d17b",
+    "work/stage5-main-20261031/summary/paired-differences.csv": "163dda3c69cbe1c0e3fe0c0e03b96ff239757aacf6867f8e02ef0420f2acd6ae",
+    "work/stage4-frozen-v1.0/protocol-v1.0.json": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806",
+    "work/stage4-frozen-v1.0/manifest.json": "df37dd4fcd0c9ae9772eb6ed829c7dcd3c264499943403670f3feff2bf98d727"
+  }
+}

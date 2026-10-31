@@ -1,0 +1,208 @@
+{
+  "date": "2026-10-31",
+  "timezone": "Asia/Singapore",
+  "created_at_utc": "2026-10-30T17:18:10.440769+00:00",
+  "status": "passed_with_fixes",
+  "scope": "Review phases 1-4C before starting 4D; current implementations and archived development boundaries",
+  "git": {
+    "branch": "main",
+    "HEAD": "38547ebdb561d87efb0521222de26fa8f223008b",
+    "local_origin_main": "38547ebdb561d87efb0521222de26fa8f223008b",
+    "network_remote_refreshed_this_audit": false,
+    "worktree_contains_prior_uncommitted_stage4c": true,
+    "audit_committed_or_pushed": false,
+    "status_porcelain": [
+      " M .gitignore",
+      " M ENVIRONMENT.md",
+      " M README.md",
+      " M configs/stage4-draft.json",
+      " M tests/test_data_artifacts.py",
+      " M tests/test_literature_discovery.py",
+      " M tools/build_development_data.py",
+      " M tools/literature_discovery.py",
+      " M vendor/sfm-discovery/README.md",
+      " M work/AI_USE_LOG.md",
+      " M work/PROJECT_PLAN.md",
+      " M work/STAGE4_DRAFT.md",
+      "?? quantum_latent/evaluation.py",
+      "?? quantum_latent/experiment.py",
+      "?? quantum_latent/probes.py",
+      "?? quantum_latent/protocol.py",
+      "?? tests/test_evaluation.py",
+      "?? tests/test_experiment.py",
+      "?? tests/test_probes.py",
+      "?? tests/test_protocol.py",
+      "?? tests/test_stage4c_check.py",
+      "?? tools/build_stage4_data.py",
+      "?? tools/check_stage4c.py",
+      "?? work/PRE4D_AUDIT.md",
+      "?? work/STAGE4C.md",
+      "?? work/pre4d-audit-20261031/",
+      "?? work/stage4c-validation-20261031/"
+    ]
+  },
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.2",
+    "torch": "2.13.0",
+    "device": "cpu",
+    "new_dependencies": false
+  },
+  "findings": {
+    "fixed_defects": [
+      "stage2_valid_numerical_attempt_failure_not_persisted",
+      "evaluation_lossy_complex_and_non_numeric_input_coercion",
+      "returned_literature_first_publication_not_checked_against_cutoff"
+    ],
+    "reporting_or_coverage_improvements": [
+      "preserve_35_physical_points_in_mixture_metrics",
+      "direct_estimator_128_shot_holdout_score"
+    ]
+  },
+  "unit_tests": {
+    "baseline_rerun_passed": 132,
+    "after_fixes_passed": 139,
+    "new_test_methods": 7,
+    "historical_pilot_passed": 5,
+    "source_only_temporary_export_passed": {
+      "current": 139,
+      "historical": 5,
+      "files_copied": 158,
+      "same_existing_interpreter": true
+    }
+  },
+  "commands": [
+    ".venv/bin/python -m unittest discover -s tests -v",
+    ".venv/bin/python -m unittest discover -s work/topic-a-pilot-20261025 -p test_pilot.py -v",
+    ".venv/bin/python tools/literature_discovery.py --verify-archive",
+    "uv pip check --python .venv/bin/python",
+    ".venv/bin/python work/pre4d-audit-20261031/physics_crosscheck.py --data data/development-stage4c-20261031 --output work/pre4d-audit-20261031/physics-crosscheck.json",
+    ".venv/bin/python work/pre4d-audit-20261031/evaluation-oracle.py --output work/pre4d-audit-20261031/evaluation-oracle.json",
+    ".venv/bin/python work/pre4d-audit-20261031/resume_crosscheck.py",
+    ".venv/bin/python tools/check_stage4c.py --protocol configs/stage4-draft.json --data data/development-stage4c-20261031 --output work/pre4d-audit-20261031/integration-run --epochs 2"
+  ],
+  "rerun_note": "Use fresh output files/directories; source-export and equality comparisons are described by their linked receipts and PRE4D_AUDIT.md.",
+  "command_exit_codes": {
+    ".venv/bin/python -m unittest discover -s tests -v": 0,
+    ".venv/bin/python -m unittest discover -s work/topic-a-pilot-20261025 -p test_pilot.py -v": 0,
+    ".venv/bin/python tools/literature_discovery.py --verify-archive": 0,
+    "uv pip check --python .venv/bin/python": 0,
+    ".venv/bin/python work/pre4d-audit-20261031/physics_crosscheck.py --data data/development-stage4c-20261031 --output work/pre4d-audit-20261031/physics-crosscheck.json": 0,
+    ".venv/bin/python work/pre4d-audit-20261031/evaluation-oracle.py --output work/pre4d-audit-20261031/evaluation-oracle.json": 0,
+    ".venv/bin/python work/pre4d-audit-20261031/resume_crosscheck.py": 0,
+    ".venv/bin/python tools/check_stage4c.py --protocol configs/stage4-draft.json --data data/development-stage4c-20261031 --output work/pre4d-audit-20261031/integration-run --epochs 2": 0
+  },
+  "independent_checks": {
+    "physics": "physics-crosscheck.json",
+    "quadrature": "evaluation-oracle.json",
+    "resume": "resume_crosscheck.json",
+    "stage2_data_identity": "stage2-identity-check.json",
+    "archive": "archive-check.json",
+    "source_export": "source-export-check.json"
+  },
+  "integration": {
+    "short_model_runs": 6,
+    "epochs_per_model": 2,
+    "batch_updates": 420,
+    "independent_training_seeds": 1,
+    "wall_seconds": 16.977053874987178,
+    "data_id": "3e203487ab9fdb0b11d3b1034cde46b0f6bc183002b61e3682aec63cfbbe89b3",
+    "same_seed_comparison_receipt": "integration-comparison.json",
+    "raw_results_sha256": "77e78f77a149dad354449a6577f81e3b64c30253f79320e8bc7bfea6a0f6ed1f",
+    "raw_results_and_weights_ignored": true,
+    "distribution_statuses": {
+      "factorized_w32": "empirically_converged",
+      "short_w32": "empirically_converged",
+      "full_w32": "empirically_converged",
+      "ar_w32": "exact",
+      "factorized_w60": "empirically_converged",
+      "short_w43": "empirically_converged"
+    },
+    "target_point_counts": {
+      "factorized_w32": 35,
+      "short_w32": 35,
+      "full_w32": 35,
+      "ar_w32": 35,
+      "factorized_w60": 35,
+      "short_w43": 35
+    }
+  },
+  "changed_source_and_test_files_this_audit": [
+    "quantum_latent/evaluation.py",
+    "tests/test_data_artifacts.py",
+    "tests/test_evaluation.py",
+    "tests/test_literature_discovery.py",
+    "tests/test_stage4c_check.py",
+    "tools/build_development_data.py",
+    "tools/check_stage4c.py",
+    "tools/literature_discovery.py"
+  ],
+  "source_sha256_after": {
+    "configs/development-small.json": "19e7c32b3172fcf78b0be1f57ea6eeb564752d748c22a93e8646ff7dc9b5aa64",
+    "configs/stage4-draft.json": "8188a2fb64d4d747fc79db88915f795b792c430666961859270a0ffd251b062b",
+    "quantum_latent/__init__.py": "88afeeec70ac493429a40236e6ed05ee664ab156626de79c1c34539272768449",
+    "quantum_latent/data.py": "b4e90ce68a5bc074b090ebaa35090eb9e8ca2dcc38649c2c02c88c1b3fc2a289",
+    "quantum_latent/evaluation.py": "678c8114ca6c41ae39db2ef7f42ec8149a141b5eb92faa5dd2fefc133aa9bfda",
+    "quantum_latent/experiment.py": "c2665a6d61c22c453bec4b15e971c3184b156cd9869e476c4baaddc146a02fae",
+    "quantum_latent/models.py": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a",
+    "quantum_latent/physics.py": "26ae8e2dc4a6d0af5592ef64e873dff4355319467c65bf8a2631c4857dc69236",
+    "quantum_latent/probes.py": "5f3338a0aabcc3778a6ccc82eab391dbf4d5360364b6a6eb76693857c1fb21dc",
+    "quantum_latent/protocol.py": "aad2e1ca6bd6542ec9baeb57c13aeba831b4a5a3e991c29d8699a45378393530",
+    "quantum_latent/training.py": "68290004cc356f46eae3b994681ffada87b00a5f6f0bcf947121794fbbb2fa00",
+    "tests/test_data_artifacts.py": "d058cca6d86354af02f37e9465358468362cca0707d76b850cc2343fd841d666",
+    "tests/test_evaluation.py": "5d682845646c62a557b96e93a1f8e9ca90292e5bb042309b7ad521062b033360",
+    "tests/test_experiment.py": "a65662db1a293af07d84600f56f5508dd0dfec14639fdd1477242ba333471658",
+    "tests/test_literature_discovery.py": "e866573627c1f07950cc71f7a7444465a789074b26c39f52102942a26240749c",
+    "tests/test_models.py": "74b93a19032206cf372e7e4605929dfc5a7972f83b0955b51c0cc0b3f5439fdb",
+    "tests/test_physics_data.py": "c589701349853bef5ce487c569a445948e1621698fd3de7d9f005d344c98a445",
+    "tests/test_probes.py": "aef9d684f129910286b98512b87dc5078011d1b20cbc259600af29dea3128674",
+    "tests/test_protocol.py": "a57ada0ad4370df349cdd5ee8fcc2a75e798fcd9af9fa8a2b25f89818f9e414a",
+    "tests/test_stage4c_check.py": "0eeb175d200f183f6d4a36a4d4e1acdd6c634e4d8103df9ed9065c5030171a30",
+    "tests/test_training.py": "372ee0d6013611e165aafc92ef7efab7dfb425b9ad4330e8f5dc6c7986d395cd",
+    "tools/build_development_data.py": "76abb84013fecfc2699b2d951ee75c38b4c3fcfdf659d4e27ae0ebbae98ebdd6",
+    "tools/build_stage4_data.py": "3bdf6e5e6f2b0d211837793f17fe3bc532f5c8672a98faff1de9bce1c28bd38c",
+    "tools/check_stage3.py": "25e15f97031b73a43425653a43b5df66eef6a02a618f47d8aafc7c2f1ed6da3f",
+    "tools/check_stage4c.py": "12711ece33f5d8a9986deee25bc0c46ae89e22988efac8dc869d6d1c57ad93e0",
+    "tools/literature_discovery.py": "e2f7d942c5d0d12f46772142a026b52b5d6dd9bcfb66491b476c9e67ef81340b"
+  },
+  "evidence_sha256": {
+    "archive-check.json": "73c1fde6f6cfdb4ec70e1737f4399d0d20218f4b8eb64d3450b29f43f407891c",
+    "baseline-tests.log": "6138de3614a5cf3721dfff38063269254e82a32498f7ffea58ca65b176db791f",
+    "environment-check.log": "5a0e0348f95aab2a232089078aeb00758c6c8e25ba023f37ad32a89c4afad84a",
+    "evaluation-oracle.json": "056686cbfa95d07b192756f2108dd605249529727811524654fe8fb621988859",
+    "evaluation-oracle.py": "48918c905635658b877d24971b22b798aa1ef6cea56bd80740a3cf7c4caece9b",
+    "integration-comparison.json": "15960240147495db7a9ddcca51aa8f5481d88413bca3a5122d82233a6a043b0e",
+    "integration.log": "09e72dc71ed25778a8f0bb2e52417f14524df6c008d58743673e84077980a22d",
+    "literature-after.json": "46f54ceb29469c2e78bcc57e9eeee9e61a83b87d46f8c40fe9a09bd94656c6ec",
+    "literature-before.json": "96f8ccef8193993f83185c0cc46e819bb84eb8a91ae110709c661e1fa3bf1b55",
+    "literature-tests.log": "bff2f7863a3162bbad0a29da999576042b8b8ec47ce98447712951806d8f37cb",
+    "physics-crosscheck.json": "57eb6e354a9f396c167dcd3bba15a1e63e86250f92028ee3a61442c456d2b071",
+    "physics_crosscheck.py": "933fd6e0617161907b39d6c0866eb44e27197768a02f9b6f24fc64952c61fde5",
+    "pilot-tests.log": "0deb29381b984e6fb5b40df60854574f60b61b44be0936c110122d38f3c43340",
+    "resume_crosscheck.json": "9b05919441366b507fc2e72dce802b209efe2167d2fae81a3a95fc4de3f97259",
+    "resume_crosscheck.py": "13e032d9b9ff91e3ba9bb9c8e03780a02ae222f1cb2a48df574288cd98dd4986",
+    "source-export-check.json": "d5fc5f64f21f2e593909054492eae89ab910f2e284e1d129e5aa1c79176d98a9",
+    "source-export-tests.log": "3bcbfbac0878ccb556186a85c5719bf1d9d30a863f6de47cf23885f43611b612",
+    "source-hashes-before.json": "5dcab071927ae06c43e9978b9ff9984376b01c109990c7af91b444b97a4afbc9",
+    "stage2-identity-check.json": "e9d1afd35d5f02d21327be5bb36f2485b25a1caff63553808a8b9e23595e25cf",
+    "unit-tests.log": "de4aef0b33146754e96c59e0fc09916b78d10da3fe075a900c3f7399e216c314"
+  },
+  "boundaries": {
+    "stage4d_started": false,
+    "protocol_frozen": false,
+    "formal_run_inventory_executed": false,
+    "final_test_used": false,
+    "network_literature_discovery": false,
+    "antigravity_used": false,
+    "remote_gpu_started": false,
+    "coursework_submitted": false,
+    "historical_artifacts_rewritten": false,
+    "user_claimed_to_have_reviewed_all_code": false
+  },
+  "remaining_limitations": [
+    "Finite tests and reviews are not proof of zero bugs.",
+    "Checkpoint files are individually atomic, not a cross-file transaction; inconsistent interruption needs explicit repair.",
+    "Full-budget cost, training dynamics and convergence acceptance remain stage4D work.",
+    "CPU/macOS verification does not establish cross-platform bitwise reproduction."
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "schema": "stage5_science_audit_v1",
+  "created_at_utc": "2026-10-31T12:58:44.371806+00:00",
+  "command": ".venv/bin/python work/stage5-audit-20261031/check-science.py",
+  "scope": {
+    "training_performed": false,
+    "final_points_generated_or_evaluated": false,
+    "quadrature_performed": false,
+    "experiment_artifacts_modified": false,
+    "independent_probe_fit": "all five random baselines plus full_w32 seed2026110102 epoch200; 256 and frozen-map 128 shots",
+    "independent_mc": "one saved checkpoint; all 20 repeats; same registered random streams",
+    "limitations": "Consistency audit of fixed development artifacts; no new independent data, trained seed or quadrature accuracy bound. Encoder/decoder and initialization use production model code."
+  },
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.2",
+    "torch": "2.13.0",
+    "torch_num_threads": 1
+  },
+  "source_sha256": {
+    "work/stage5-audit-20261031/check-science.py": "ca681b692286f26f909a3139a6f32e941141e8816e2363f95fa05b0ec77a3119",
+    "quantum_latent/models.py": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a",
+    "quantum_latent/experiment.py": "c2665a6d61c22c453bec4b15e971c3184b156cd9869e476c4baaddc146a02fae",
+    "quantum_latent/physics.py": "26ae8e2dc4a6d0af5592ef64e873dff4355319467c65bf8a2631c4857dc69236",
+    "quantum_latent/probes.py": "5f3338a0aabcc3778a6ccc82eab391dbf4d5360364b6a6eb76693857c1fb21dc",
+    "quantum_latent/evaluation.py": "4ade282b5ecc8b1f5b99993cd21938541769cba289a1d2b50d7b9ac93956c57d",
+    "quantum_latent/training.py": "68290004cc356f46eae3b994681ffada87b00a5f6f0bcf947121794fbbb2fa00",
+    "tools/check_stage4c.py": "12711ece33f5d8a9986deee25bc0c46ae89e22988efac8dc869d6d1c57ad93e0",
+    "tools/check_stage4d.py": "f6cc85fb2ffedd115394514064acdc16649ffea289c2f7e0b82eb2798da052e7",
+    "tools/run_stage5.py": "6dafe4bcff5e96cdcd347ee47d3505e5b27f2677f26a760e0c1148ec792fb2d9"
+  },
+  "input_sha256": {
+    "work/stage5-main-20261031/run-01/results.json": "7a830e3f34e4b51d5c78dc950c90200876413f2b05f9d52230a589c927accc77",
+    "data/development-stage4c-20261031/arrays.npz": "6349542ffa5ac1cc9c31e2b511eea69797c606dfe64e71b4937e91416cad495c",
+    "data/development-stage4c-20261031/manifest.json": "5460a5bf01e104d4b97be7897f68fd028b8bc21a128cf2c4b229c64a4560863b",
+    "work/stage5-main-20261031/run-01/runs/core-full_w32-seed2026110102/epoch-000200.pt": "a9ce6b8adeac8f7920550a12c1c7819d00cc21e1038bf848f435351a2da32479"
+  },
+  "split_and_target_checks": {
+    "counts": [
+      35,
+      7,
+      7
+    ],
+    "disjoint_complete_partition": true,
+    "bank_shapes": {
+      "samples": [
+        49,
+        256,
+        8
+      ],
+      "readout_samples": [
+        49,
+        256,
+        8
+      ]
+    },
+    "banks_identical": false,
+    "registered_banks": {
+      "vae": {
+        "shots_per_point": 256,
+        "measurement_seed": 2026102901
+      },
+      "readout": {
+        "shots_per_point": 256,
+        "measurement_seed": 2026102903
+      }
+    },
+    "max_target_probability_observable_absolute_difference": 0.0
+  },
+  "paired_initial_encoders": {
+    "vae_initializations_checked": 25,
+    "seeds": 5,
+    "comparisons_to_first_configuration_of_same_seed": 20,
+    "max_encoder_parameter_absolute_difference": 0.0
+  },
+  "independent_random_baseline_probes": {
+    "2026110101": {
+      "selected_alpha_matches": true,
+      "max_feature_or_rmse_absolute_difference": 0.0
+    },
+    "2026110102": {
+      "selected_alpha_matches": true,
+      "max_feature_or_rmse_absolute_difference": 0.0
+    },
+    "2026110103": {
+      "selected_alpha_matches": true,
+      "max_feature_or_rmse_absolute_difference": 0.0
+    },
+    "2026110104": {
+      "selected_alpha_matches": true,
+      "max_feature_or_rmse_absolute_difference": 0.0
+    },
+    "2026110105": {
+      "selected_alpha_matches": true,
+      "max_feature_or_rmse_absolute_difference": 0.0
+    }
+  },
+  "trained_checkpoint": {
+    "run_id": "core-full_w32-seed2026110102",
+    "epoch": 200,
+    "probe": {
+      "selected_alpha_matches": true,
+      "max_feature_or_rmse_absolute_difference": 0.0
+    },
+    "monte_carlo": {
+      "repeats": 20,
+      "points": 7,
+      "shots_per_point": 256,
+      "donor_bijection_no_self_split_and_within_point_invariants": true,
+      "max_per_point_rate_nll_probability_absolute_difference": 0.0
+    }
+  },
+  "all_checks_passed": true
+}

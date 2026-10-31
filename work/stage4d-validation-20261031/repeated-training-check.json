@@ -1,0 +1,258 @@
+{
+  "status": "passed",
+  "purpose": "same_seed_reproducibility_after_numerical_evaluator_revision",
+  "independent_training_seeds": 1,
+  "checkpoints_compared": 28,
+  "training_source_changed": false,
+  "rows": {
+    "development-core-factorized_w32-seed2026103101": {
+      "50": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "100": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "200": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "400": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      }
+    },
+    "development-core-short_w32-seed2026103101": {
+      "50": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "100": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "200": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "400": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      }
+    },
+    "development-core-full_w32-seed2026103101": {
+      "50": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "100": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "200": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "400": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      }
+    },
+    "development-core-ar_w32-seed2026103101": {
+      "50": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "100": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "200": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "400": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      }
+    },
+    "development-core-factorized_w60-seed2026103101": {
+      "50": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "100": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "200": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "400": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      }
+    },
+    "development-core-short_w43-seed2026103101": {
+      "50": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "100": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "200": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "400": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      }
+    },
+    "development-warmup-full_w32-seed2026103101": {
+      "50": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "100": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "200": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      },
+      "400": {
+        "epoch": true,
+        "model_state": true,
+        "optimizer_state": true,
+        "history": true,
+        "rng_states": true,
+        "training_contract_without_source_hashes": true
+      }
+    }
+  },
+  "source_hashes_changed": [
+    "quantum_latent/evaluation.py",
+    "quantum_latent/freeze.py",
+    "tools/check_stage4d.py",
+    "requirements-macos.in",
+    "requirements-macos.lock"
+  ],
+  "inputs_sha256": {
+    "run-01": "1c58a94b36152e59f1a8221aee9761012f28d5ca0f97b073d1c7d87999e33640",
+    "run-02": "9704cd76c7366a9161eb8d15a29462c85d0394c6d4b491ea862127d0fd4e965d"
+  }
+}

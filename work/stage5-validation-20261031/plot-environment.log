@@ -1,0 +1,25 @@
+Using CPython 3.12.13 interpreter at: .venv/bin/python
+Creating virtual environment at: work/.stage5-plot-venv
+Activate with: source work/.stage5-plot-venv/bin/activate
+Using Python 3.12.13 environment at: work/.stage5-plot-venv
+Resolved 12 packages in 313ms
+Downloading matplotlib (8.9MiB)
+Downloading pillow (4.6MiB)
+Downloading fonttools (3.0MiB)
+ Downloaded fonttools
+ Downloaded pillow
+ Downloaded matplotlib
+Prepared 6 packages in 1.68s
+Installed 12 packages in 59ms
+ + contourpy==1.4.0
+ + cycler==0.12.1
+ + fonttools==4.68.0
+ + kiwisolver==1.5.1
+ + matplotlib==3.11.2
+ + numpy==2.5.4
+ + packaging==26.3
+ + pillow==13.0.0
+ + pyparsing==3.3.3
+ + python-dateutil==3.0.0
+ + six==1.17.0
+ + tzdata==2026.6

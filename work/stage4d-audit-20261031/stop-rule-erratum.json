@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "stage4-v1.0-E01",
+  "scope": "documentation_only",
+  "applies_to": {
+    "path": "work/stage4-frozen-v1.0/protocol-v1.0.json",
+    "sha256": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806"
+  },
+  "original_draft": {
+    "path": "work/stage4-frozen-v1.0/draft.json",
+    "sha256": "900cbb5e5329bb0f1acb66b744ed00ee6504b9f6097a2378434ac2217fb368b0"
+  },
+  "original_manifest": {
+    "path": "work/stage4-frozen-v1.0/manifest.json",
+    "sha256": "df37dd4fcd0c9ae9772eb6ed829c7dcd3c264499943403670f3feff2bf98d727"
+  },
+  "corrected_active_draft": {
+    "path": "configs/stage4-draft.json",
+    "sha256": "aab8f16b3679515f8a1bf285ba6cbdb2b7ff6dfadacfe337368cce8372b9267e"
+  },
+  "json_pointer": "/distribution_evaluation/stop_rule",
+  "old": "Require two consecutive adjacent-order comparisons to satisfy both tolerances; use first qualifying higher order (96 or 128). Otherwise unresolved; empirical stability, not a rigorous error bound.",
+  "new": "Require two consecutive adjacent-order comparisons to satisfy both tolerances; use the first qualifying higher order in quadrature_orders. Otherwise unresolved; empirical stability, not a rigorous error bound.",
+  "reason": "The explanatory text retained the original 96/128 upper orders after the accepted v0.2 numerical revision expanded quadrature_orders through 512. The runtime already iterates over the registered array.",
+  "application": "Read frozen protocol v1.0 together with this erratum. Only the stated prose is superseded; no frozen file is modified and no new acceptance run is claimed.",
+  "unchanged": [
+    "quadrature_orders",
+    "all tolerances and the two-consecutive-comparisons rule",
+    "runtime source",
+    "training and evaluation settings",
+    "development data",
+    "acceptance receipts and experimental results"
+  ],
+  "receipt_boundary": "The existing acceptance receipt covers the original frozen draft SHA only. Do not pair it with the corrected active draft to create a new freeze.",
+  "resolves": "work/stage4d-audit-20261031/review.json",
+  "verification_command": ".venv/bin/python work/stage4d-audit-20261031/verify_erratum.py"
+}

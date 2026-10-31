@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "purpose": "actual_antigravity_review_and_codex_adjudication",
+  "record_type": "Codex transcription and assessment of a completed Antigravity UI report, not a file authored by Antigravity",
+  "tool": "Antigravity desktop",
+  "model_displayed_in_ui": "Gemini 3.8 Flash Medium",
+  "conversation_title": "Quantum Latent Stage 4D Code Review",
+  "conversation_id": "973ce2aa-ec40-4bf6-ad74-45d335f16272",
+  "review_date": "2026-10-31",
+  "completed_report_ui_duration": "Worked for 8m",
+  "authorization": "User explicitly requested a trial independent Antigravity review of this project.",
+  "scope": [
+    "quantum_latent/evaluation.py",
+    "quantum_latent/experiment.py",
+    "quantum_latent/protocol.py",
+    "quantum_latent/freeze.py",
+    "quantum_latent/probes.py",
+    "tools/check_stage4d.py",
+    "tools/freeze_protocol.py",
+    "related model/data code and tests",
+    "frozen protocol, acceptance receipt, inventory and source snapshots"
+  ],
+  "prompt_summary": "Read-only review for actual numerical, data isolation, reproducibility, failure-handling or frozen-evidence bugs. Give concrete triggers and evidence; distinguish confirmed bugs, known limits and optional improvements. Exclude known E01 prose issue. No edits, uploads, installs, full training, final-test access or git writes.",
+  "observed_actions": [
+    "Read key source files and test suites through UI-reported file-reading tools",
+    "Ran local source/frozen-file SHA comparisons",
+    "Reconstructed frozen protocol fields and compared JSON contracts",
+    "Checked planned inventory and acceptance receipt consistency",
+    "Compared current and frozen drafts"
+  ],
+  "test_execution": {
+    "antigravity_tests_completed": false,
+    "observed_error": "zsh:1: operation not permitted: .venv/bin/python",
+    "subsequent_request": "The UI requested approval to run the unit-test command. Codex declined that request and directed static review; no permission setting was expanded.",
+    "local_codex_tests": 172,
+    "local_codex_test_log": "work/stage4d-audit-20261031/erratum-unit-tests.log",
+    "local_codex_test_log_sha256": "e2211604791904cbf7597db9fd1a6cefceb1ea62de8e2dcdf28da03a97fae99f",
+    "historical_pilot_regressions_rerun_this_followup": false
+  },
+  "completed_report_conclusion": "No new confirmed bug excluding E01.",
+  "optional_suggestions": [
+    {
+      "suggestion": "Increase marginal_log_probs chunk_size from 4096 to 16384 or 32768 to reduce loop overhead.",
+      "assessment": "Plausible optional performance tuning; no speedup benchmark or numerical equivalence experiment was supplied. The current bound limits memory and does not invalidate results. No change made to frozen runtime.",
+      "source": "quantum_latent/evaluation.py:119-136"
+    },
+    {
+      "suggestion": "Make the direct-observable baseline metric scaling explicit when presenting results.",
+      "assessment": "Presentation reminder, not a code bug. Both direct and probe rmse fields use original physical units; the probe also records separately named standardized summaries. Do not compare different metric fields or claim all probe RMSE is standardized.",
+      "source": "quantum_latent/probes.py:222-261; tools/check_stage4d.py:146-150"
+    }
+  ],
+  "known_limits_repeated": [
+    "Empirical GH stability is not a rigorous error bound",
+    "One development seed is not multi-seed evidence",
+    "Atomic replacement is per file; an interrupted milestone/latest sequence can reject resume rather than overwrite an existing milestone"
+  ],
+  "codex_corrections_to_external_wording": [
+    "Hash consistency does not establish authenticity or prove that a run occurred; the external report phrasing about tamper protection and a closed evidence chain is too strong.",
+    "A held-out development split and 128-shot subset do not by themselves establish unbiased scientific evaluation; the external report used that term too broadly.",
+    "The approximately 180-second cost is the factorized_w60 full evaluation block, including both checkpoint budgets and all attempted quadrature orders, not a separately measured 400-epoch-only cost.",
+    "The follow-up local tests were run by Codex, not personally by LI Shaokang; no claim is made that the user authored or reviewed all code.",
+    "A hard-interrupted checkpoint must be preserved and diagnosed; the external report suggestion to clean an incomplete checkpoint is not adopted as permission to delete artifacts."
+  ],
+  "local_metric_crosscheck": {
+    "primary_rmse_with_and_without_scale_equal": true,
+    "rmse": {
+      "C1": 2.23606797749979,
+      "C2": 3.1622776601683795,
+      "m2": 4.123105625617661
+    },
+    "scaled_extra_fields": [
+      "mean_standardized_mse",
+      "mean_standardized_rmse"
+    ]
+  },
+  "freeze_and_erratum_verification": "work/stage4d-audit-20261031/erratum-verification.json",
+  "followup_status": "A previously queued clarification triggered a redundant second response after the complete first report. Codex stopped that continuation; its partial public response also stated no new confirmed bug and is not treated as a second completed review.",
+  "outcome": "No new actionable bug demonstrated; E01 remains the only confirmed correction. Optional suggestions not implemented.",
+  "future_use": "Do not invoke Antigravity routinely for subsequent stages; reconsider for a concrete unresolved problem or a new explicit user request.",
+  "runtime_modified": false,
+  "frozen_bundle_modified": false,
+  "formal_experiments_started": false,
+  "final_test_used": false,
+  "pushed": false
+}

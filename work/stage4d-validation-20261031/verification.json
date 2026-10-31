@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "purpose": "stage4d_acceptance_and_protocol_freeze",
+  "created_at_utc": "2026-10-30T18:08:36.798343+00:00",
+  "status": "passed",
+  "git": {
+    "branch": "main",
+    "head": "38547ebdb561d87efb0521222de26fa8f223008b",
+    "working_tree": "uncommitted prior 4C/audit and current 4D work preserved",
+    "commit_created": false,
+    "pushed": false
+  },
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.2",
+    "scipy": "1.18.0",
+    "torch": "2.13.0",
+    "device": "cpu",
+    "threads": 1,
+    "dependency_packages_checked": 12
+  },
+  "test_counts": {
+    "unit-tests.log": 163,
+    "unit-tests-with-guards.log": 166,
+    "unit-tests-final.log": 172,
+    "pilot-tests.log": 5,
+    "pilot-tests-final.log": 5
+  },
+  "source_export": {
+    "file_count": 226,
+    "current_tests": 172,
+    "historical_regression": 5,
+    "existing_interpreter": true,
+    "fresh_environment": false
+  },
+  "acceptance_attempts": [
+    {
+      "directory": "run-01",
+      "status": "rejected",
+      "wall_seconds": 139.44818616705015,
+      "reason": "three checkpoint quadrature checks unresolved at maximum order 128"
+    },
+    {
+      "directory": "run-02",
+      "status": "accepted",
+      "wall_seconds": 320.7129720830126,
+      "checks": {
+        "full_budget_runs_complete": true,
+        "resume_boundary_verified": true,
+        "evaluation_finite_and_recorded": true,
+        "quadrature_accepted": true,
+        "source_and_data_unchanged": true
+      }
+    }
+  ],
+  "development_training_seed": 2026103101,
+  "configurations_per_attempt": 7,
+  "epochs_per_configuration": 400,
+  "batch_updates_per_attempt": 98000,
+  "same_seed_repetition_is_not_independent": true,
+  "source_sha256": {
+    "quantum_latent/__init__.py": "88afeeec70ac493429a40236e6ed05ee664ab156626de79c1c34539272768449",
+    "quantum_latent/data.py": "b4e90ce68a5bc074b090ebaa35090eb9e8ca2dcc38649c2c02c88c1b3fc2a289",
+    "quantum_latent/physics.py": "26ae8e2dc4a6d0af5592ef64e873dff4355319467c65bf8a2631c4857dc69236",
+    "quantum_latent/models.py": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a",
+    "quantum_latent/training.py": "68290004cc356f46eae3b994681ffada87b00a5f6f0bcf947121794fbbb2fa00",
+    "quantum_latent/experiment.py": "c2665a6d61c22c453bec4b15e971c3184b156cd9869e476c4baaddc146a02fae",
+    "quantum_latent/evaluation.py": "4ade282b5ecc8b1f5b99993cd21938541769cba289a1d2b50d7b9ac93956c57d",
+    "quantum_latent/probes.py": "5f3338a0aabcc3778a6ccc82eab391dbf4d5360364b6a6eb76693857c1fb21dc",
+    "quantum_latent/protocol.py": "aad2e1ca6bd6542ec9baeb57c13aeba831b4a5a3e991c29d8699a45378393530",
+    "quantum_latent/freeze.py": "cb1287f7cef30d8898607f6f4c2bfd3a29a3aa3e54fefcf7106883076dbef0a6",
+    "tools/build_development_data.py": "76abb84013fecfc2699b2d951ee75c38b4c3fcfdf659d4e27ae0ebbae98ebdd6",
+    "tools/build_stage4_data.py": "3bdf6e5e6f2b0d211837793f17fe3bc532f5c8672a98faff1de9bce1c28bd38c",
+    "tools/check_stage3.py": "25e15f97031b73a43425653a43b5df66eef6a02a618f47d8aafc7c2f1ed6da3f",
+    "tools/check_stage4c.py": "12711ece33f5d8a9986deee25bc0c46ae89e22988efac8dc869d6d1c57ad93e0",
+    "tools/check_stage4d.py": "f6cc85fb2ffedd115394514064acdc16649ffea289c2f7e0b82eb2798da052e7",
+    "tools/freeze_protocol.py": "56ac253b63ac78dbc08b87ec739f9c460f7125b113ab1b449188c20ecd927dde",
+    "requirements-macos.in": "30527ff488a8c2726665cb8669d90032bfd1218405818a70ad66bd0cfd178bec",
+    "requirements-macos.lock": "f94b4ad33939deb8c4a5b9c377a2a53304c0933d0f6be72c8c3eebe6579646fe"
+  },
+  "dataset_id": "3e203487ab9fdb0b11d3b1034cde46b0f6bc183002b61e3682aec63cfbbe89b3",
+  "freeze": {
+    "status": "verified",
+    "purpose": "stage4_protocol_freeze",
+    "protocol_version": "1.0",
+    "dataset_id": "3e203487ab9fdb0b11d3b1034cde46b0f6bc183002b61e3682aec63cfbbe89b3",
+    "planned_runs": 39,
+    "source_files": 18,
+    "protocol_sha256": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806",
+    "current_source_matches": true,
+    "final_test_used": false,
+    "main_experiments_started": false
+  },
+  "final_test_created": false,
+  "final_test_used": false,
+  "main_experiments_started": false,
+  "remaining_scientific_limits": [
+    "Development acceptance is one seed, not a scientific comparison across independent training seeds.",
+    "Empirical quadrature stability is not a rigorous integration error bound; unresolved future cases remain recorded.",
+    "Training budget sensitivity remains for stage 5/6; 200/400 are fixed report checkpoints, not proof of convergence.",
+    "Runtime extrapolation uses one seed and one representative warmup configuration."
+  ],
+  "commands": [
+    ".venv/bin/python -m unittest discover -s tests -v",
+    ".venv/bin/python -m unittest discover -s work/topic-a-pilot-20261025 -p test_pilot.py -v",
+    "uv pip check --python .venv/bin/python",
+    ".venv/bin/python tools/check_stage4d.py --protocol configs/stage4-draft.json --data data/development-stage4c-20261031 --output work/stage4d-validation-20261031/run-02",
+    ".venv/bin/python tools/freeze_protocol.py --protocol configs/stage4-draft.json --data data/development-stage4c-20261031 --acceptance work/stage4d-validation-20261031/run-02/acceptance.json --output work/stage4-frozen-v1.0",
+    ".venv/bin/python tools/freeze_protocol.py --verify work/stage4-frozen-v1.0"
+  ],
+  "artifact_sha256": {
+    "unit-tests.log": "48b170f4f543b59c2a1c56b15cfe43d2cccd73a3624efbe0b31436ff5d880c85",
+    "unit-tests-with-guards.log": "e7642e22e6d41e2f8fa75aafcad44dab55ba35cce9361f06e5040c0536124599",
+    "unit-tests-final.log": "f511af40248fa1c8c872635a86343513aab9fd241f625d6f37ea5491b9d5c96e",
+    "pilot-tests.log": "97af47d16f7d6e06148a1b35dca9e7b87957cb2df59c07de7804a665bdea4d6c",
+    "pilot-tests-final.log": "65534031ac4a1bfb2fdb742ed7789bc89901a2c720ee2acff7fa97091df0e04f",
+    "run-01/acceptance.json": "430d29cb75f8c388f5041a0240d3cf53f9702cceece6ded05fce493e9c3990f2",
+    "run-02/acceptance.json": "d3f9bdb4b16491e4b3c21729e72db7925980b2a7e24cd6bba321f2381a87c4bf",
+    "freeze-check.json": "9e5c09bc16d97715bb88c228f5551ce8be0190e24d30198914ae7d6ebd7ca12c",
+    "frozen-source-check.json": "0cfd38c660b7d142e48d7fcefdf9a3d2f5c5d2606dafe0aa9655fad5788fe87f",
+    "source-export-check.json": "5a90948abedc37cd7cea3c8f6eeb162a669be8559df80dfa48493d904ec1888f",
+    "source-export-tests.log": "0dd8ed424a6e88cab91f74557939a09f930b197ad3063c90e7842ef731b4dfdf",
+    "repeated-training-check.json": "3c0767126362ac8a1e8ecbdc8df2c22b1552e07a12f9a9345cd19bb748cdfa21",
+    "resource-estimate.json": "e4c55174bbffc184bf5caf0ec4d30af39c3d6aec92c5fe44fba1eec5d38a5cff",
+    "quadrature-investigation-summary.json": "52e30954c54652a5146a598f6ea0e85c465ff4e9dc1518412d0df6cd8f6242ff",
+    "environment-check.log": "74265cd62360da408fefd086170e390c867714a452b2b794c30b2c99454a9c77",
+    "dependency-sync.log": "b0d86f13f94907eec3c33af761114d9250e7f5aa76f50fbfaf3204a12d8fec13"
+  }
+}

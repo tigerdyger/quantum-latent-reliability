@@ -1,0 +1,95 @@
+{
+  "purpose": "pre4d_independent_synthetic_resume_audit",
+  "created_at_utc": "2026-10-30T17:09:54.218388+00:00",
+  "status": "passed",
+  "final_test_used": false,
+  "physical_data_used": false,
+  "persistent_weights_saved": false,
+  "environment": {
+    "python": "3.12.13",
+    "torch": "2.13.0",
+    "device": "cpu"
+  },
+  "source_sha256": {
+    "work/pre4d-audit-20261031/resume_crosscheck.py": "13e032d9b9ff91e3ba9bb9c8e03780a02ae222f1cb2a48df574288cd98dd4986",
+    "quantum_latent/models.py": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a",
+    "quantum_latent/experiment.py": "c2665a6d61c22c453bec4b15e971c3184b156cd9869e476c4baaddc146a02fae"
+  },
+  "cases": [
+    {
+      "latent_dim": 0,
+      "training_snapshots": 8,
+      "validation_snapshots": 4,
+      "batch_size": 3,
+      "batch_sizes_per_epoch": [
+        3,
+        3,
+        2
+      ],
+      "continuous_epochs": 12,
+      "resumed_epochs": [
+        5,
+        7
+      ],
+      "beta_schedule": "warmup10",
+      "crosses_beta_one_at_epoch": 10,
+      "validation_epochs": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "milestone_epochs": [
+        5,
+        10,
+        12
+      ],
+      "compared_checkpoints": [
+        "latest.pt",
+        "epoch-000005.pt",
+        "epoch-000010.pt",
+        "epoch-000012.pt"
+      ],
+      "all_nested_fields_exactly_equal": true,
+      "model_optimizer_rng_history_checked": true
+    },
+    {
+      "latent_dim": 2,
+      "training_snapshots": 8,
+      "validation_snapshots": 4,
+      "batch_size": 3,
+      "batch_sizes_per_epoch": [
+        3,
+        3,
+        2
+      ],
+      "continuous_epochs": 12,
+      "resumed_epochs": [
+        5,
+        7
+      ],
+      "beta_schedule": "warmup10",
+      "crosses_beta_one_at_epoch": 10,
+      "validation_epochs": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "milestone_epochs": [
+        5,
+        10,
+        12
+      ],
+      "compared_checkpoints": [
+        "latest.pt",
+        "epoch-000005.pt",
+        "epoch-000010.pt",
+        "epoch-000012.pt"
+      ],
+      "all_nested_fields_exactly_equal": true,
+      "model_optimizer_rng_history_checked": true
+    }
+  ],
+  "temporary_artifacts_removed": true
+}

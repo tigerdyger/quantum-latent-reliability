@@ -1,0 +1,15 @@
+{
+  "status": "verified",
+  "purpose": "stage4_protocol_freeze",
+  "protocol_version": "1.0",
+  "dataset_id": "3e203487ab9fdb0b11d3b1034cde46b0f6bc183002b61e3682aec63cfbbe89b3",
+  "planned_runs": 39,
+  "source_files": 18,
+  "protocol_sha256": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806",
+  "current_source_matches": true,
+  "final_test_used": false,
+  "main_experiments_started": false,
+  "imported_freeze_module": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage4-frozen-v1.0/source/quantum_latent/freeze.py",
+  "frozen_protocol_adapter_runs": 39,
+  "training_executed": false
+}

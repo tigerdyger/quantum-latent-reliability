@@ -1,0 +1,26 @@
+{
+  "historical_data": "data/development-stage2-20261026",
+  "config": "configs/development-small.json",
+  "new_temporary_data_removed": true,
+  "all_verification_fields_equal": true,
+  "verification": {
+    "status": "verified",
+    "purpose": "development_only",
+    "dataset_id": "bc41b597b81d72f8141b3ad05fb2a98e7da1cbf7806e0c8444416cb5a569aff3",
+    "samples_shape": [
+      9,
+      256,
+      8
+    ],
+    "splits": {
+      "train": 5,
+      "validation": 2,
+      "development_holdout": 2
+    },
+    "minimum_gap": 0.01856695303328415,
+    "maximum_residual": 1.812756782563952e-14,
+    "maximum_normalization_error": 1.2212453270876722e-15,
+    "training_runs": 0,
+    "final_test_created": false
+  }
+}

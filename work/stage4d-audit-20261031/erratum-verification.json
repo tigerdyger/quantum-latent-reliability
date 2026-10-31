@@ -1,0 +1,26 @@
+{
+  "status": "verified",
+  "erratum_id": "stage4-v1.0-E01",
+  "erratum_sha256": "09ddef57abeaf9c7ea583df85491e46cf98ff1b97dc3232835598b7c871f68a7",
+  "changed_json_paths": [
+    "/distribution_evaluation/stop_rule"
+  ],
+  "frozen_bundle_unchanged": true,
+  "runtime_unchanged": true,
+  "planned_runs_unchanged": true,
+  "development_spec_unchanged": true,
+  "freeze_verification": {
+    "status": "verified",
+    "purpose": "stage4_protocol_freeze",
+    "protocol_version": "1.0",
+    "dataset_id": "3e203487ab9fdb0b11d3b1034cde46b0f6bc183002b61e3682aec63cfbbe89b3",
+    "planned_runs": 39,
+    "source_files": 18,
+    "protocol_sha256": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806",
+    "current_source_matches": true,
+    "final_test_used": false,
+    "main_experiments_started": false
+  },
+  "training_rerun": false,
+  "final_test_used": false
+}

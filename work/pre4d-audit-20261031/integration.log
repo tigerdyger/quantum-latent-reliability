@@ -1,0 +1,7 @@
+{
+  "status": "complete",
+  "short_model_runs": 6,
+  "epochs_per_model": 2,
+  "wall_seconds": 16.977053874987178,
+  "final_test_used": false
+}

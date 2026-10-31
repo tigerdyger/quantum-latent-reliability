@@ -1,0 +1,43 @@
+START development-core-factorized_w32-seed2026103101
+EVALUATE development-core-factorized_w32-seed2026103101 epoch=50
+EVALUATE development-core-factorized_w32-seed2026103101 epoch=100
+EVALUATE development-core-factorized_w32-seed2026103101 epoch=200
+EVALUATE development-core-factorized_w32-seed2026103101 epoch=400
+COMPLETE development-core-factorized_w32-seed2026103101
+START development-core-short_w32-seed2026103101
+EVALUATE development-core-short_w32-seed2026103101 epoch=50
+EVALUATE development-core-short_w32-seed2026103101 epoch=100
+EVALUATE development-core-short_w32-seed2026103101 epoch=200
+EVALUATE development-core-short_w32-seed2026103101 epoch=400
+COMPLETE development-core-short_w32-seed2026103101
+START development-core-full_w32-seed2026103101
+EVALUATE development-core-full_w32-seed2026103101 epoch=50
+EVALUATE development-core-full_w32-seed2026103101 epoch=100
+EVALUATE development-core-full_w32-seed2026103101 epoch=200
+EVALUATE development-core-full_w32-seed2026103101 epoch=400
+COMPLETE development-core-full_w32-seed2026103101
+START development-core-ar_w32-seed2026103101
+EVALUATE development-core-ar_w32-seed2026103101 epoch=50
+EVALUATE development-core-ar_w32-seed2026103101 epoch=100
+EVALUATE development-core-ar_w32-seed2026103101 epoch=200
+EVALUATE development-core-ar_w32-seed2026103101 epoch=400
+COMPLETE development-core-ar_w32-seed2026103101
+START development-core-factorized_w60-seed2026103101
+EVALUATE development-core-factorized_w60-seed2026103101 epoch=50
+EVALUATE development-core-factorized_w60-seed2026103101 epoch=100
+EVALUATE development-core-factorized_w60-seed2026103101 epoch=200
+EVALUATE development-core-factorized_w60-seed2026103101 epoch=400
+COMPLETE development-core-factorized_w60-seed2026103101
+START development-core-short_w43-seed2026103101
+EVALUATE development-core-short_w43-seed2026103101 epoch=50
+EVALUATE development-core-short_w43-seed2026103101 epoch=100
+EVALUATE development-core-short_w43-seed2026103101 epoch=200
+EVALUATE development-core-short_w43-seed2026103101 epoch=400
+COMPLETE development-core-short_w43-seed2026103101
+START development-warmup-full_w32-seed2026103101
+EVALUATE development-warmup-full_w32-seed2026103101 epoch=50
+EVALUATE development-warmup-full_w32-seed2026103101 epoch=100
+EVALUATE development-warmup-full_w32-seed2026103101 epoch=200
+EVALUATE development-warmup-full_w32-seed2026103101 epoch=400
+COMPLETE development-warmup-full_w32-seed2026103101
+{"status": "rejected", "wall_seconds": 139.44818616705015, "checks": {"full_budget_runs_complete": true, "resume_boundary_verified": true, "evaluation_finite_and_recorded": true, "quadrature_accepted": false, "source_and_data_unchanged": true}, "final_test_used": false}

@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "cutoff_date": "2026-10-25",
+  "exported_records": 3,
+  "unique_records": 3,
+  "source_failures": 0,
+  "offline_adapter_test": true,
+  "injected_first_published": "2026-10-26T00:00:00Z",
+  "network_used": false,
+  "defect": "Post-cutoff records accepted as successful exports"
+}

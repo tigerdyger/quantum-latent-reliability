@@ -1,0 +1,51 @@
+{
+  "status": "verified",
+  "scope": "rebuild same 49 development points; no model training or final-point data",
+  "files": {
+    "protocol.json": {
+      "original_sha256": "da56e1324886e7dfbea0f79da4253a1f130c28d791139683e699052b39895d0d",
+      "reproduced_sha256": "da56e1324886e7dfbea0f79da4253a1f130c28d791139683e699052b39895d0d",
+      "identical": true
+    },
+    "manifest.json": {
+      "original_sha256": "5460a5bf01e104d4b97be7897f68fd028b8bc21a128cf2c4b229c64a4560863b",
+      "reproduced_sha256": "5460a5bf01e104d4b97be7897f68fd028b8bc21a128cf2c4b229c64a4560863b",
+      "identical": true
+    },
+    "arrays.npz": {
+      "original_sha256": "6349542ffa5ac1cc9c31e2b511eea69797c606dfe64e71b4937e91416cad495c",
+      "reproduced_sha256": "6349542ffa5ac1cc9c31e2b511eea69797c606dfe64e71b4937e91416cad495c",
+      "identical": true
+    }
+  },
+  "dataset_verification": {
+    "status": "verified",
+    "purpose": "stage4_development_only",
+    "dataset_id": "3e203487ab9fdb0b11d3b1034cde46b0f6bc183002b61e3682aec63cfbbe89b3",
+    "points": 49,
+    "splits": {
+      "train": 35,
+      "validation": 7,
+      "development_holdout": 7
+    },
+    "bank_shapes": {
+      "samples": [
+        49,
+        256,
+        8
+      ],
+      "readout_samples": [
+        49,
+        256,
+        8
+      ]
+    },
+    "minimum_gap": 0.005884973029557372,
+    "maximum_residual": 1.868701973014786e-14,
+    "final_test_created": false
+  },
+  "planned_core_runs": 30,
+  "data_directory": "/Users/shaokang/workplace/quantum-latent-reliability/data/development-stage5-reproduction-check-20261031",
+  "generation_protocol": "work/stage5-validation-20261031/development-generation-protocol.json",
+  "final_test_used": false
+}

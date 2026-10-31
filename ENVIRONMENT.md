@@ -1,6 +1,6 @@
 # 本地开发环境
 
-独立环境位于仓库根目录的 `.venv/`，不再使用 PA1 的 Python 环境。2026-10-26 在 Apple Silicon、macOS 26.6.2 上验证：Python 3.12.13、NumPy 2.5.2、PyTorch 2.13.0；11 个依赖包兼容性检查及原有五项单元测试通过。
+独立环境位于仓库根目录的 `.venv/`。开发平台为 Apple Silicon、macOS 26.6.2，版本固定为 Python 3.12.13、NumPy 2.5.2、PyTorch 2.13.0、SciPy 1.18.0。SciPy 用于高阶 Gauss–Hermite 节点与权重计算。
 
 ## 安装
 
@@ -12,9 +12,11 @@
 
 `.python-version` 固定 Python 版本；`requirements-macos.in` 列出直接依赖；`requirements-macos.lock` 固定本次解析的完整依赖版本与安装包 SHA-256。无需激活环境，直接调用 `.venv/bin/python` 即可。
 
+当前锁文件包含 12 个依赖包；本地 `uv pip check` 对这 12 个包的兼容性检查通过。此前审查记录中的 11 个包对应加入 SciPy 前的环境。
+
 ## 检查
 
-从仓库根目录运行新物理/数据/保存与文献入口测试（2026-10-26 共 40 项通过）：
+从仓库根目录运行物理、数据、模型、训练、评价与文献入口测试：
 
 `.venv/bin/python -m unittest discover -s tests -v`
 
@@ -24,11 +26,11 @@
 
 测试包括掩码、概率归一化、短步优化、latent 连接对照和物理数据检查，不执行完整模型训练。环境隔离已检查：没有继承系统 site-packages，NumPy 和 PyTorch 均从本仓库 `.venv` 导入。
 
-2026-10-27 阶段 3 在同一环境重新验证：`tests/` 共 67 项通过，历史试跑 5 项另行通过。新增的有界开发运行命令与来源散列见 [阶段 3](work/STAGE3.md)，不需要安装新依赖。
-
-2026-10-31 授权同步前重新执行上述两组测试，67 项及 5 项分别通过，`uv pip check` 的 11 个依赖包兼容性检查通过；日志及命令见[本次验证索引](work/pre-push-validation-20261031/verification.json)。本次未重建或升级环境。
-
 文献检索入口只需要 Python 标准库，SFM 依赖快照含 `fcntl`，目前支持 macOS/Linux，未处理 Windows 原生兼容。
+
+训练和评价实现限定 CPU，训练为 float32，积分节点、累加及 ridge 为 float64。运行命令见[阶段 3](work/STAGE3.md)、[阶段 4C](work/STAGE4C.md)与[阶段 4D](work/STAGE4D.md)，原有测试和依赖兼容性证据见[审查记录](work/PRE4D_AUDIT.md)。
+
+阶段五图表使用独立的 `work/.stage5-plot-venv/`，Python 3.12.13、Matplotlib 3.11.2，完整版本清单见 [plot-requirements.txt](work/stage5-validation-20261031/plot-requirements.txt)。该环境只读取已保存的结果并绘图；模型计算继续使用根目录固定环境。复建绘图环境可用 `uv venv --python 3.12.13 work/.stage5-plot-venv`，再运行 `uv pip sync --python work/.stage5-plot-venv/bin/python work/stage5-validation-20261031/plot-requirements.txt`。
 
 ## 更新边界
 

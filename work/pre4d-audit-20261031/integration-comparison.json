@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "scope": "same-seed development regression, not independent training seeds",
+  "previous_run": "work/stage4c-validation-20261031/run-01",
+  "current_run": "work/pre4d-audit-20261031/integration-run",
+  "models": {
+    "factorized_w32": {
+      "training_history_equal": true,
+      "model_tensors_exactly_equal": true,
+      "frozen_probe_results_equal": true,
+      "latent_dependence_equal": true,
+      "distribution_metrics_equal_except_count": true,
+      "corrected_target_point_count": 35,
+      "distribution_status": "empirically_converged",
+      "batch_updates": 70
+    },
+    "short_w32": {
+      "training_history_equal": true,
+      "model_tensors_exactly_equal": true,
+      "frozen_probe_results_equal": true,
+      "latent_dependence_equal": true,
+      "distribution_metrics_equal_except_count": true,
+      "corrected_target_point_count": 35,
+      "distribution_status": "empirically_converged",
+      "batch_updates": 70
+    },
+    "full_w32": {
+      "training_history_equal": true,
+      "model_tensors_exactly_equal": true,
+      "frozen_probe_results_equal": true,
+      "latent_dependence_equal": true,
+      "distribution_metrics_equal_except_count": true,
+      "corrected_target_point_count": 35,
+      "distribution_status": "empirically_converged",
+      "batch_updates": 70
+    },
+    "ar_w32": {
+      "training_history_equal": true,
+      "model_tensors_exactly_equal": true,
+      "frozen_probe_results_equal": true,
+      "latent_dependence_equal": true,
+      "distribution_metrics_equal_except_count": true,
+      "corrected_target_point_count": 35,
+      "distribution_status": "exact",
+      "batch_updates": 70
+    },
+    "factorized_w60": {
+      "training_history_equal": true,
+      "model_tensors_exactly_equal": true,
+      "frozen_probe_results_equal": true,
+      "latent_dependence_equal": true,
+      "distribution_metrics_equal_except_count": true,
+      "corrected_target_point_count": 35,
+      "distribution_status": "empirically_converged",
+      "batch_updates": 70
+    },
+    "short_w43": {
+      "training_history_equal": true,
+      "model_tensors_exactly_equal": true,
+      "frozen_probe_results_equal": true,
+      "latent_dependence_equal": true,
+      "distribution_metrics_equal_except_count": true,
+      "corrected_target_point_count": 35,
+      "distribution_status": "empirically_converged",
+      "batch_updates": 70
+    }
+  },
+  "existing_direct_256_shot_scores_equal": true,
+  "direct_128_shot_present": true,
+  "independent_training_seed_count": 1,
+  "final_test_used": false,
+  "raw_fitted_maps_and_weights_remain_ignored": true
+}

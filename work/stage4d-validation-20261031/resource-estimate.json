@@ -1,0 +1,20 @@
+{
+  "basis": "one development seed, six core configurations and full_w32 representative warmup; includes worker process startup and checkpoint IO",
+  "accepted_development_wall_seconds": 320.7129720830126,
+  "formal_inventory_runs": 39,
+  "core_runs": 30,
+  "warmup_runs": 9,
+  "estimated_training_seconds": 510.25950661464594,
+  "estimated_evaluation_seconds": 1164.604638538207,
+  "estimated_total_seconds": 1674.8641451528529,
+  "planning_allowance_seconds_2x_estimate": 3349.7282903057057,
+  "training_artifacts_estimated_bytes": 32802686,
+  "assumptions": [
+    "Core measured per-config cost multiplied by five; full_w32 warmup cost multiplied by nine.",
+    "Baselines multiplied by five; direct/PCA extra copies slightly overcount their shared cost.",
+    "Integration cost can vary by training seed; a 2x planning allowance is an assumption, not a measured confidence interval.",
+    "Storage estimate covers run directory training artifacts; raw evaluator features/logs add overhead.",
+    "No final-point evaluation, report preparation or environment installation is included."
+  ],
+  "disk_free_before_bytes": 587368804352
+}

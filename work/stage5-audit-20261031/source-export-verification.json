@@ -1,0 +1,26 @@
+{
+  "purpose": "stage5_source_export_input_reproduction",
+  "status": "verified",
+  "file_count": 272,
+  "existing_interpreter": "/Users/shaokang/workplace/quantum-latent-reliability/.venv/bin/python",
+  "source_export_bytes": 7252958,
+  "final_test_used": false,
+  "full_training_rerun": false,
+  "new_environment_installed": false,
+  "reconstructed_files": {
+    "protocol.json": {
+      "identical": true,
+      "sha256": "da56e1324886e7dfbea0f79da4253a1f130c28d791139683e699052b39895d0d"
+    },
+    "arrays.npz": {
+      "identical": true,
+      "sha256": "6349542ffa5ac1cc9c31e2b511eea69797c606dfe64e71b4937e91416cad495c"
+    },
+    "manifest.json": {
+      "identical": true,
+      "sha256": "5460a5bf01e104d4b97be7897f68fd028b8bc21a128cf2c4b229c64a4560863b"
+    }
+  },
+  "temporary_checkout_removed": true,
+  "script_sha256": "9a71f8dad4923fb1569d82b42ecbcda444865d541c942f22c8670e12f6d03bfa"
+}

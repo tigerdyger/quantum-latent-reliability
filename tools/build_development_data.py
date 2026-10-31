@@ -13,7 +13,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from quantum_latent.data import build_development_data
+from quantum_latent.data import _validate_config, build_development_data
 
 
 def json_bytes(value):
@@ -47,17 +47,15 @@ def save_dataset(config_path, output):
         raise ValueError("output already exists; use a new directory")
     config_raw = config_path.read_bytes()
     config = json.loads(config_raw)
-    result = build_development_data(config)
-    arrays, metadata = result["arrays"], result["metadata"]
-    records = {name: array_record(value) for name, value in sorted(arrays.items())}
-    canonical_config = metadata["canonical_config"]
+    # Configuration errors create no artifact. A valid numerical attempt must
+    # be recorded before the eigensolver runs, including rejected ground states.
+    canonical_config = _validate_config(config)
     manifest = {
-        "schema_version": 1, "purpose": "development_only", "status": "complete",
+        "schema_version": 1, "purpose": "development_only", "status": "running",
         "created_at_utc": datetime.now(timezone.utc).isoformat(),
-        "dataset_id": dataset_identity(canonical_config, records),
         "input_config_sha256": digest_bytes(config_raw),
         "canonical_config_sha256": digest_bytes(json_bytes(canonical_config)),
-        "metadata": metadata, "arrays": records,
+        "metadata": {"canonical_config": canonical_config},
         "environment": {"python": platform.python_version(), "numpy": np.__version__,
                         "platform": platform.platform(), "rng": "PCG64"},
         "source_sha256": {
@@ -68,11 +66,18 @@ def save_dataset(config_path, output):
         "reproducibility": "Array identity includes shape/dtype/data and canonical config. "
             "Exact bytes verified on the recorded environment, not promised across BLAS/platforms.",
     }
-    # Invalid configurations and numerical failures occur before creating the output.
     output.mkdir(parents=True, exist_ok=False)
     try:
-        np.savez_compressed(output / "arrays.npz", **arrays)
         (output / "config.json").write_bytes(config_raw)
+        (output / "manifest.json").write_text(
+            json.dumps(manifest, ensure_ascii=False, indent=2, allow_nan=False) + "\n",
+            encoding="utf-8")
+        result = build_development_data(config)
+        arrays, metadata = result["arrays"], result["metadata"]
+        records = {name: array_record(value) for name, value in sorted(arrays.items())}
+        manifest.update(status="complete", metadata=metadata, arrays=records,
+                        dataset_id=dataset_identity(canonical_config, records))
+        np.savez_compressed(output / "arrays.npz", **arrays)
         manifest["files_sha256"] = {
             name: digest_bytes((output / name).read_bytes())
             for name in ("arrays.npz", "config.json")}
@@ -80,9 +85,10 @@ def save_dataset(config_path, output):
             json.dumps(manifest, ensure_ascii=False, indent=2, allow_nan=False) + "\n",
             encoding="utf-8")
         return verify_dataset(output)
-    except Exception as exc:
-        # Preserve partial output and the failure, rather than silently overwriting a later run.
-        manifest["status"] = "failed"
+    except BaseException as exc:
+        # KeyboardInterrupt/SystemExit are also failed attempts. Preserve the
+        # evidence and re-raise; this is not a retry or a substituted solution.
+        manifest.update(status="failed", error_type=type(exc).__name__, error=str(exc))
         (output / "manifest.json").write_text(
             json.dumps(manifest, ensure_ascii=False, indent=2, allow_nan=False) + "\n",
             encoding="utf-8")

@@ -1,0 +1,25 @@
+{
+  "source_sha256": {
+    "quantum_latent/__init__.py": "88afeeec70ac493429a40236e6ed05ee664ab156626de79c1c34539272768449",
+    "quantum_latent/data.py": "b4e90ce68a5bc074b090ebaa35090eb9e8ca2dcc38649c2c02c88c1b3fc2a289",
+    "quantum_latent/physics.py": "26ae8e2dc4a6d0af5592ef64e873dff4355319467c65bf8a2631c4857dc69236",
+    "quantum_latent/models.py": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a",
+    "quantum_latent/training.py": "68290004cc356f46eae3b994681ffada87b00a5f6f0bcf947121794fbbb2fa00",
+    "quantum_latent/experiment.py": "c2665a6d61c22c453bec4b15e971c3184b156cd9869e476c4baaddc146a02fae",
+    "quantum_latent/evaluation.py": "4ade282b5ecc8b1f5b99993cd21938541769cba289a1d2b50d7b9ac93956c57d",
+    "quantum_latent/probes.py": "5f3338a0aabcc3778a6ccc82eab391dbf4d5360364b6a6eb76693857c1fb21dc",
+    "quantum_latent/protocol.py": "aad2e1ca6bd6542ec9baeb57c13aeba831b4a5a3e991c29d8699a45378393530",
+    "quantum_latent/freeze.py": "cb1287f7cef30d8898607f6f4c2bfd3a29a3aa3e54fefcf7106883076dbef0a6",
+    "tools/build_development_data.py": "76abb84013fecfc2699b2d951ee75c38b4c3fcfdf659d4e27ae0ebbae98ebdd6",
+    "tools/build_stage4_data.py": "3bdf6e5e6f2b0d211837793f17fe3bc532f5c8672a98faff1de9bce1c28bd38c",
+    "tools/check_stage3.py": "25e15f97031b73a43425653a43b5df66eef6a02a618f47d8aafc7c2f1ed6da3f",
+    "tools/check_stage4c.py": "12711ece33f5d8a9986deee25bc0c46ae89e22988efac8dc869d6d1c57ad93e0",
+    "tools/check_stage4d.py": "f6cc85fb2ffedd115394514064acdc16649ffea289c2f7e0b82eb2798da052e7",
+    "tools/freeze_protocol.py": "56ac253b63ac78dbc08b87ec739f9c460f7125b113ab1b449188c20ecd927dde",
+    "requirements-macos.in": "30527ff488a8c2726665cb8669d90032bfd1218405818a70ad66bd0cfd178bec",
+    "requirements-macos.lock": "f94b4ad33939deb8c4a5b9c377a2a53304c0933d0f6be72c8c3eebe6579646fe"
+  },
+  "git_head": "38547ebdb561d87efb0521222de26fa8f223008b",
+  "git_status_before": " M .gitignore\n M ENVIRONMENT.md\n M README.md\n M configs/stage4-draft.json\n M requirements-macos.in\n M requirements-macos.lock\n M tests/test_data_artifacts.py\n M tests/test_literature_discovery.py\n M tools/build_development_data.py\n M tools/literature_discovery.py\n M vendor/sfm-discovery/README.md\n M work/AI_USE_LOG.md\n M work/PROJECT_PLAN.md\n M work/STAGE2.md\n M work/STAGE3.md\n M work/STAGE4_DRAFT.md\n M work/stage4-literature-20261029/EVIDENCE.md\n?? quantum_latent/evaluation.py\n?? quantum_latent/experiment.py\n?? quantum_latent/freeze.py\n?? quantum_latent/probes.py\n?? quantum_latent/protocol.py\n?? tests/test_evaluation.py\n?? tests/test_experiment.py\n?? tests/test_freeze.py\n?? tests/test_probes.py\n?? tests/test_protocol.py\n?? tests/test_stage4c_check.py\n?? tests/test_stage4d.py\n?? tools/build_stage4_data.py\n?? tools/check_stage4c.py\n?? tools/check_stage4d.py\n?? tools/freeze_protocol.py\n?? work/PRE4D_AUDIT.md\n?? work/STAGE4C.md\n?? work/STAGE4D.md\n?? work/pre4d-audit-20261031/\n?? work/stage4-frozen-v1.0/\n?? work/stage4c-validation-20261031/\n?? work/stage4d-validation-20261031/\n",
+  "frozen_manifest_sha256": "df37dd4fcd0c9ae9772eb6ed829c7dcd3c264499943403670f3feff2bf98d727"
+}

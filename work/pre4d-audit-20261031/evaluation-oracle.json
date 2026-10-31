@@ -1,0 +1,111 @@
+{
+  "purpose": "independent synthetic evaluation oracle and invalid-input regression",
+  "status": "passed",
+  "training_steps": 0,
+  "physical_points_solved": 0,
+  "final_test_used": false,
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.2",
+    "torch": "2.13.0",
+    "threads": 1,
+    "device": "cpu"
+  },
+  "source_sha256": {
+    "work/pre4d-audit-20261031/evaluation-oracle.py": "48918c905635658b877d24971b22b798aa1ef6cea56bd80740a3cf7c4caece9b",
+    "quantum_latent/evaluation.py": "678c8114ca6c41ae39db2ef7f42ec8149a141b5eb92faa5dd2fefc133aa9bfda",
+    "quantum_latent/models.py": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a"
+  },
+  "integral": {
+    "n": 4,
+    "latent_dim": 2,
+    "context": 3,
+    "dtype": "float64",
+    "gh_order": 40,
+    "gh_pair_chunk": 127,
+    "dense_axis": {
+      "lower": -8.0,
+      "upper": 8.0,
+      "nodes": 321
+    },
+    "gh_probabilities": [
+      0.07159773398789158,
+      0.11067794514571065,
+      0.03539460230256145,
+      0.08943095937285496,
+      0.09034800944858476,
+      0.09306056422718972,
+      0.051457339319847986,
+      0.08359654601236062,
+      0.039056294447885755,
+      0.035847010685513,
+      0.040720050945766514,
+      0.05825758768782469,
+      0.05055520158789017,
+      0.03204600487595255,
+      0.06023661432205283,
+      0.05771753563011244
+    ],
+    "dense_probabilities": [
+      0.07159773398789143,
+      0.11067794514571054,
+      0.03539460230256135,
+      0.08943095937285489,
+      0.0903480094485844,
+      0.09306056422718961,
+      0.051457339319847924,
+      0.08359654601236048,
+      0.03905629444788562,
+      0.035847010685512895,
+      0.04072005094576647,
+      0.058257587687824575,
+      0.05055520158788993,
+      0.03204600487595242,
+      0.06023661432205273,
+      0.057717535630112254
+    ],
+    "maximum_absolute_error": 3.608224830031759e-16,
+    "acceptance_tolerance": 1e-10,
+    "gh_total_probability": 0.9999999999999998,
+    "dense_total_probability": 0.9999999999999976,
+    "scope": "one fixed synthetic decoder; not a general GH error bound"
+  },
+  "invalid_input_regressions": [
+    {
+      "input": "exact_probabilities",
+      "dtype": "complex",
+      "rejected": true,
+      "error": "exact_probabilities must be a real numeric array"
+    },
+    {
+      "input": "exact_probabilities",
+      "dtype": "str",
+      "rejected": true,
+      "error": "exact_probabilities must be a real numeric array"
+    },
+    {
+      "input": "exact_probabilities",
+      "dtype": "object",
+      "rejected": true,
+      "error": "exact_probabilities must be a real numeric array"
+    },
+    {
+      "input": "log_q",
+      "dtype": "complex",
+      "rejected": true,
+      "error": "log_q must be a real numeric array"
+    },
+    {
+      "input": "log_q",
+      "dtype": "str",
+      "rejected": true,
+      "error": "log_q must be a real numeric array"
+    },
+    {
+      "input": "log_q",
+      "dtype": "object",
+      "rejected": true,
+      "error": "log_q must be a real numeric array"
+    }
+  ]
+}

@@ -21,9 +21,12 @@ from sfmsafelens_literature.sources import RawCandidate, SourceParseResult
 class FakeAdapter:
     source = platform = "arxiv"
 
-    def __init__(self, *, fail_export=False, no_hits=False):
+    def __init__(self, *, fail_export=False, no_hits=False,
+                 published="2026-10-25T23:59:59Z", updated="2026-10-31T00:00:00Z"):
         self.fail_export = fail_export
         self.no_hits = no_hits
+        self.published = published
+        self.updated = updated
 
     def search(self, query, *, limit, hit_count_only):
         if self.fail_export and not hit_count_only:
@@ -37,6 +40,7 @@ class FakeAdapter:
                 query_variant=query.query_variant, query_purpose=query.query_purpose,
                 platform=query.platform, expected_entities=query.expected_entities,
                 safety_level=query.safety_level, arxiv_id=query.query_id,
+                raw={"published": self.published, "updated": self.updated},
             ),)
         return SourceParseResult(source="arxiv", query=query,
                                  hit_count=0 if self.no_hits else 1, candidates=candidates)
@@ -188,6 +192,35 @@ class LiteratureDiscoveryTests(unittest.TestCase):
             self.assertEqual(result["status"], "complete")
             self.assertEqual(result["source_failures"], 0)
             self.assertEqual(result["exported_records"], 0)
+
+    def test_returned_publication_dates_fail_closed_and_retain_raw_evidence(self):
+        for published in ("2026-10-26T00:00:00Z", None, "not-a-date",
+                          "2026-02-30T12:00:00Z", "2026-10-25",
+                          "2026-10-25T23:00:00-02:00"):
+            with self.subTest(published=published), tempfile.TemporaryDirectory() as directory:
+                output = Path(directory) / "new"
+                with self.assertRaisesRegex(ValueError, "publication|published"):
+                    discovery.run_new_survey("focused", output,
+                        adapter_factory=lambda query: FakeAdapter(published=published),
+                        sleep=lambda seconds: None)
+                manifest = discovery.read_json(output / "manifest.json")
+                self.assertEqual(manifest["status"], "interrupted")
+                self.assertEqual(manifest["error_type"], "ValueError")
+                self.assertTrue(manifest["error"])
+                self.assertEqual(manifest["accepted_records_before_interruption"], 0)
+                self.assertNotIn("exported_records", manifest)
+                self.assertFalse((output / "deduplicated.jsonl").exists())
+                self.assertEqual(len(list((output / "raw").rglob("*.jsonl"))), 1)
+                for name, digest in manifest["artifact_sha256"].items():
+                    self.assertEqual(discovery.sha256(output / name), digest)
+
+    def test_cutoff_uses_first_publication_in_utc_not_revision_date(self):
+        with tempfile.TemporaryDirectory() as directory:
+            result = discovery.run_new_survey("focused", Path(directory) / "new",
+                adapter_factory=lambda query: FakeAdapter(published="2026-10-26T01:00:00+02:00"),
+                sleep=lambda seconds: None)
+            self.assertEqual(result["status"], "complete")
+            self.assertEqual(result["exported_records"], 3)
 
     def test_archive_verification_is_read_only(self):
         provenance = discovery.read_json(discovery.VENDOR / "provenance.json")

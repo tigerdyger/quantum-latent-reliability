@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "purpose": "stage5_independent_review",
+  "created_at_utc": "2026-10-31T13:00:55.249428+00:00",
+  "status": "complete_no_actionable_findings",
+  "confirmed_findings": [],
+  "code_fixes_made": false,
+  "antigravity_used": false,
+  "review_tracks": [
+    "frozen protocol, execution, failure and continuation",
+    "seed statistics, missing values, paired comparisons and artifact verifier",
+    "data isolation, paired initialization, probes, interventions and claims",
+    "figure reproduction and source-only input reproduction"
+  ],
+  "fresh_test_counts": {
+    "current": 207,
+    "historical_pilot": 5
+  },
+  "artifact_counts": {
+    "runs": 30,
+    "checkpoints": 120,
+    "distribution_evaluations": 60,
+    "trained_vae_checkpoints_forward_recomputed": 100,
+    "random_encoder_probes_independently_refitted": 5,
+    "trained_checkpoint_probe_and_mc_independently_recomputed": 1,
+    "mc_repeats_in_that_checkpoint": 20
+  },
+  "original_source_and_artifacts_unchanged": true,
+  "evidence_sha256": {
+    "artifact-verification.json": "b88e9aebebcd70883aa52017abc2cf33e7687bc3ee1ff22e3387ca15d3fae1d5",
+    "before.json": "be275ccc05ebc4fa846cc5fe256a2ff241a4b067702fd0f5114291b3d9057163",
+    "check-plots.py": "e035a0fd396facf1c5ccd4cb1de5ad375b14f4a1aeec63c7854af1ae5a99c190",
+    "check-saved-readouts.py": "053459b93238ab53cb2694b3c7196adecfcfa41acd9c9257192f23ad7e0b9c52",
+    "check-science.py": "ca681b692286f26f909a3139a6f32e941141e8816e2363f95fa05b0ec77a3119",
+    "check-source-export.py": "9a71f8dad4923fb1569d82b42ecbcda444865d541c942f22c8670e12f6d03bfa",
+    "pilot-tests.log": "605507e38b2801aee56ffbd87bec204817f73d80788bd46c15ae30011edb1bb2",
+    "plots-verification.json": "8fbd4116a2397db4b70bc4d05317bf7ae5f4578c334d11aa56063f3bae3bd1f9",
+    "saved-readouts-verification.json": "02b4f00c4fb5cb4f634a7cf0bb820fa8b1abaf869740841e9fecb1876adb64d1",
+    "science-verification.json": "7ba9402726f5a9fd26ba9d9a556bcee6e4f46c79e192300e9710dcefa0e42671",
+    "source-export-pilot-tests.log": "c92aad649144746610955e10461f2b5815727f6daae8469276f983d7f7c0446a",
+    "source-export-unit-tests.log": "fafae3dab91754516cf8533275204e50d40159e6f066a163bb3ee79cfea93e0f",
+    "source-export-verification.json": "63ff97598baa9d26c283b3ba712f91bd1790fb7aea62c61ff7037f3247e439c6",
+    "source-export.log": "ba6cf18b22592681bdce27f58baaf5529eab280de25619456ad1c64dfcc9dfb1",
+    "unit-tests.log": "c51e57cb70a3a271071deacad5d475b1686e6ec08968d431892e0b5e9f87b0c2"
+  },
+  "commands": [
+    ".venv/bin/python -m unittest discover -s tests -v",
+    ".venv/bin/python -m unittest discover -s work/topic-a-pilot-20261025 -p test_pilot.py -v",
+    ".venv/bin/python tools/verify_stage5.py --input work/stage5-main-20261031/run-01 --summary work/stage5-main-20261031/summary --output <new-audit-file.json>",
+    ".venv/bin/python work/stage5-audit-20261031/check-saved-readouts.py <new-readout-audit-file.json>",
+    ".venv/bin/python work/stage5-audit-20261031/check-science.py",
+    ".venv/bin/python work/stage5-audit-20261031/check-source-export.py",
+    "work/.stage5-plot-venv/bin/python work/stage5-audit-20261031/check-plots.py"
+  ],
+  "rerun_notes": "Preserve existing audit evidence. Tools with explicit output arguments require a new file. Supplementary scripts use their own directory for outputs: copy them into a new sibling audit directory before re-running (check-science.py writes its named receipt). No full training command was executed.",
+  "nonblocking_limits": [
+    {
+      "kind": "existing capability boundary",
+      "detail": "No suite-level auto-resume; new output directory is required.",
+      "file": "tools/run_stage5.py",
+      "line": 208
+    },
+    {
+      "kind": "documented failure boundary",
+      "detail": "Individual file writes are atomic, not a multi-file transaction; interruption between writes can require manual repair. Current completed artifacts are consistent.",
+      "file": "quantum_latent/experiment.py",
+      "line": 340
+    },
+    {
+      "kind": "numerical evidence boundary",
+      "detail": "No high-order integration rerun; frozen empirical convergence is not a rigorous error bound."
+    },
+    {
+      "kind": "scope",
+      "detail": "Fixed development data and same installed environment; no fresh-environment or cross-platform full reproduction; no final points."
+    }
+  ],
+  "git_head": "38547ebdb561d87efb0521222de26fa8f223008b",
+  "stage6_started": false,
+  "final_test_used": false,
+  "training_performed": false,
+  "push_performed": false,
+  "submission_performed": false
+}

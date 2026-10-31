@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "purpose": "stage5_validation_index",
+  "created_at_utc": "2026-10-31T12:51:07.622680+00:00",
+  "status": "verified",
+  "stage_scope": "30 frozen core runs on existing development data",
+  "training_seed_count": 5,
+  "core_run_count": 30,
+  "checkpoint_count": 120,
+  "main_distribution_evaluation_count": 60,
+  "failed_runs": [],
+  "unresolved_integrals": [],
+  "warmup_runs_started": false,
+  "final_test_used": false,
+  "runtime_seconds": 1721.975142665964,
+  "current_tests": {
+    "count": 207,
+    "command": ".venv/bin/python -m unittest discover -s tests -v"
+  },
+  "historical_regression_tests": {
+    "count": 5,
+    "command": ".venv/bin/python -m unittest discover -s work/topic-a-pilot-20261025 -p test_pilot.py -v"
+  },
+  "actual_commands": {
+    "train": ".venv/bin/python tools/run_stage5.py --freeze work/stage4-frozen-v1.0 --erratum work/stage4d-audit-20261031/stop-rule-erratum.json --data data/development-stage4c-20261031 --output work/stage5-main-20261031/run-01",
+    "summarize": ".venv/bin/python tools/summarize_stage5.py --input work/stage5-main-20261031/run-01 --output work/stage5-main-20261031/summary",
+    "audit": ".venv/bin/python tools/verify_stage5.py --input work/stage5-main-20261031/run-01 --summary work/stage5-main-20261031/summary --output work/stage5-validation-20261031/artifact-verification.json",
+    "plot": "work/.stage5-plot-venv/bin/python tools/plot_stage5.py --run work/stage5-main-20261031/run-01 --summary work/stage5-main-20261031/summary --output work/stage5-main-20261031/figures"
+  },
+  "evidence_sha256": {
+    "work/stage5-validation-20261031/preflight.json": "190ff73e45fd614048df950012d2cba4d86d383183eb64a1fbe94b12bd99c038",
+    "work/stage5-validation-20261031/unit-tests.log": "d8c9789fc33a5ddc802a402ece35a516cb8ddf140e5e47f452c36b193173e223",
+    "work/stage5-validation-20261031/unit-tests-final.log": "e2850c194eea23483c4563bcf282e2557bd937d9e9de013f660dd61cd4888dfb",
+    "work/stage5-validation-20261031/pilot-tests.log": "ae81bdbbf8a45b2388c4b7e7266ea001a565892808c64eeec5eb5432a71c75ae",
+    "work/stage5-validation-20261031/environment-check.log": "5f4dc92a2a6fb9ae012cb3a0b21973f4cfc6ae9d406c69aca48e5aa23af63128",
+    "work/stage5-validation-20261031/plot-environment.log": "d9db35ff336776d7bd5d3a6e0469066f16a9294ec126cf9cda7e8b7de7942a07",
+    "work/stage5-validation-20261031/plot-requirements.txt": "7cf33135f9fe395e86aa02a6d116185b7f1f1497f08b0436ee6c631b94bf355b",
+    "work/stage5-validation-20261031/development-generation-protocol.json": "da56e1324886e7dfbea0f79da4253a1f130c28d791139683e699052b39895d0d",
+    "work/stage5-validation-20261031/data-reproduction.log": "513194727671db88ad26030b1bf48fe97aa8b3a11b6814bbe0f1991cf01def9a",
+    "work/stage5-validation-20261031/data-reproduction.json": "7fc23843ed4d640e3c3bb4743ccd2f6198ebca263b00bc510fc990125e3c3b35",
+    "work/stage5-validation-20261031/artifact-verification.json": "7fcce6307d80dbfcf16f28f74763fe2c9844be13e5ad589d286a59fdaba3cc56",
+    "work/stage5-main-20261031/run-01.log": "d3ccd18abc3fbe6cf2a3bb9fa6b106269e645abf63aa3d356b38558cce93f5ad",
+    "work/stage5-main-20261031/run-01/completion.json": "132437ebc13c6a6e8c244377e8edb03c74d924571892dc1b9a130839287ec0b9",
+    "work/stage5-main-20261031/run-01/execution-plan.json": "4ccc2a3f9012830b38018224cf466f1ce5852d20139ca160923fa067f71f4df2",
+    "work/stage5-main-20261031/run-01/run_stage5.source.py": "6dafe4bcff5e96cdcd347ee47d3505e5b27f2677f26a760e0c1148ec792fb2d9",
+    "work/stage5-main-20261031/summary/summary.json": "027649d4b64773f0914dc2eb905fdf53f7d7a339810dc5546cc53aaded4ef8b0",
+    "work/stage5-main-20261031/summary/metrics.csv": "672ebb33df5d4db920003ad7f525b4b8e456187444519072b039c1a5db48d17b",
+    "work/stage5-main-20261031/summary/paired-differences.csv": "163dda3c69cbe1c0e3fe0c0e03b96ff239757aacf6867f8e02ef0420f2acd6ae",
+    "work/stage5-main-20261031/figures/manifest.json": "0fa53dbf21181c46d9a586bbea3fa409635ba48bafcf92ffd1a5c2c16aa84a65"
+  },
+  "new_source_sha256": {
+    "tools/run_stage5.py": "6dafe4bcff5e96cdcd347ee47d3505e5b27f2677f26a760e0c1148ec792fb2d9",
+    "tools/summarize_stage5.py": "c8edc173e44861032a97cdae1d03c0b683d584c380515bfbd1ddb85b09bdaae8",
+    "tools/verify_stage5.py": "17cfc0131edd5b17850ad654ff2fc855c3ae2f22e960a052e404bea60b8ee722",
+    "tools/plot_stage5.py": "89af9487d43aeca771658d574742e8780b7f9d59f0f0cf3a0e9d01746f465588",
+    "tests/test_stage5_runner.py": "4642069778f529c294dd1f146aec24e6a0b84aa7a52d84cc807111bc1d9d3696",
+    "tests/test_stage5_summary.py": "b778aa10b6a0335d2d85a3dc12fa9ef384af7fffc059b835e13077f2d6c03ff1",
+    "tests/test_stage5_verify.py": "9d23345f993845cc95df63954adfc46f9f54ef33e797aaaf85b6f1d6364f1a27"
+  },
+  "figure_outputs_sha256": {
+    "physical-targets.png": "7b3cd0f417b99246202c34fa1227b8f71e6c90275b9fa23ac35fb9b9e0360f5e",
+    "physical-targets.svg": "e1315d8473c7f963f14ee52ac48e92d61c4715d7f370d3d676a554fabdccda64",
+    "three-axes.png": "3274879438f4bcaa4edb00ef5a6b0492ee2998ef1eacd1805e47e6554989f80c",
+    "three-axes.svg": "f52e521d38cbcbd2cea965310502c90ec37e471338106c1a5e57596ecb55fb0f",
+    "training-curves.png": "6cc706528f90de731846f817a4a67ed933feb360fe0a5d151981c0d485496d5d",
+    "training-curves.svg": "9b0992cb7c648683bdd646122fe8d192ca696f2faca6bf7bb8b394c7ea49c025"
+  },
+  "figure_visual_inspection": {
+    "files": [
+      "training-curves.png",
+      "three-axes.png",
+      "physical-targets.png"
+    ],
+    "performed_by": "Codex using view_image",
+    "checks": [
+      "labels and legends visible",
+      "all five seed points and sample SD visible",
+      "AR readout marked N/A",
+      "PCA/direct singleton baseline markers",
+      "training loss labelled negative ELBO or NLL"
+    ]
+  },
+  "git": {
+    "branch": "main",
+    "head": "38547ebdb561d87efb0521222de26fa8f223008b",
+    "working_tree_clean": false,
+    "commit_performed": false,
+    "push_performed": false
+  },
+  "ignored_artifact_examples": [
+    "work/stage5-main-20261031/run-01/results.json",
+    "work/stage5-main-20261031/run-01/runs/core-factorized_w32-seed2026110101/epoch-000400.pt",
+    "data/development-stage4c-20261031/arrays.npz",
+    "data/development-stage5-reproduction-check-20261031/arrays.npz",
+    "work/.stage5-plot-venv/pyvenv.cfg"
+  ],
+  "limits": [
+    "This is one fixed development dataset; no new final points.",
+    "No significance, equivalence, or sufficient-training claim.",
+    "Frozen numerical stability rule is empirical, not a rigorous integration error bound.",
+    "Artifact audit recomputed saved scalar evidence; no second full training or independent re-integration.",
+    "No fresh-environment or cross-platform full reproduction claimed."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "interrupted",
+  "cutoff_date": "2026-10-25",
+  "error_type": "ValueError",
+  "error": "record first published after cutoff 2026-10-25: survey_quantum_collapse/arxiv:survey_quantum_collapse",
+  "accepted_records_before_interruption": 0,
+  "processed_queries": 1,
+  "source_failures": 0,
+  "offline_adapter_test": true,
+  "raw_files_retained": 1,
+  "network_used": false,
+  "reported_exported_records": false
+}

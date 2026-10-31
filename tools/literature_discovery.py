@@ -114,6 +114,29 @@ def deduplicate(records: list[dict]) -> list[dict]:
     return list(unique.values())
 
 
+def validate_publication_dates(records: list[dict], cutoff: str) -> None:
+    """Check returned first-publication timestamps, not just the query filter.
+
+    Reject the export on missing/malformed/late dates; retain its raw response
+    through the caller's interrupted-run manifest instead of claiming zero hits.
+    A later revision date is permitted when first publication meets the cutoff.
+    """
+    last_date = date.fromisoformat(cutoff)
+    for record in records:
+        label = f"{record['query_id']}/{record['source_id']}"
+        raw = record.get("raw")
+        published = raw.get("published") if isinstance(raw, dict) else None
+        require(isinstance(published, str), f"missing first-publication date: {label}")
+        try:
+            timestamp = datetime.fromisoformat(published)
+        except ValueError as exc:
+            raise ValueError(f"invalid first-publication timestamp: {label}") from exc
+        require(timestamp.tzinfo is not None,
+                f"first-publication timestamp needs a timezone: {label}")
+        require(timestamp.astimezone(timezone.utc).date() <= last_date,
+                f"record first published after cutoff {cutoff}: {label}")
+
+
 def verify_archive(root: Path = ROOT) -> dict:
     """Read-only integrity and count checks; never invoke the old audit writer."""
     provenance = verify_snapshot(root)
@@ -244,7 +267,9 @@ def run_new_survey(survey: str | None, output: Path, *, limit: int | None = None
                 if result.outcome.status != "ok":
                     failures.append({"query_id": query.query_id, "mode": "discover"})
                 else:
-                    candidates.extend(asdict(record) for record in result.outcome.candidates)
+                    returned = [asdict(record) for record in result.outcome.candidates]
+                    validate_publication_dates(returned, old_manifest["cutoff_date"])
+                    candidates.extend(returned)
             if len(failures) >= 2:
                 break
         unique = deduplicate(candidates)
@@ -258,8 +283,11 @@ def run_new_survey(survey: str | None, output: Path, *, limit: int | None = None
         manifest["artifact_sha256"] = {str(path.relative_to(output)): sha256(path)
             for path in sorted(output.rglob("*")) if path.is_file() and path.name != "manifest.json"}
     except BaseException as exc:
-        manifest.update(status="interrupted", error_type=type(exc).__name__,
+        manifest.update(status="interrupted", error_type=type(exc).__name__, error=str(exc),
+                        accepted_records_before_interruption=len(candidates),
                         processed_queries=processed, source_failures=len(failures), failures=failures)
+        manifest["artifact_sha256"] = {str(path.relative_to(output)): sha256(path)
+            for path in sorted(output.rglob("*")) if path.is_file() and path.name != "manifest.json"}
         write_json(output / "manifest.json", manifest)
         raise
     write_json(output / "manifest.json", manifest)

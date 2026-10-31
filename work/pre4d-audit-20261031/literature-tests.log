@@ -1,0 +1,23 @@
+test_all_sfm_modules_resolve_inside_snapshot (test_literature_discovery.LiteratureDiscoveryTests.test_all_sfm_modules_resolve_inside_snapshot) ... ok
+test_archive_hash_detects_changed_bytes (test_literature_discovery.LiteratureDiscoveryTests.test_archive_hash_detects_changed_bytes) ... ok
+test_archive_verification_is_read_only (test_literature_discovery.LiteratureDiscoveryTests.test_archive_verification_is_read_only) ... ok
+test_custom_and_archived_plans_are_mutually_exclusive (test_literature_discovery.LiteratureDiscoveryTests.test_custom_and_archived_plans_are_mutually_exclusive) ... ok
+test_custom_plan_cannot_change_archive_verification (test_literature_discovery.LiteratureDiscoveryTests.test_custom_plan_cannot_change_archive_verification) ... ok
+test_custom_plan_cannot_override_limit_above_twenty (test_literature_discovery.LiteratureDiscoveryTests.test_custom_plan_cannot_override_limit_above_twenty) ... ok
+test_custom_plan_is_dry_run_without_network_or_writes (test_literature_discovery.LiteratureDiscoveryTests.test_custom_plan_is_dry_run_without_network_or_writes) ... ok
+test_custom_plan_rejects_invalid_schema_before_network (test_literature_discovery.LiteratureDiscoveryTests.test_custom_plan_rejects_invalid_schema_before_network) ... ok
+test_custom_plan_run_records_source_plan_and_artifact_hashes (test_literature_discovery.LiteratureDiscoveryTests.test_custom_plan_run_records_source_plan_and_artifact_hashes) ... ok
+test_cutoff_uses_first_publication_in_utc_not_revision_date (test_literature_discovery.LiteratureDiscoveryTests.test_cutoff_uses_first_publication_in_utc_not_revision_date) ... ok
+test_default_is_dry_run_without_factory_or_output (test_literature_discovery.LiteratureDiscoveryTests.test_default_is_dry_run_without_factory_or_output) ... ok
+test_existing_output_is_rejected_before_factory (test_literature_discovery.LiteratureDiscoveryTests.test_existing_output_is_rejected_before_factory) ... ok
+test_export_failures_are_recorded_and_stop_at_two (test_literature_discovery.LiteratureDiscoveryTests.test_export_failures_are_recorded_and_stop_at_two) ... ok
+test_live_run_requires_explicit_opt_in (test_literature_discovery.LiteratureDiscoveryTests.test_live_run_requires_explicit_opt_in) ... ok
+test_mock_adapter_writes_pilot_and_export_records (test_literature_discovery.LiteratureDiscoveryTests.test_mock_adapter_writes_pilot_and_export_records) ... ok
+test_new_output_cannot_be_nested_in_historical_archive (test_literature_discovery.LiteratureDiscoveryTests.test_new_output_cannot_be_nested_in_historical_archive) ... ok
+test_returned_publication_dates_fail_closed_and_retain_raw_evidence (test_literature_discovery.LiteratureDiscoveryTests.test_returned_publication_dates_fail_closed_and_retain_raw_evidence) ... ok
+test_zero_hits_are_not_source_failures (test_literature_discovery.LiteratureDiscoveryTests.test_zero_hits_are_not_source_failures) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.087s
+
+OK

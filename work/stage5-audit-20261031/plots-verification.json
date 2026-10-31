@@ -1,0 +1,22 @@
+{
+  "status": "verified",
+  "purpose": "stage5_saved_figure_reproduction",
+  "png_comparisons": {
+    "training-curves.png": {
+      "identical": true,
+      "sha256": "6cc706528f90de731846f817a4a67ed933feb360fe0a5d151981c0d485496d5d"
+    },
+    "three-axes.png": {
+      "identical": true,
+      "sha256": "3274879438f4bcaa4edb00ef5a6b0492ee2998ef1eacd1805e47e6554989f80c"
+    },
+    "physical-targets.png": {
+      "identical": true,
+      "sha256": "7b3cd0f417b99246202c34fa1227b8f71e6c90275b9fa23ac35fb9b9e0360f5e"
+    }
+  },
+  "original_svg_hashes_verified": true,
+  "temporary_figures_removed": true,
+  "script_sha256": "e035a0fd396facf1c5ccd4cb1de5ad375b14f4a1aeec63c7854af1ae5a99c190",
+  "limits": "Same plotting environment; SVG generation metadata may vary; no model evaluation."
+}

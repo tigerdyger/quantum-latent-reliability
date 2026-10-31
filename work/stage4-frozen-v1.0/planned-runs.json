@@ -1,0 +1,1331 @@
+{
+  "status": "inventory_only_not_started",
+  "runs": [
+    {
+      "run_id": "core-factorized_w32-seed2026110101",
+      "variant": "core",
+      "model_id": "factorized_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 0,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110101,
+        "batch": 2026111101,
+        "posterior": 2026112101,
+        "evaluation": 2026113101
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-factorized_w32-seed2026110102",
+      "variant": "core",
+      "model_id": "factorized_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 0,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110102,
+        "batch": 2026111102,
+        "posterior": 2026112102,
+        "evaluation": 2026113102
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-factorized_w32-seed2026110103",
+      "variant": "core",
+      "model_id": "factorized_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 0,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110103,
+        "batch": 2026111103,
+        "posterior": 2026112103,
+        "evaluation": 2026113103
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-factorized_w32-seed2026110104",
+      "variant": "core",
+      "model_id": "factorized_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 0,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110104,
+        "batch": 2026111104,
+        "posterior": 2026112104,
+        "evaluation": 2026113104
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-factorized_w32-seed2026110105",
+      "variant": "core",
+      "model_id": "factorized_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 0,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110105,
+        "batch": 2026111105,
+        "posterior": 2026112105,
+        "evaluation": 2026113105
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-short_w32-seed2026110101",
+      "variant": "core",
+      "model_id": "short_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 2,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110101,
+        "batch": 2026111101,
+        "posterior": 2026112101,
+        "evaluation": 2026113101
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-short_w32-seed2026110102",
+      "variant": "core",
+      "model_id": "short_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 2,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110102,
+        "batch": 2026111102,
+        "posterior": 2026112102,
+        "evaluation": 2026113102
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-short_w32-seed2026110103",
+      "variant": "core",
+      "model_id": "short_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 2,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110103,
+        "batch": 2026111103,
+        "posterior": 2026112103,
+        "evaluation": 2026113103
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-short_w32-seed2026110104",
+      "variant": "core",
+      "model_id": "short_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 2,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110104,
+        "batch": 2026111104,
+        "posterior": 2026112104,
+        "evaluation": 2026113104
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-short_w32-seed2026110105",
+      "variant": "core",
+      "model_id": "short_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 2,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110105,
+        "batch": 2026111105,
+        "posterior": 2026112105,
+        "evaluation": 2026113105
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-full_w32-seed2026110101",
+      "variant": "core",
+      "model_id": "full_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 7,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110101,
+        "batch": 2026111101,
+        "posterior": 2026112101,
+        "evaluation": 2026113101
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-full_w32-seed2026110102",
+      "variant": "core",
+      "model_id": "full_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 7,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110102,
+        "batch": 2026111102,
+        "posterior": 2026112102,
+        "evaluation": 2026113102
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-full_w32-seed2026110103",
+      "variant": "core",
+      "model_id": "full_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 7,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110103,
+        "batch": 2026111103,
+        "posterior": 2026112103,
+        "evaluation": 2026113103
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-full_w32-seed2026110104",
+      "variant": "core",
+      "model_id": "full_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 7,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110104,
+        "batch": 2026111104,
+        "posterior": 2026112104,
+        "evaluation": 2026113104
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-full_w32-seed2026110105",
+      "variant": "core",
+      "model_id": "full_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 7,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110105,
+        "batch": 2026111105,
+        "posterior": 2026112105,
+        "evaluation": 2026113105
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-ar_w32-seed2026110101",
+      "variant": "core",
+      "model_id": "ar_w32",
+      "model_config": {
+        "latent_dim": 0,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 7,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110101,
+        "batch": 2026111101,
+        "posterior": 2026112101,
+        "evaluation": 2026113101
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-ar_w32-seed2026110102",
+      "variant": "core",
+      "model_id": "ar_w32",
+      "model_config": {
+        "latent_dim": 0,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 7,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110102,
+        "batch": 2026111102,
+        "posterior": 2026112102,
+        "evaluation": 2026113102
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-ar_w32-seed2026110103",
+      "variant": "core",
+      "model_id": "ar_w32",
+      "model_config": {
+        "latent_dim": 0,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 7,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110103,
+        "batch": 2026111103,
+        "posterior": 2026112103,
+        "evaluation": 2026113103
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-ar_w32-seed2026110104",
+      "variant": "core",
+      "model_id": "ar_w32",
+      "model_config": {
+        "latent_dim": 0,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 7,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110104,
+        "batch": 2026111104,
+        "posterior": 2026112104,
+        "evaluation": 2026113104
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-ar_w32-seed2026110105",
+      "variant": "core",
+      "model_id": "ar_w32",
+      "model_config": {
+        "latent_dim": 0,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 7,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110105,
+        "batch": 2026111105,
+        "posterior": 2026112105,
+        "evaluation": 2026113105
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-factorized_w60-seed2026110101",
+      "variant": "core",
+      "model_id": "factorized_w60",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 60,
+        "context": 0,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110101,
+        "batch": 2026111101,
+        "posterior": 2026112101,
+        "evaluation": 2026113101
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-factorized_w60-seed2026110102",
+      "variant": "core",
+      "model_id": "factorized_w60",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 60,
+        "context": 0,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110102,
+        "batch": 2026111102,
+        "posterior": 2026112102,
+        "evaluation": 2026113102
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-factorized_w60-seed2026110103",
+      "variant": "core",
+      "model_id": "factorized_w60",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 60,
+        "context": 0,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110103,
+        "batch": 2026111103,
+        "posterior": 2026112103,
+        "evaluation": 2026113103
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-factorized_w60-seed2026110104",
+      "variant": "core",
+      "model_id": "factorized_w60",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 60,
+        "context": 0,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110104,
+        "batch": 2026111104,
+        "posterior": 2026112104,
+        "evaluation": 2026113104
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-factorized_w60-seed2026110105",
+      "variant": "core",
+      "model_id": "factorized_w60",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 60,
+        "context": 0,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110105,
+        "batch": 2026111105,
+        "posterior": 2026112105,
+        "evaluation": 2026113105
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-short_w43-seed2026110101",
+      "variant": "core",
+      "model_id": "short_w43",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 43,
+        "context": 2,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110101,
+        "batch": 2026111101,
+        "posterior": 2026112101,
+        "evaluation": 2026113101
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-short_w43-seed2026110102",
+      "variant": "core",
+      "model_id": "short_w43",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 43,
+        "context": 2,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110102,
+        "batch": 2026111102,
+        "posterior": 2026112102,
+        "evaluation": 2026113102
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-short_w43-seed2026110103",
+      "variant": "core",
+      "model_id": "short_w43",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 43,
+        "context": 2,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110103,
+        "batch": 2026111103,
+        "posterior": 2026112103,
+        "evaluation": 2026113103
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-short_w43-seed2026110104",
+      "variant": "core",
+      "model_id": "short_w43",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 43,
+        "context": 2,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110104,
+        "batch": 2026111104,
+        "posterior": 2026112104,
+        "evaluation": 2026113104
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "core-short_w43-seed2026110105",
+      "variant": "core",
+      "model_id": "short_w43",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 43,
+        "context": 2,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "constant",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110105,
+        "batch": 2026111105,
+        "posterior": 2026112105,
+        "evaluation": 2026113105
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": true
+    },
+    {
+      "run_id": "warmup-factorized_w32-seed2026110101",
+      "variant": "warmup",
+      "model_id": "factorized_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 0,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "warmup10",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110101,
+        "batch": 2026111101,
+        "posterior": 2026112101,
+        "evaluation": 2026113101
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": false
+    },
+    {
+      "run_id": "warmup-factorized_w32-seed2026110102",
+      "variant": "warmup",
+      "model_id": "factorized_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 0,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "warmup10",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110102,
+        "batch": 2026111102,
+        "posterior": 2026112102,
+        "evaluation": 2026113102
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": false
+    },
+    {
+      "run_id": "warmup-factorized_w32-seed2026110103",
+      "variant": "warmup",
+      "model_id": "factorized_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 0,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "warmup10",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110103,
+        "batch": 2026111103,
+        "posterior": 2026112103,
+        "evaluation": 2026113103
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": false
+    },
+    {
+      "run_id": "warmup-short_w32-seed2026110101",
+      "variant": "warmup",
+      "model_id": "short_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 2,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "warmup10",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110101,
+        "batch": 2026111101,
+        "posterior": 2026112101,
+        "evaluation": 2026113101
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": false
+    },
+    {
+      "run_id": "warmup-short_w32-seed2026110102",
+      "variant": "warmup",
+      "model_id": "short_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 2,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "warmup10",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110102,
+        "batch": 2026111102,
+        "posterior": 2026112102,
+        "evaluation": 2026113102
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": false
+    },
+    {
+      "run_id": "warmup-short_w32-seed2026110103",
+      "variant": "warmup",
+      "model_id": "short_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 2,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "warmup10",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110103,
+        "batch": 2026111103,
+        "posterior": 2026112103,
+        "evaluation": 2026113103
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": false
+    },
+    {
+      "run_id": "warmup-full_w32-seed2026110101",
+      "variant": "warmup",
+      "model_id": "full_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 7,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "warmup10",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110101,
+        "batch": 2026111101,
+        "posterior": 2026112101,
+        "evaluation": 2026113101
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": false
+    },
+    {
+      "run_id": "warmup-full_w32-seed2026110102",
+      "variant": "warmup",
+      "model_id": "full_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 7,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "warmup10",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110102,
+        "batch": 2026111102,
+        "posterior": 2026112102,
+        "evaluation": 2026113102
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": false
+    },
+    {
+      "run_id": "warmup-full_w32-seed2026110103",
+      "variant": "warmup",
+      "model_id": "full_w32",
+      "model_config": {
+        "latent_dim": 2,
+        "encoder_width": 32,
+        "decoder_width": 32,
+        "context": 7,
+        "n": 8
+      },
+      "training_config": {
+        "learning_rate": 0.002,
+        "batch_size": 256,
+        "gradient_clip": 10.0,
+        "beta_schedule": "warmup10",
+        "validation_every": 10
+      },
+      "seeds": {
+        "initialization": 2026110103,
+        "batch": 2026111103,
+        "posterior": 2026112103,
+        "evaluation": 2026113103
+      },
+      "checkpoint_epochs": [
+        50,
+        100,
+        200,
+        400
+      ],
+      "primary_epoch": 200,
+      "until_epoch": 400,
+      "final_test_eligible": false
+    }
+  ]
+}

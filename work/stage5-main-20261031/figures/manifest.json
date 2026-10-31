@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "purpose": "stage5_development_figures",
+  "status": "complete",
+  "created_at_utc": "2026-10-31T12:47:01.597675+00:00",
+  "final_test_used": false,
+  "inputs": {
+    "results.json": {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage5-main-20261031/run-01/results.json",
+      "sha256": "7a830e3f34e4b51d5c78dc950c90200876413f2b05f9d52230a589c927accc77"
+    },
+    "summary.json": {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage5-main-20261031/summary/summary.json",
+      "sha256": "027649d4b64773f0914dc2eb905fdf53f7d7a339810dc5546cc53aaded4ef8b0"
+    }
+  },
+  "plot_script": {
+    "path": "/Users/shaokang/workplace/quantum-latent-reliability/tools/plot_stage5.py",
+    "sha256": "89af9487d43aeca771658d574742e8780b7f9d59f0f0cf3a0e9d01746f465588"
+  },
+  "environment": {
+    "python": "3.12.13",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.4",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "python_executable": "/Users/shaokang/workplace/quantum-latent-reliability/work/.stage5-plot-venv/bin/python"
+  },
+  "reproduction_command": [
+    "/Users/shaokang/workplace/quantum-latent-reliability/work/.stage5-plot-venv/bin/python",
+    "/Users/shaokang/workplace/quantum-latent-reliability/tools/plot_stage5.py",
+    "--run",
+    "/Users/shaokang/workplace/quantum-latent-reliability/work/stage5-main-20261031/run-01",
+    "--summary",
+    "/Users/shaokang/workplace/quantum-latent-reliability/work/stage5-main-20261031/summary",
+    "--output",
+    "<new-output-directory>"
+  ],
+  "interpretation": {
+    "seed_variability": "sample SD, ddof=1; not a confidence interval",
+    "incomplete": "valid individual points only; no subset mean or SD",
+    "baselines": "PCA/direct each appear once without training-seed SD",
+    "scope": "Fixed development data | 5 training seeds | Final test unused"
+  },
+  "unresolved_distribution_count": 0,
+  "complete_training_histories": {
+    "factorized_w32": 5,
+    "short_w32": 5,
+    "full_w32": 5,
+    "ar_w32": 5,
+    "factorized_w60": 5,
+    "short_w43": 5
+  },
+  "outputs_sha256": {
+    "physical-targets.png": "7b3cd0f417b99246202c34fa1227b8f71e6c90275b9fa23ac35fb9b9e0360f5e",
+    "physical-targets.svg": "e1315d8473c7f963f14ee52ac48e92d61c4715d7f370d3d676a554fabdccda64",
+    "three-axes.png": "3274879438f4bcaa4edb00ef5a6b0492ee2998ef1eacd1805e47e6554989f80c",
+    "three-axes.svg": "f52e521d38cbcbd2cea965310502c90ec37e471338106c1a5e57596ecb55fb0f",
+    "training-curves.png": "6cc706528f90de731846f817a4a67ed933feb360fe0a5d151981c0d485496d5d",
+    "training-curves.svg": "9b0992cb7c648683bdd646122fe8d192ca696f2faca6bf7bb8b394c7ea49c025"
+  }
+}

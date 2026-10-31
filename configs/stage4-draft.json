@@ -1,7 +1,7 @@
 {
   "schema_kind": "stage4_protocol_review_draft",
-  "version": "0.1",
-  "status": "approved_pending_implementation_and_freeze_not_executable",
+  "version": "0.2",
+  "status": "approved_stage4c_validated_pending_stage4d_freeze",
   "created_date": "2026-10-29",
   "reviewed_date": "2026-10-31",
   "timezone": "Asia/Singapore",
@@ -656,7 +656,11 @@
       40,
       64,
       96,
-      128
+      128,
+      192,
+      256,
+      384,
+      512
     ],
     "acceptance_requires_both": {
       "KL_successive_absolute_change": 0.0001,
@@ -667,7 +671,8 @@
     "no_renormalization_or_probability_floor_for_scoring": true,
     "failure_policy": "report unresolved integral; do not rank unresolved entries or tune on final test",
     "final_new_parameter_conditional_generation_claim": false,
-    "stop_rule": "Require two consecutive adjacent-order comparisons to satisfy both tolerances; use first qualifying higher order (96 or 128). Otherwise unresolved; empirical stability, not a rigorous error bound."
+    "stop_rule": "Require two consecutive adjacent-order comparisons to satisfy both tolerances; use the first qualifying higher order in quadrature_orders. Otherwise unresolved; empirical stability, not a rigorous error bound.",
+    "quadrature_implementation": "scipy.special.roots_hermitenorm; standard-normal tensor product; float64 log-weight accumulation"
   },
   "probe": {
     "unit": "one row per physical parameter point",
@@ -775,9 +780,7 @@
     "main_experiments_started": false,
     "protocol_frozen": false,
     "remaining_before_freeze": [
-      "implement explicit grouped anchored split and separate readout bank",
-      "implement and test marginalization probes interventions checkpointing",
-      "development-only numerical acceptance and runtime check",
+      "development-only full-budget resource acceptance and runtime check",
       "version protocol and exact configs before main experiments"
     ],
     "final_eligible_models": "Six core configurations, all five training seeds, both fixed checkpoints 200 and 400; warmup variants remain development diagnostics"
@@ -801,5 +804,29 @@
       "quantum_latent/models.py": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a",
       "quantum_latent/data.py": "b4e90ce68a5bc074b090ebaa35090eb9e8ca2dcc38649c2c02c88c1b3fc2a289"
     }
+  },
+  "implementation_progress": {
+    "stage4c": "implemented_and_development_checked",
+    "date": "2026-10-31",
+    "evidence": "work/stage4c-validation-20261031/verification.json",
+    "tests_passed": 132,
+    "historical_pilot_regression_passed": 5,
+    "short_integration_models": 6,
+    "short_integration_epochs_per_model": 2,
+    "short_integration_training_seeds": 1,
+    "main_experiments_started": false,
+    "final_test_used": false,
+    "protocol_frozen": false
+  },
+  "numerical_revision": {
+    "date": "2026-10-31",
+    "previous_version": "0.1",
+    "previous_protocol_sha256": "8188a2fb64d4d747fc79db88915f795b792c430666961859270a0ffd251b062b",
+    "reason": "Full-budget development acceptance left three 200/400 checkpoint marginals unresolved at order 128; expansion to 256 left factorized_w60 epoch 400 unresolved.",
+    "seen_data_scope": "Only the existing 49-point development data; one development training seed 2026103101; no formal seeds or final-point data.",
+    "change": "Extend fixed quadrature sequence to 512 with stable SciPy Hermite nodes; retain thresholds, two-consecutive-comparison rule, all model/training/split/probe/statistical choices.",
+    "implementation_approval_scope": "Numerical implementation correction during the user-authorized stage 4D acceptance; not a claim of separate user code review.",
+    "rejected_run": "work/stage4d-validation-20261031/run-01",
+    "prior_input_snapshot": "work/stage4d-validation-20261031/run-01/original-inputs"
   }
 }

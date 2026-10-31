@@ -7,6 +7,7 @@ from unittest.mock import patch
 
 import numpy as np
 
+from quantum_latent.physics import DegenerateGroundStateError
 from tools.build_development_data import array_record, save_dataset, verify_dataset
 
 
@@ -59,6 +60,49 @@ class DataArtifactTests(unittest.TestCase):
         self.assertEqual(failure["error_type"], "ValueError")
         with self.assertRaisesRegex(ValueError, "incomplete"):
             verify_dataset(output)
+
+    def test_real_gap_rejection_retains_configuration_and_failure(self):
+        config = json.loads(self.config.read_text())
+        config["points"][0] = {"j2": 0.0, "h": 0.0}
+        self.config.write_text(json.dumps(config))
+        output = self.folder / "gap-rejected"
+        with self.assertRaises(DegenerateGroundStateError):
+            save_dataset(self.config, output)
+        self.assertEqual((output / "config.json").read_bytes(), self.config.read_bytes())
+        manifest = json.loads((output / "manifest.json").read_text())
+        failure = json.loads((output / "failure.json").read_text())
+        self.assertEqual(manifest["status"], "failed")
+        self.assertEqual(failure["error_type"], "DegenerateGroundStateError")
+        self.assertIn("j2=0.0, h=0.0", failure["error"])
+        self.assertNotIn("dataset_id", manifest)
+        self.assertFalse((output / "arrays.npz").exists())
+        with self.assertRaisesRegex(ValueError, "incomplete"):
+            verify_dataset(output)
+
+    def test_solver_error_and_interruption_preserve_preexisting_attempt_record(self):
+        for error in (np.linalg.LinAlgError("injected eigensolver failure"),
+                      KeyboardInterrupt("injected interruption")):
+            with self.subTest(error=type(error).__name__):
+                output = self.folder / type(error).__name__
+
+                def fail_after_checking_attempt(*args, **kwargs):
+                    manifest = json.loads((output / "manifest.json").read_text())
+                    self.assertEqual(manifest["status"], "running")
+                    self.assertEqual((output / "config.json").read_bytes(),
+                                     self.config.read_bytes())
+                    self.assertIn("canonical_config", manifest["metadata"])
+                    raise error
+
+                with patch("quantum_latent.data.solve_point", side_effect=fail_after_checking_attempt) as solve:
+                    with self.assertRaises(type(error)):
+                        save_dataset(self.config, output)
+                self.assertEqual(solve.call_count, 1)
+                manifest = json.loads((output / "manifest.json").read_text())
+                failure = json.loads((output / "failure.json").read_text())
+                self.assertEqual(manifest["status"], "failed")
+                self.assertEqual(manifest["error_type"], type(error).__name__)
+                self.assertEqual(failure["error"], str(error))
+                self.assertFalse((output / "arrays.npz").exists())
 
     def test_hash_includes_shape_dtype_and_ignores_endianness(self):
         a = np.arange(8, dtype="<i4")

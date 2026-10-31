@@ -1,0 +1,292 @@
+{
+  "status": "review_completed_with_one_finding",
+  "scope": "stage4d code, numerical revision, real execution artifacts and frozen protocol",
+  "source_unchanged": true,
+  "frozen_bundle_unchanged": true,
+  "source_sha256": {
+    "quantum_latent/__init__.py": "88afeeec70ac493429a40236e6ed05ee664ab156626de79c1c34539272768449",
+    "quantum_latent/data.py": "b4e90ce68a5bc074b090ebaa35090eb9e8ca2dcc38649c2c02c88c1b3fc2a289",
+    "quantum_latent/physics.py": "26ae8e2dc4a6d0af5592ef64e873dff4355319467c65bf8a2631c4857dc69236",
+    "quantum_latent/models.py": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a",
+    "quantum_latent/training.py": "68290004cc356f46eae3b994681ffada87b00a5f6f0bcf947121794fbbb2fa00",
+    "quantum_latent/experiment.py": "c2665a6d61c22c453bec4b15e971c3184b156cd9869e476c4baaddc146a02fae",
+    "quantum_latent/evaluation.py": "4ade282b5ecc8b1f5b99993cd21938541769cba289a1d2b50d7b9ac93956c57d",
+    "quantum_latent/probes.py": "5f3338a0aabcc3778a6ccc82eab391dbf4d5360364b6a6eb76693857c1fb21dc",
+    "quantum_latent/protocol.py": "aad2e1ca6bd6542ec9baeb57c13aeba831b4a5a3e991c29d8699a45378393530",
+    "quantum_latent/freeze.py": "cb1287f7cef30d8898607f6f4c2bfd3a29a3aa3e54fefcf7106883076dbef0a6",
+    "tools/build_development_data.py": "76abb84013fecfc2699b2d951ee75c38b4c3fcfdf659d4e27ae0ebbae98ebdd6",
+    "tools/build_stage4_data.py": "3bdf6e5e6f2b0d211837793f17fe3bc532f5c8672a98faff1de9bce1c28bd38c",
+    "tools/check_stage3.py": "25e15f97031b73a43425653a43b5df66eef6a02a618f47d8aafc7c2f1ed6da3f",
+    "tools/check_stage4c.py": "12711ece33f5d8a9986deee25bc0c46ae89e22988efac8dc869d6d1c57ad93e0",
+    "tools/check_stage4d.py": "f6cc85fb2ffedd115394514064acdc16649ffea289c2f7e0b82eb2798da052e7",
+    "tools/freeze_protocol.py": "56ac253b63ac78dbc08b87ec739f9c460f7125b113ab1b449188c20ecd927dde",
+    "requirements-macos.in": "30527ff488a8c2726665cb8669d90032bfd1218405818a70ad66bd0cfd178bec",
+    "requirements-macos.lock": "f94b4ad33939deb8c4a5b9c377a2a53304c0933d0f6be72c8c3eebe6579646fe"
+  },
+  "fresh_test_counts": {
+    "unit-tests.log": 172,
+    "pilot-tests.log": 5
+  },
+  "freeze_verification": {
+    "status": "verified",
+    "purpose": "stage4_protocol_freeze",
+    "protocol_version": "1.0",
+    "dataset_id": "3e203487ab9fdb0b11d3b1034cde46b0f6bc183002b61e3682aec63cfbbe89b3",
+    "planned_runs": 39,
+    "source_files": 18,
+    "protocol_sha256": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806",
+    "current_source_matches": true,
+    "final_test_used": false,
+    "main_experiments_started": false
+  },
+  "data_verification": {
+    "status": "verified",
+    "purpose": "stage4_development_only",
+    "dataset_id": "3e203487ab9fdb0b11d3b1034cde46b0f6bc183002b61e3682aec63cfbbe89b3",
+    "points": 49,
+    "splits": {
+      "train": 35,
+      "validation": 7,
+      "development_holdout": 7
+    },
+    "bank_shapes": {
+      "samples": [
+        49,
+        256,
+        8
+      ],
+      "readout_samples": [
+        49,
+        256,
+        8
+      ]
+    },
+    "minimum_gap": 0.005884973029557372,
+    "maximum_residual": 1.868701973014786e-14,
+    "final_test_created": false
+  },
+  "runtime_receipt_checks": {
+    "full_budget_runs_complete": true,
+    "resume_boundary_verified": true,
+    "evaluation_finite_and_recorded": true,
+    "quadrature_accepted": true,
+    "source_and_data_unchanged": true
+  },
+  "checkpoint_checks": [
+    {
+      "run": "development-core-factorized_w32-seed2026103101",
+      "epoch": 50,
+      "sha256": "148ec632627bbc4c202d231152041fcc2bf911d2179e82e4a3268497e7a9cdb6"
+    },
+    {
+      "run": "development-core-factorized_w32-seed2026103101",
+      "epoch": 100,
+      "sha256": "bd38babd54dfe4b87842581a07ad299ea492350e34e2185bdfa169d41ad08ed1"
+    },
+    {
+      "run": "development-core-factorized_w32-seed2026103101",
+      "epoch": 200,
+      "sha256": "144ccbedb3986d89bcd61ceea12884a378a80d8eb393abf4292763a895291b46"
+    },
+    {
+      "run": "development-core-factorized_w32-seed2026103101",
+      "epoch": 400,
+      "sha256": "078b3bb3c9d6848621085e5f5016fa2092dd79fd8b61937d011866aadc8de30b"
+    },
+    {
+      "run": "development-core-short_w32-seed2026103101",
+      "epoch": 50,
+      "sha256": "732dc1204592b52bb770951500ac32f8d059244676704a461709d8c1e3461ceb"
+    },
+    {
+      "run": "development-core-short_w32-seed2026103101",
+      "epoch": 100,
+      "sha256": "3c1aafff3ae5e295511b2747b8e44f4e847b934fd1433ffbfe29687a95d0e568"
+    },
+    {
+      "run": "development-core-short_w32-seed2026103101",
+      "epoch": 200,
+      "sha256": "a4b2c04cb487ab8b4d5d9c3ca9897b4f72a5ffdb0572f13e44384368c40a74f0"
+    },
+    {
+      "run": "development-core-short_w32-seed2026103101",
+      "epoch": 400,
+      "sha256": "6388facc3a7f5b3720f65e75baff4beefbf69a3841d7320b2d546867be92d181"
+    },
+    {
+      "run": "development-core-full_w32-seed2026103101",
+      "epoch": 50,
+      "sha256": "73b59a154d57a6e91e742dd795416a6c726457417a5da7bb51de6c1bd5912c53"
+    },
+    {
+      "run": "development-core-full_w32-seed2026103101",
+      "epoch": 100,
+      "sha256": "5ffca147e6e446e299426a4ba43a62e34e1c33fa78f7b70e226bd83cbb9c655e"
+    },
+    {
+      "run": "development-core-full_w32-seed2026103101",
+      "epoch": 200,
+      "sha256": "7db29590796b5ef985c4ee0ca9d64e668ffe9831a27739ba7b8d9cf61893131b"
+    },
+    {
+      "run": "development-core-full_w32-seed2026103101",
+      "epoch": 400,
+      "sha256": "e4de72e003589fa341b150ed68295a100b4e2b1f290e4907e41e30e84789a1a6"
+    },
+    {
+      "run": "development-core-ar_w32-seed2026103101",
+      "epoch": 50,
+      "sha256": "1c3ebcfc5b89dbb8d3bbd2e070bf3b4e5fc1269392de2d00ebf44526671cda6b"
+    },
+    {
+      "run": "development-core-ar_w32-seed2026103101",
+      "epoch": 100,
+      "sha256": "24ab86973a322c2e947d1211f2d03978b7e77b6bc77ed43d07629377e53b3043"
+    },
+    {
+      "run": "development-core-ar_w32-seed2026103101",
+      "epoch": 200,
+      "sha256": "3bf5ea7ced217e178b645c33a0da0d9c3dc506d15faf80b4d35fdb1de18bb34e"
+    },
+    {
+      "run": "development-core-ar_w32-seed2026103101",
+      "epoch": 400,
+      "sha256": "4c276df750978b6d6b75f4c3456e02f8cf12c893a72e8c89d2d68a3bd94a10ac"
+    },
+    {
+      "run": "development-core-factorized_w60-seed2026103101",
+      "epoch": 50,
+      "sha256": "3f592c2dbf636e53fd9eae9ae95d8f285e9b6a8e9e6235633c8f36847add6dcd"
+    },
+    {
+      "run": "development-core-factorized_w60-seed2026103101",
+      "epoch": 100,
+      "sha256": "fc5692278f54c356554d95a46503695a61e29e8ee487db60544a7a49a1370433"
+    },
+    {
+      "run": "development-core-factorized_w60-seed2026103101",
+      "epoch": 200,
+      "sha256": "5093b410f7c5b690322ff4711455599f9ed3ca09544dad5306c5738ad86f4c82"
+    },
+    {
+      "run": "development-core-factorized_w60-seed2026103101",
+      "epoch": 400,
+      "sha256": "4437ff06e0f4982eeb44028f24c78be71e8941066873a6c69bad123832474148"
+    },
+    {
+      "run": "development-core-short_w43-seed2026103101",
+      "epoch": 50,
+      "sha256": "8364dc7bb516c789eecd7939f908dda1b565cdfef844ec9c885b6f4e1097cdfb"
+    },
+    {
+      "run": "development-core-short_w43-seed2026103101",
+      "epoch": 100,
+      "sha256": "fc6b68ba31cf0b872e3557dd2650748bf82fef30e9ecb1fbfa7d69aaa231c2d4"
+    },
+    {
+      "run": "development-core-short_w43-seed2026103101",
+      "epoch": 200,
+      "sha256": "58ae60279cc320524f8b9aa28c9ad0f92c0982ee2afe4c3a04d00cb209b1a352"
+    },
+    {
+      "run": "development-core-short_w43-seed2026103101",
+      "epoch": 400,
+      "sha256": "178a381c3b668dec8e82b0481bb59e7bc1e003d338136cadbb71e225c57bd4be"
+    },
+    {
+      "run": "development-warmup-full_w32-seed2026103101",
+      "epoch": 50,
+      "sha256": "3845310869905876766282f398829c4e45980deab0752562a67c657e96f84c4a"
+    },
+    {
+      "run": "development-warmup-full_w32-seed2026103101",
+      "epoch": 100,
+      "sha256": "b20512344c325323e7361ca336ad6018265aa7634923c4c2059bdc85d885ae3a"
+    },
+    {
+      "run": "development-warmup-full_w32-seed2026103101",
+      "epoch": 200,
+      "sha256": "906453edf9df6cf84e955bbf315dff77c9adf4e7ff36fa2a7651f6798d03d23b"
+    },
+    {
+      "run": "development-warmup-full_w32-seed2026103101",
+      "epoch": 400,
+      "sha256": "36c9ddd174dde46424ba4ea40018cea58a9f2d8ab5a8d8b9915380804dc9deaa"
+    }
+  ],
+  "historical_rejected_inputs_hashes_match": true,
+  "raw_results_hashes_match_both_receipts": true,
+  "findings": [
+    {
+      "priority": "P2",
+      "file": "work/stage4-frozen-v1.0/protocol-v1.0.json",
+      "line": 674,
+      "also_in": [
+        "work/stage4-frozen-v1.0/draft.json:674",
+        "configs/stage4-draft.json:674"
+      ],
+      "field": "distribution_evaluation.stop_rule",
+      "observed": "Require two consecutive adjacent-order comparisons to satisfy both tolerances; use first qualifying higher order (96 or 128). Otherwise unresolved; empirical stability, not a rigorous error bound.",
+      "executable_orders": [
+        40,
+        64,
+        96,
+        128,
+        192,
+        256,
+        384,
+        512
+      ],
+      "actual_selected_orders": [
+        96,
+        192,
+        256,
+        512
+      ],
+      "impact": "Written stopping rule conflicts with expanded executable order list; reimplementation from prose could stop incorrectly at 128. Current code and recorded numerical results follow the expanded list.",
+      "recommendation": "Preserve v1.0 and hashes; publish a traceable erratum or corrected minor version before formal experiments. Use first qualifying order in quadrature_orders instead of enumerating stale 96/128 limits.",
+      "fixed": false
+    }
+  ],
+  "independent_reviews": {
+    "freeze": "Current/archived source, 7 run identities, 28 checkpoints, 39 formal inventory entries and receipts verified; no additional runtime defect found.",
+    "numerical": {
+      "saved_metrics_recomputed": 14,
+      "max_metric_difference": 0.0,
+      "original_failed_checkpoints_recomputed_at_order_128": 3,
+      "q_tv_difference_at_most": 4.57e-16,
+      "high_order_512_rerun": false,
+      "training_performed": false,
+      "max_logq_difference_approximately": 2.66e-15
+    },
+    "resume": {
+      "synthetic_n": 4,
+      "snapshots": 16,
+      "batch_size": 5,
+      "seed": 917,
+      "configurations": [
+        "factorized warmup10",
+        "full-prefix warmup10",
+        "AR constant"
+      ],
+      "uninterrupted_epochs": 11,
+      "separate_process_segments": [
+        9,
+        11
+      ],
+      "total_batch_updates": 264,
+      "complete_checkpoint_equality": true,
+      "temporary_outputs_removed": true
+    }
+  },
+  "limitations": [
+    "Checks do not establish a universal quadrature error bound or sufficient model training.",
+    "Acceptance remains one development seed; no new formal training seed or final data was used.",
+    "Freeze consistency checks alone do not authenticate an arbitrary supplied receipt; actual local artifacts were separately checked."
+  ],
+  "antigravity_used": false,
+  "formal_experiments_started": false,
+  "final_test_used": false,
+  "runtime_fixed_or_refrozen": false,
+  "pushed": false
+}
