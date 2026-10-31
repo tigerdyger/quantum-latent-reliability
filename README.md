@@ -13,6 +13,7 @@
 - [阶段 4C](work/STAGE4C.md)：数据双 bank、三类评价、可恢复训练及运行清单。
 - [阶段 4D](work/STAGE4D.md)：完整预算开发验收、积分修订、资源成本与协议版本。
 - [阶段 5](work/STAGE5.md)：五种子核心实验、两组容量比较、训练曲线与三轴评价。
+- [阶段 6](work/STAGE6.md)：三个配对种子的 KL warmup、预算及指标稳健性，包含读出改善与排序反例。
 - [进入 4D 前审查](work/PRE4D_AUDIT.md)：问题修复、验证证据和复现命令。
 - [定向查重](work/targeted-literature-20261026/FINDINGS.md)：直接重叠的工作、可参考项目和收窄后的贡献定位。
 - [开题说明](work/PROJECT_BRIEF.md)：已有工作、研究问题、试跑结果与局限。

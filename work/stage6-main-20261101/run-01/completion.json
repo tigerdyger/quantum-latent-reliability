@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "purpose": "stage6_warmup_experiments",
+  "status": "complete",
+  "created_at_utc": "2026-10-31T16:57:01.050061+00:00",
+  "authorization": "LI Shaokang: okok我理解了，接下来可以推进phase6",
+  "main_experiments_started": true,
+  "warmup_runs_started": true,
+  "final_test_used": false,
+  "final_test_eligible": false,
+  "protocol_sha256": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806",
+  "freeze_manifest_sha256": "df37dd4fcd0c9ae9772eb6ed829c7dcd3c264499943403670f3feff2bf98d727",
+  "erratum_sha256": "09ddef57abeaf9c7ea583df85491e46cf98ff1b97dc3232835598b7c871f68a7",
+  "data_manifest_sha256": "5460a5bf01e104d4b97be7897f68fd028b8bc21a128cf2c4b229c64a4560863b",
+  "source_sha256": {
+    "quantum_latent/__init__.py": "88afeeec70ac493429a40236e6ed05ee664ab156626de79c1c34539272768449",
+    "quantum_latent/data.py": "b4e90ce68a5bc074b090ebaa35090eb9e8ca2dcc38649c2c02c88c1b3fc2a289",
+    "quantum_latent/physics.py": "26ae8e2dc4a6d0af5592ef64e873dff4355319467c65bf8a2631c4857dc69236",
+    "quantum_latent/models.py": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a",
+    "quantum_latent/training.py": "68290004cc356f46eae3b994681ffada87b00a5f6f0bcf947121794fbbb2fa00",
+    "quantum_latent/experiment.py": "c2665a6d61c22c453bec4b15e971c3184b156cd9869e476c4baaddc146a02fae",
+    "quantum_latent/evaluation.py": "4ade282b5ecc8b1f5b99993cd21938541769cba289a1d2b50d7b9ac93956c57d",
+    "quantum_latent/probes.py": "5f3338a0aabcc3778a6ccc82eab391dbf4d5360364b6a6eb76693857c1fb21dc",
+    "quantum_latent/protocol.py": "aad2e1ca6bd6542ec9baeb57c13aeba831b4a5a3e991c29d8699a45378393530",
+    "quantum_latent/freeze.py": "cb1287f7cef30d8898607f6f4c2bfd3a29a3aa3e54fefcf7106883076dbef0a6",
+    "tools/build_development_data.py": "76abb84013fecfc2699b2d951ee75c38b4c3fcfdf659d4e27ae0ebbae98ebdd6",
+    "tools/build_stage4_data.py": "3bdf6e5e6f2b0d211837793f17fe3bc532f5c8672a98faff1de9bce1c28bd38c",
+    "tools/check_stage3.py": "25e15f97031b73a43425653a43b5df66eef6a02a618f47d8aafc7c2f1ed6da3f",
+    "tools/check_stage4c.py": "12711ece33f5d8a9986deee25bc0c46ae89e22988efac8dc869d6d1c57ad93e0",
+    "tools/check_stage4d.py": "f6cc85fb2ffedd115394514064acdc16649ffea289c2f7e0b82eb2798da052e7",
+    "tools/freeze_protocol.py": "56ac253b63ac78dbc08b87ec739f9c460f7125b113ab1b449188c20ecd927dde",
+    "requirements-macos.in": "30527ff488a8c2726665cb8669d90032bfd1218405818a70ad66bd0cfd178bec",
+    "requirements-macos.lock": "f94b4ad33939deb8c4a5b9c377a2a53304c0933d0f6be72c8c3eebe6579646fe"
+  },
+  "orchestration_sha256": {
+    "tools/run_stage5.py": "6dafe4bcff5e96cdcd347ee47d3505e5b27f2677f26a760e0c1148ec792fb2d9",
+    "tools/run_stage6.py": "5c30b05675c9cda064e56e79e2ac2241caf0023c7c086c7694047337edd7c862"
+  },
+  "core_provenance": {
+    "results_sha256": "7a830e3f34e4b51d5c78dc950c90200876413f2b05f9d52230a589c927accc77",
+    "completion_sha256": "132437ebc13c6a6e8c244377e8edb03c74d924571892dc1b9a130839287ec0b9",
+    "orchestration_snapshot_sha256": "6dafe4bcff5e96cdcd347ee47d3505e5b27f2677f26a760e0c1148ec792fb2d9"
+  },
+  "dataset_id": "3e203487ab9fdb0b11d3b1034cde46b0f6bc183002b61e3682aec63cfbbe89b3",
+  "frozen_verification": {
+    "status": "verified",
+    "purpose": "stage4_protocol_freeze",
+    "protocol_version": "1.0",
+    "dataset_id": "3e203487ab9fdb0b11d3b1034cde46b0f6bc183002b61e3682aec63cfbbe89b3",
+    "planned_runs": 39,
+    "source_files": 18,
+    "protocol_sha256": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806",
+    "current_source_matches": true,
+    "final_test_used": false,
+    "main_experiments_started": false
+  },
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.2",
+    "scipy": "1.18.0",
+    "torch": "2.13.0",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "device": "cpu",
+    "threads": 1
+  },
+  "disk_free_before_bytes": 588592005120,
+  "evaluation_schedule": {
+    "probe": [
+      50,
+      100,
+      200,
+      400
+    ],
+    "three_axes": [
+      200,
+      400
+    ]
+  },
+  "baseline_origin": "unchanged Stage-5 saved baselines; no refitting",
+  "baseline_seconds": 3.0830269679427147e-06,
+  "failures": [],
+  "unresolved_integrals": [],
+  "source_and_data_unchanged": true,
+  "wall_seconds": 344.1324492499698,
+  "results_sha256": "e34b9e01569f7bb806fab8741119efd10cfbbc7c1bbffe9cb497f339a9f502ac",
+  "runs": {
+    "warmup-factorized_w32-seed2026110101": {
+      "status": "complete",
+      "model_id": "factorized_w32",
+      "variant": "warmup",
+      "seed": 2026110101,
+      "final_test_eligible": false,
+      "completed_epoch": 400,
+      "boundary_200_sha256": "1ce38248b704eb55a80abff8f63773e3849bcfd20106e6f739c886b9392a9571",
+      "worker_seconds": {
+        "initial_200": 6.495691999967676,
+        "resumed_400": 6.737293874961324
+      },
+      "resume_boundary_verified": true,
+      "evaluation_seconds": 14.100440999958664,
+      "disk_bytes": 834104,
+      "unresolved_epochs": []
+    },
+    "warmup-factorized_w32-seed2026110102": {
+      "status": "complete",
+      "model_id": "factorized_w32",
+      "variant": "warmup",
+      "seed": 2026110102,
+      "final_test_eligible": false,
+      "completed_epoch": 400,
+      "boundary_200_sha256": "bc0daec0fdd26fcc25ffd6e5d265bfa78075c9cf4a8982e16ce945c593b22396",
+      "worker_seconds": {
+        "initial_200": 6.69328162499005,
+        "resumed_400": 6.7707479579839855
+      },
+      "resume_boundary_verified": true,
+      "evaluation_seconds": 33.955448624968994,
+      "disk_bytes": 834117,
+      "unresolved_epochs": []
+    },
+    "warmup-factorized_w32-seed2026110103": {
+      "status": "complete",
+      "model_id": "factorized_w32",
+      "variant": "warmup",
+      "seed": 2026110103,
+      "final_test_eligible": false,
+      "completed_epoch": 400,
+      "boundary_200_sha256": "097557a14c946dd2fc0e16bc5c49da885cea814b4dcec768821909c179f2fce0",
+      "worker_seconds": {
+        "initial_200": 6.658088082971517,
+        "resumed_400": 6.703477874980308
+      },
+      "resume_boundary_verified": true,
+      "evaluation_seconds": 140.8152903750306,
+      "disk_bytes": 834316,
+      "unresolved_epochs": []
+    },
+    "warmup-short_w32-seed2026110101": {
+      "status": "complete",
+      "model_id": "short_w32",
+      "variant": "warmup",
+      "seed": 2026110101,
+      "final_test_eligible": false,
+      "completed_epoch": 400,
+      "boundary_200_sha256": "2c33fbc70685eb6bad09f783ff7f31da14e6416719f7e967e72540e4303067b5",
+      "worker_seconds": {
+        "initial_200": 6.734637915971689,
+        "resumed_400": 6.878449666954111
+      },
+      "resume_boundary_verified": true,
+      "evaluation_seconds": 5.341987333027646,
+      "disk_bytes": 834193,
+      "unresolved_epochs": []
+    },
+    "warmup-short_w32-seed2026110102": {
+      "status": "complete",
+      "model_id": "short_w32",
+      "variant": "warmup",
+      "seed": 2026110102,
+      "final_test_eligible": false,
+      "completed_epoch": 400,
+      "boundary_200_sha256": "68eccba5df0c57241946c8ca6e10d72ddac1ada13796f927596bdcff4e2085a9",
+      "worker_seconds": {
+        "initial_200": 6.658064207993448,
+        "resumed_400": 6.898531750019174
+      },
+      "resume_boundary_verified": true,
+      "evaluation_seconds": 5.346493375021964,
+      "disk_bytes": 834289,
+      "unresolved_epochs": []
+    },
+    "warmup-short_w32-seed2026110103": {
+      "status": "complete",
+      "model_id": "short_w32",
+      "variant": "warmup",
+      "seed": 2026110103,
+      "final_test_eligible": false,
+      "completed_epoch": 400,
+      "boundary_200_sha256": "1105767de0ceb8bd177cf5d7f195a31e3b5818e9405e3b74612242e2a9e78f6b",
+      "worker_seconds": {
+        "initial_200": 6.685058959003072,
+        "resumed_400": 6.8906916250125505
+      },
+      "resume_boundary_verified": true,
+      "evaluation_seconds": 5.369161208975129,
+      "disk_bytes": 834229,
+      "unresolved_epochs": []
+    },
+    "warmup-full_w32-seed2026110101": {
+      "status": "complete",
+      "model_id": "full_w32",
+      "variant": "warmup",
+      "seed": 2026110101,
+      "final_test_eligible": false,
+      "completed_epoch": 400,
+      "boundary_200_sha256": "e206c098fd8a50aaf3b5beba8c40ee9ce9ae7142dce3fe0ff2b8f3857b887104",
+      "worker_seconds": {
+        "initial_200": 6.629388875036966,
+        "resumed_400": 6.887320915993769
+      },
+      "resume_boundary_verified": true,
+      "evaluation_seconds": 5.381218624999747,
+      "disk_bytes": 834986,
+      "unresolved_epochs": []
+    },
+    "warmup-full_w32-seed2026110102": {
+      "status": "complete",
+      "model_id": "full_w32",
+      "variant": "warmup",
+      "seed": 2026110102,
+      "final_test_eligible": false,
+      "completed_epoch": 400,
+      "boundary_200_sha256": "34a7f8b6ad076aa07d3d127f777ecc3fe0a5e1c0ac2e1bdf78f9d4f7465f8986",
+      "worker_seconds": {
+        "initial_200": 6.67562504200032,
+        "resumed_400": 6.91358420799952
+      },
+      "resume_boundary_verified": true,
+      "evaluation_seconds": 5.485706167004537,
+      "disk_bytes": 835006,
+      "unresolved_epochs": []
+    },
+    "warmup-full_w32-seed2026110103": {
+      "status": "complete",
+      "model_id": "full_w32",
+      "variant": "warmup",
+      "seed": 2026110103,
+      "final_test_eligible": false,
+      "completed_epoch": 400,
+      "boundary_200_sha256": "5a7c968401cf0d2b4f08c02497ef0fc27d0367aa5f567c211937ca8888004b14",
+      "worker_seconds": {
+        "initial_200": 6.671973457967397,
+        "resumed_400": 6.926533207995817
+      },
+      "resume_boundary_verified": true,
+      "evaluation_seconds": 5.484075875021517,
+      "disk_bytes": 835036,
+      "unresolved_epochs": []
+    }
+  }
+}

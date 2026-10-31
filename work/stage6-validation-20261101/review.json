@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "purpose": "stage6_implementation_and_scientific_review",
+  "status": "completed",
+  "created_at_utc": "2026-10-31T17:09:46.598813+00:00",
+  "reviewers": "Codex primary agent and independent AI subagents",
+  "review_scope": [
+    "runner input identity, frozen source checks, schedule and seed matching, continuation and failure handling",
+    "summary pairing, shared baseline treatment, complete/incomplete group handling, raw CSV values",
+    "independent checkpoint and readout verification, scalar distribution and MC summaries",
+    "scientific interpretation, target-specific exceptions, shot-budget and final-test boundaries",
+    "STAGE6.md tables, evidence claims and reproduction commands"
+  ],
+  "findings": [
+    {
+      "id": "stage6-verifier-shared-baseline-coverage",
+      "status": "fixed",
+      "kind": "verification coverage gap",
+      "description": "The new independent verifier initially checked shared values when used in contrasts but did not directly check the shared_baselines summary list. Added independent identity, omission, duplication and scalar checks plus two regression tests.",
+      "affected_source": "tools/verify_stage6.py",
+      "tests": "tests/test_stage6_verify.py",
+      "changes_to_training_or_experiment_results": false
+    }
+  ],
+  "evidence": {
+    "initial_unit_tests": {
+      "count": 242,
+      "status": "passed",
+      "log": "work/stage6-validation-20261101/unit-tests.log"
+    },
+    "final_unit_tests": {
+      "count": 244,
+      "status": "passed",
+      "log": "work/stage6-validation-20261101/unit-tests-final.log"
+    },
+    "historical_pilot_regressions": {
+      "count": 5,
+      "status": "passed",
+      "log": "work/stage6-validation-20261101/pilot-tests.log"
+    },
+    "artifact_verification": "work/stage6-validation-20261101/artifact-verification.json",
+    "independent_scientific_readback": "Reviewer re-extracted 48 contrast groups from core and warmup raw results; mean/sample SD agreed exactly with summary. This is an AI reviewer-reported readback; the durable independent verification entrypoint is tools/verify_stage6.py.",
+    "final_document_review": "STAGE6.md reviewed against raw records and saved test/audit outputs; no additional substantive issue identified."
+  },
+  "scientific_boundaries": [
+    "warmup uses three matched training seeds; full core retains all five",
+    "full-prefix readout improves with warmup; individual-target comparisons can reverse",
+    "context/readout ordering is not universally monotone",
+    "direct-statistics dominance holds for the 256-shot primary results; 128-shot m2 has counterexamples",
+    "no statistical significance, equivalence, optimality, full convergence, new-measurement or order-general claim"
+  ],
+  "remaining_limits": [
+    "Suite-wide automatic resume is not implemented; new output directory is required.",
+    "Checkpoint/history writes are not a transaction; interruption between files may require manual inspection. Completed artifacts passed verification.",
+    "Independent audit recomputes encoder features and applies saved maps, but does not rerun high-order quadrature or all MC forward passes.",
+    "Tests and reproduction checks used the existing local fixed environment, not a fresh or cross-platform environment."
+  ],
+  "antigravity_used": false,
+  "final_test_used": false,
+  "user_authored_or_line_reviewed_all_new_code": false,
+  "code_sha256": {
+    "tests/test_stage6_runner.py": "064a76a27a09fcd88083e0af4344210755008af4a7bba25c1b333fa17c71c365",
+    "tests/test_stage6_summary.py": "11fe01e29d7c33d460c308875590debefd14f1aa35d6f24ced88a349e5292e4d",
+    "tests/test_stage6_verify.py": "feed359e91767b1f089bb9e1e9fc1b1fbd8ca46bc260e48040d7294cb61be715",
+    "tools/plot_stage6.py": "292d36c76a02e2ee1d1bf647346bb69383e3f88c1948de9fabdfe4237c12e194",
+    "tools/run_stage6.py": "5c30b05675c9cda064e56e79e2ac2241caf0023c7c086c7694047337edd7c862",
+    "tools/summarize_stage6.py": "2e4a06f62eea621d002166abeb7cf679da32c6e6762df1a316785e7a9e366b39",
+    "tools/verify_stage6.py": "ceec1f3fab019cdec80c12c832a6bb0b3275ed1e96c78d85e4d161bf6ae18246"
+  }
+}

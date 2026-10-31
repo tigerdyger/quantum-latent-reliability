@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "purpose": "stage6_development_figures",
+  "status": "complete",
+  "created_at_utc": "2026-10-31T17:03:10.443140+00:00",
+  "final_test_used": false,
+  "inputs": {
+    "summary.json": {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage6-main-20261101/summary/summary.json",
+      "sha256": "1a0a678472065902ad645f850a854b481ebc6bfa53914c469cb01ec0c522a3f1"
+    }
+  },
+  "plot_script": {
+    "path": "/Users/shaokang/workplace/quantum-latent-reliability/tools/plot_stage6.py",
+    "sha256": "292d36c76a02e2ee1d1bf647346bb69383e3f88c1948de9fabdfe4237c12e194"
+  },
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.4",
+    "matplotlib": "3.11.2",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "python_executable": "/Users/shaokang/workplace/quantum-latent-reliability/work/.stage5-plot-venv/bin/python"
+  },
+  "reproduction_command": [
+    "/Users/shaokang/workplace/quantum-latent-reliability/work/.stage5-plot-venv/bin/python",
+    "/Users/shaokang/workplace/quantum-latent-reliability/tools/plot_stage6.py",
+    "--summary",
+    "/Users/shaokang/workplace/quantum-latent-reliability/work/stage6-main-20261101/summary",
+    "--output",
+    "<new-output-directory>"
+  ],
+  "paired_training_seeds": [
+    2026110101,
+    2026110102,
+    2026110103
+  ],
+  "epochs": [
+    200,
+    400
+  ],
+  "required_contrast_groups": 18,
+  "complete_contrast_groups": 18,
+  "missing_seed_values": 0,
+  "summary_status": "complete",
+  "interpretation": {
+    "difference": "warmup minus core, paired within the exact same three registered training seeds",
+    "seed_variability": "mean +/- sample SD (ddof=1) of paired differences; not a confidence interval",
+    "incomplete": "available individual values only; no subset mean or SD",
+    "quality_direction": "lower KL or RMSE is better; latent delta-NLL measures dependence with no quality ordering",
+    "scope": "fixed development data, natural site order, no final-point evaluation or model selection"
+  },
+  "outputs_sha256": {
+    "warmup-comparison.png": "3e28f0f65fc828c53ef86bbd32a89ea7cad0a3e6c8e68f58b8b8b5355d819660",
+    "warmup-comparison.svg": "26fbde4ae9606311d6dd42d7b63605d69804637a9fe64f8b6bccb027a4ded8db"
+  }
+}

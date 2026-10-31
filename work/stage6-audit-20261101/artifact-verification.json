@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "purpose": "stage6_independent_artifact_verification",
+  "status": "verified",
+  "created_at_utc": "2026-10-31T18:48:54.613757+00:00",
+  "final_test_used": false,
+  "warmup_run_count": 9,
+  "core_run_count": 30,
+  "warmup_counts": {
+    "actual_encoder_features_comparisons": 36,
+    "actual_training_scaler_comparisons": 144,
+    "actual_frozen_readout_comparisons": 108,
+    "actual_128_readout_comparisons": 36,
+    "forward_recomputed_checkpoints": 36,
+    "checkpoints": 36,
+    "latest_400_state_matches": 9,
+    "probe_training_scale_comparisons": 36,
+    "readout_rmse_comparisons": 144,
+    "readout_standardized_comparisons": 288,
+    "readout_maps": 36,
+    "quadrature_history_comparisons": 52,
+    "saved_log_q_comparisons": 18,
+    "distribution_comparisons": 126,
+    "distribution_evaluations": 18,
+    "accepted_distribution_evaluations": 18,
+    "latent_rate_comparisons": 18,
+    "latent_mc_comparisons": 360,
+    "latent_repeat_mean_comparisons": 1440,
+    "latent_evaluations": 18
+  },
+  "counts": {
+    "actual_encoder_features_comparisons": 36,
+    "actual_training_scaler_comparisons": 144,
+    "actual_frozen_readout_comparisons": 108,
+    "actual_128_readout_comparisons": 36,
+    "forward_recomputed_checkpoints": 36,
+    "checkpoints": 36,
+    "latest_400_state_matches": 9,
+    "probe_training_scale_comparisons": 142,
+    "readout_rmse_comparisons": 572,
+    "readout_standardized_comparisons": 1136,
+    "readout_maps": 142,
+    "quadrature_history_comparisons": 214,
+    "saved_log_q_comparisons": 78,
+    "distribution_comparisons": 546,
+    "distribution_evaluations": 78,
+    "accepted_distribution_evaluations": 78,
+    "latent_rate_comparisons": 78,
+    "latent_mc_comparisons": 1560,
+    "latent_repeat_mean_comparisons": 6240,
+    "latent_evaluations": 78,
+    "shared_baseline_summary_comparisons": 32,
+    "summary_seed_values_comparisons": 8549,
+    "summary_mean_comparisons": 2153,
+    "summary_sample_sd_comparisons": 2153,
+    "shared_contrast_comparisons": 8,
+    "csv_values_comparisons": 7611,
+    "context_order_values_comparisons": 2976,
+    "aggregate_groups": 1184,
+    "contrast_groups": 977,
+    "context_order_groups": 992
+  },
+  "max_absolute_differences": {
+    "actual_encoder_features": 0.0,
+    "actual_training_scaler": 0.0,
+    "actual_frozen_readout": 0.0,
+    "actual_128_readout": 0.0,
+    "probe_training_scale": 0.0,
+    "readout_rmse": 0.0,
+    "readout_standardized": 0.0,
+    "quadrature_history": 0.0,
+    "saved_log_q": 0.0,
+    "distribution": 4.996003610813204e-16,
+    "latent_rate": 0.0,
+    "latent_mc": 0.0,
+    "latent_repeat_mean": 0.0,
+    "shared_baseline_summary": 0.0,
+    "summary_seed_values": 6.904199434387692e-16,
+    "summary_mean": 3.7296554733501353e-16,
+    "summary_sample_sd": 2.1163626406917047e-16,
+    "shared_contrast": 0.0,
+    "csv_values": 6.904199434387692e-16,
+    "context_order_values": 4.996003610813204e-16
+  },
+  "checkpoint_sha256": {
+    "warmup-factorized_w32-seed2026110101": {
+      "50": "4e287c3602848b3512f39612e9a5b0fabd98e70cb4e14439c3d6fb8c9c594ca1",
+      "100": "4717316905f58f8928489d618d095888889c8aa093393c571b1615b5ae95bb0d",
+      "200": "1ce38248b704eb55a80abff8f63773e3849bcfd20106e6f739c886b9392a9571",
+      "400": "242b3cd1359164893b4073073d0264bcd0ed2aa4eb530932767beeec6baa1c3d"
+    },
+    "warmup-factorized_w32-seed2026110102": {
+      "50": "0f4c3080a57db0b8e44a50567d804fdb271e308d2be90f9c4efd8c824ece3026",
+      "100": "d304c50602b5352a9404d3e15d7c0084dd8c05e2e6c91c1b96130f8539471645",
+      "200": "bc0daec0fdd26fcc25ffd6e5d265bfa78075c9cf4a8982e16ce945c593b22396",
+      "400": "9bcb96f8e74efa74027b11b7c666e477339b33dcbd6d18be48c4aa0adcce39cb"
+    },
+    "warmup-factorized_w32-seed2026110103": {
+      "50": "ab2263cc3ac20afe26625eaf18eb73d0c9f4bd0bfa461c01b8ff57134b1a9942",
+      "100": "56af090bca5b24f220bcdef0e19afc9842215bc35535e69782244ab51120ebc6",
+      "200": "097557a14c946dd2fc0e16bc5c49da885cea814b4dcec768821909c179f2fce0",
+      "400": "1b0ebff393667f53718654ec37f20a91ec9fd33af2b69d7930d70235d6cd8408"
+    },
+    "warmup-short_w32-seed2026110101": {
+      "50": "6110f3172ae1c04160f4d3376cc89b20c6a4e42ccf0f8c649c5b8cfb9cba0cdb",
+      "100": "cc0be526416cb10760f35a8ff990250729041222f53298df90562325243baad6",
+      "200": "2c33fbc70685eb6bad09f783ff7f31da14e6416719f7e967e72540e4303067b5",
+      "400": "2fff9f05c971fd30fbfcf65d272f439f28b5711700fd118f3f9c9e0647de4a03"
+    },
+    "warmup-short_w32-seed2026110102": {
+      "50": "0a85a25144fbfc65bb41efc6647f151e9ef39e6c7082d136515b31cd1ceb7eec",
+      "100": "b0483553fb963b78c918983bce30f7b583072865022e84250a3e2af205273d65",
+      "200": "68eccba5df0c57241946c8ca6e10d72ddac1ada13796f927596bdcff4e2085a9",
+      "400": "3149faa9e8cff869478b51f4c37be1b81c5fc94ed7302bcc38e604b4d854e9a1"
+    },
+    "warmup-short_w32-seed2026110103": {
+      "50": "b36bdd14d2447d11c4f819c2f2522ff024bb7b2a8fd5d35c75ffeb67a07c3669",
+      "100": "9c49e803c00cab8ae0707843df108bfa4191682dab995954785e36c3822d5891",
+      "200": "1105767de0ceb8bd177cf5d7f195a31e3b5818e9405e3b74612242e2a9e78f6b",
+      "400": "5085a8628338ee5b17509bbdbedc36e1cd2096edf6789a70af2f157f7a054249"
+    },
+    "warmup-full_w32-seed2026110101": {
+      "50": "927012c50885637fcac7311323794c8f4dd7bfbace7026c280480648925eecd6",
+      "100": "7e508edd816dd1510a1a63d5355a3e84066c075fe2603419c695169135e54e0a",
+      "200": "e206c098fd8a50aaf3b5beba8c40ee9ce9ae7142dce3fe0ff2b8f3857b887104",
+      "400": "4f7eefd27c0406ba766c7fd2c18d0b6977ab229cbb36ff85ec39d57a0ed82ccb"
+    },
+    "warmup-full_w32-seed2026110102": {
+      "50": "3b1753565df41083eba450115b2cb6352c36ae888673bf2d834ef20e5aeb95b6",
+      "100": "bd89ecf440640e873a87b9f036c2c1c3e1cd9d936b8c62a9b045d15a3bb47dec",
+      "200": "34a7f8b6ad076aa07d3d127f777ecc3fe0a5e1c0ac2e1bdf78f9d4f7465f8986",
+      "400": "608f8aef2d2d1f571d485a0fee1f7ac70fd27ee066163af798e36058cc203452"
+    },
+    "warmup-full_w32-seed2026110103": {
+      "50": "75ba95b243dfe63ebc992db8bd5e32484c823ea56978196d0344489700ff567a",
+      "100": "054dcb30bd8b300ce158d9efa9097e1e4e626bedeca79cd0a3e2cedf4982ab65",
+      "200": "5a7c968401cf0d2b4f08c02497ef0fc27d0367aa5f567c211937ca8888004b14",
+      "400": "9b96367adab9c0659d75e7866c0049817adaa84da29f1d6161bda22e9705c784"
+    }
+  },
+  "results_sha256": "e34b9e01569f7bb806fab8741119efd10cfbbc7c1bbffe9cb497f339a9f502ac",
+  "core_results_sha256": "7a830e3f34e4b51d5c78dc950c90200876413f2b05f9d52230a589c927accc77",
+  "summary_sha256": "1a0a678472065902ad645f850a854b481ebc6bfa53914c469cb01ec0c522a3f1",
+  "verification_script_sha256": "ceec1f3fab019cdec80c12c832a6bb0b3275ed1e96c78d85e4d161bf6ae18246",
+  "verification_helper_sha256": "17cfc0131edd5b17850ad654ff2fc855c3ae2f22e960a052e404bea60b8ee722",
+  "frozen_verification": {
+    "status": "verified",
+    "purpose": "stage4_protocol_freeze",
+    "protocol_version": "1.0",
+    "dataset_id": "3e203487ab9fdb0b11d3b1034cde46b0f6bc183002b61e3682aec63cfbbe89b3",
+    "planned_runs": 39,
+    "source_files": 18,
+    "protocol_sha256": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806",
+    "current_source_matches": true,
+    "final_test_used": false,
+    "main_experiments_started": false
+  },
+  "limits": "36 warmup checkpoints forward recomputed and frozen maps reapplied; saved scalar distributions and MC summaries rechecked. No retraining, high-order integration, full independent MC rerun, or final-point evaluation."
+}

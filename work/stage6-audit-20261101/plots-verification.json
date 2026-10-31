@@ -1,0 +1,25 @@
+{
+  "purpose": "stage6_saved_plot_reproduction",
+  "status": "verified",
+  "png_byte_identical": true,
+  "png_sha256": "3e28f0f65fc828c53ef86bbd32a89ea7cad0a3e6c8e68f58b8b8b5355d819660",
+  "stable_manifest_fields": [
+    "inputs",
+    "plot_script",
+    "environment",
+    "paired_training_seeds",
+    "epochs",
+    "required_contrast_groups",
+    "complete_contrast_groups",
+    "missing_seed_values",
+    "summary_status",
+    "interpretation"
+  ],
+  "temporary_output_removed": true,
+  "script_sha256": "6404e42f74aa812accf12e58b19f2bc91ed7caf5202080c49da5837dc0131ba6",
+  "plot_script_sha256": "292d36c76a02e2ee1d1bf647346bb69383e3f88c1948de9fabdfe4237c12e194",
+  "runtime": "/Users/shaokang/workplace/quantum-latent-reliability/work/.stage5-plot-venv/bin/python",
+  "stdout": "{\"status\": \"complete\", \"output_files\": [\"warmup-comparison.png\", \"warmup-comparison.svg\"], \"missing_seed_values\": 0}\n",
+  "limits": "Existing plotting environment; PNG bytes and stable manifest fields checked. SVG bytes not compared because metadata and element IDs can vary.",
+  "final_test_used": false
+}

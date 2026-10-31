@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "purpose": "independent_stage6_verifier_fix_counterexamples",
+  "created_at_utc": "2026-10-31T18:57:16.222967+00:00",
+  "status": "passed",
+  "checks": [
+    {
+      "name": "original_summary_and_csvs",
+      "expected": "accepted",
+      "actual": "accepted",
+      "passed": true,
+      "original_counterexample": false
+    },
+    {
+      "name": "original_all_78_distribution_diagnostics",
+      "expected": "accepted",
+      "actual": "accepted",
+      "passed": true,
+      "original_counterexample": false
+    },
+    {
+      "name": "original_distribution",
+      "expected": "accepted",
+      "actual": "accepted",
+      "passed": true,
+      "original_counterexample": false
+    },
+    {
+      "name": "context_order_values_deleted",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "original_counterexample": true,
+      "exception": "ValueError",
+      "message": "context values must contain exactly three model values"
+    },
+    {
+      "name": "context_order_extra_invalid_value",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "original_counterexample": true,
+      "exception": "ValueError",
+      "message": "context values must contain exactly three model values"
+    },
+    {
+      "name": "distribution_history_metrics_deleted",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "original_counterexample": true,
+      "exception": "ValueError",
+      "message": "integration history metric fields differ"
+    },
+    {
+      "name": "negative_quadrature_q_total_variation",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "original_counterexample": true,
+      "exception": "ValueError",
+      "message": "quadrature q_total_variation must be a finite nonnegative number"
+    },
+    {
+      "name": "nested_target_missing",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "original_counterexample": false,
+      "exception": "ValueError",
+      "message": "integration history target fields differ"
+    },
+    {
+      "name": "unexpected_compact_metric",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "original_counterexample": false,
+      "exception": "ValueError",
+      "message": "integration history metric fields differ"
+    },
+    {
+      "name": "invalid_tv_nan",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "original_counterexample": false,
+      "exception": "ValueError",
+      "message": "quadrature q_total_variation must be a finite nonnegative number"
+    },
+    {
+      "name": "invalid_tv_infinity",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "original_counterexample": false,
+      "exception": "ValueError",
+      "message": "quadrature q_total_variation must be a finite nonnegative number"
+    },
+    {
+      "name": "invalid_tv_boolean",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "original_counterexample": false,
+      "exception": "ValueError",
+      "message": "quadrature q_total_variation must be a finite nonnegative number"
+    },
+    {
+      "name": "invalid_tv_numeric_string",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true,
+      "original_counterexample": false,
+      "exception": "ValueError",
+      "message": "quadrature q_total_variation must be a finite nonnegative number"
+    }
+  ],
+  "original_four_counterexamples_rejected": true,
+  "protected_artifacts_unchanged": true,
+  "protected_sha256": {
+    "work/stage6-main-20261101/run-01/results.json": "e34b9e01569f7bb806fab8741119efd10cfbbc7c1bbffe9cb497f339a9f502ac",
+    "work/stage6-main-20261101/run-01/completion.json": "9b441a87ea4861559b30e63e6d885843603ba9dee525c7afcefcb41adbf19606",
+    "work/stage6-main-20261101/run-01/execution-plan.json": "0388b772c6c78028703781ffccafa2e48fbf9780513e1c9c120015717b715e93",
+    "work/stage5-main-20261031/run-01/results.json": "7a830e3f34e4b51d5c78dc950c90200876413f2b05f9d52230a589c927accc77",
+    "work/stage5-main-20261031/run-01/completion.json": "132437ebc13c6a6e8c244377e8edb03c74d924571892dc1b9a130839287ec0b9",
+    "work/stage6-main-20261101/summary/summary.json": "1a0a678472065902ad645f850a854b481ebc6bfa53914c469cb01ec0c522a3f1",
+    "work/stage6-main-20261101/summary/metrics.csv": "0eb7b33d1d6877088bbe049bf0b9fcc17b5090386bcd8d35ecf87396ceef09dd",
+    "work/stage6-main-20261101/summary/contrasts.csv": "1d900b8b0b01eaef8402c51c2fddc242a0d86e2bcbd21c6afa0cdafe77e64036",
+    "work/stage6-audit-20261101/check-verifier.py": "e649a7d72b7034ad50f1ab70554274afd0099496aaf9971c05dbdbc7ad5a8849",
+    "work/stage6-audit-20261101/verifier-review.json": "7508f5cc56b39a942ee8c8ca186dc4e537337a1721a3c81cf4c841d35fe906eb",
+    "work/stage6-fix-20261101/before/test_stage5_verify.py": "9d23345f993845cc95df63954adfc46f9f54ef33e797aaaf85b6f1d6364f1a27",
+    "work/stage6-fix-20261101/before/test_stage6_verify.py": "feed359e91767b1f089bb9e1e9fc1b1fbd8ca46bc260e48040d7294cb61be715",
+    "work/stage6-fix-20261101/before/verify_stage5.py": "17cfc0131edd5b17850ad654ff2fc855c3ae2f22e960a052e404bea60b8ee722",
+    "work/stage6-fix-20261101/before/verify_stage6.py": "ceec1f3fab019cdec80c12c832a6bb0b3275ed1e96c78d85e4d161bf6ae18246"
+  },
+  "reviewed_source_sha256": {
+    "tools/verify_stage5.py": "ecd4b4af071d2de6ef8906ecd4e25036e609a4e94acdee936ad0d8adb1f2ae52",
+    "tools/verify_stage6.py": "873967240312f8a8a68574b1c2df8910c4a9dfdee7bbfce6162bb04f866b6627"
+  },
+  "audit_script_sha256": "4bcfbc10e46c9b659ac21721e5341369442b0bb2e949de30121dae2b1ebcc834",
+  "real_inventory": {
+    "context_order_groups": 992,
+    "context_values": 2976,
+    "distribution_diagnostics": 78,
+    "distribution_history_rows": 292
+  },
+  "implementation_review": "Patch preserves the original exact identity/value checks, requires three context values and exactly five compact-history keys with C1/C2/m2 nested targets, and validates TV numeric type, finiteness and nonnegativity before convergence comparison. No additional substantive issue found in these changes.",
+  "limits": "Targeted original-data checks only; no checkpoint forward rerun, training, new integration, full MC rerun or final data. Root agent separately runs complete artifact verification and all tests."
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "purpose": "stage6_verifier_fix_verification",
+  "status": "verified",
+  "created_at_utc": "2026-10-31T18:58:32.572104+00:00",
+  "authorization": "LI Shaokang: 请你修改一下这两处问题",
+  "git_head": "214409e3031949c6aac14321ebdb6dcaea63b1dc",
+  "resolved_findings": [
+    {
+      "id": "S6-A01",
+      "status": "fixed",
+      "description": "Reject nonnumeric, boolean, nonfinite and negative quadrature TV before evaluating the tolerance."
+    },
+    {
+      "id": "S6-A02",
+      "status": "fixed",
+      "description": "Require a list of exactly three context values and all five compact history metric fields with exactly C1/C2/m2 target keys."
+    }
+  ],
+  "changed_sources": [
+    "tests/test_stage5_verify.py",
+    "tests/test_stage6_verify.py",
+    "tools/verify_stage5.py",
+    "tools/verify_stage6.py"
+  ],
+  "source_sha256": {
+    "tests/test_stage5_verify.py": "7da0cc24223b778fbd87d55c7417b6de20f29245dc01a0c15574719bc071750a",
+    "tests/test_stage6_verify.py": "954a59bb12b120081c268d7aec7efaad47465fa75d3f7895200976d931b27264",
+    "tools/verify_stage5.py": "ecd4b4af071d2de6ef8906ecd4e25036e609a4e94acdee936ad0d8adb1f2ae52",
+    "tools/verify_stage6.py": "873967240312f8a8a68574b1c2df8910c4a9dfdee7bbfce6162bb04f866b6627"
+  },
+  "regression_tests": {
+    "added_test_methods": 6,
+    "current_tests": 250,
+    "current_seconds": 7.048,
+    "current_status": "passed",
+    "pilot_tests": 5,
+    "pilot_seconds": 0.767,
+    "pilot_status": "passed"
+  },
+  "independent_counterexamples": {
+    "checks": 13,
+    "all_passed": true,
+    "original_four_counterexamples_rejected": true,
+    "record": "work/stage6-fix-20261101/counterexamples.json"
+  },
+  "artifact_verification": {
+    "stage6": {
+      "status": "verified",
+      "record": "work/stage6-fix-20261101/artifact-verification.json",
+      "new_checkpoints": 36,
+      "combined_saved_distributions": 78,
+      "aggregates": 1184,
+      "contrasts": 977,
+      "context_orders": 992
+    },
+    "stage5": {
+      "status": "verified",
+      "record": "work/stage6-fix-20261101/core-artifact-verification.json",
+      "checkpoints": 120,
+      "saved_distributions": 60
+    }
+  },
+  "preservation": {
+    "protected_unchanged_count": 620,
+    "only_four_declared_source_files_changed": true,
+    "old_source_and_test_snapshots": {
+      "work/stage6-fix-20261101/before/test_stage5_verify.py": "9d23345f993845cc95df63954adfc46f9f54ef33e797aaaf85b6f1d6364f1a27",
+      "work/stage6-fix-20261101/before/test_stage6_verify.py": "feed359e91767b1f089bb9e1e9fc1b1fbd8ca46bc260e48040d7294cb61be715",
+      "work/stage6-fix-20261101/before/verify_stage5.py": "17cfc0131edd5b17850ad654ff2fc855c3ae2f22e960a052e404bea60b8ee722",
+      "work/stage6-fix-20261101/before/verify_stage6.py": "ceec1f3fab019cdec80c12c832a6bb0b3275ed1e96c78d85e4d161bf6ae18246"
+    },
+    "experiment_results_weights_and_prior_reviews_unchanged": true
+  },
+  "commands_run": [
+    ".venv/bin/python -m unittest discover -s tests -v",
+    ".venv/bin/python -m unittest discover -s work/topic-a-pilot-20261025 -p test_pilot.py -v",
+    ".venv/bin/python tools/verify_stage6.py --input work/stage6-main-20261101/run-01 --core work/stage5-main-20261031/run-01 --summary work/stage6-main-20261101/summary --output work/stage6-fix-20261101/artifact-verification.json",
+    ".venv/bin/python tools/verify_stage5.py --input work/stage5-main-20261031/run-01 --summary work/stage5-main-20261031/summary --output work/stage6-fix-20261101/core-artifact-verification.json",
+    ".venv/bin/python work/stage6-fix-20261101/check-counterexamples.py"
+  ],
+  "evidence_sha256": {
+    "work/stage6-fix-20261101/artifact-verification.json": "913c6017a458c6bebbb0f0242ccaacfdbe681c5cae00db3145b7feb2eebd2734",
+    "work/stage6-fix-20261101/before/test_stage5_verify.py": "9d23345f993845cc95df63954adfc46f9f54ef33e797aaaf85b6f1d6364f1a27",
+    "work/stage6-fix-20261101/before/test_stage6_verify.py": "feed359e91767b1f089bb9e1e9fc1b1fbd8ca46bc260e48040d7294cb61be715",
+    "work/stage6-fix-20261101/before/verify_stage5.py": "17cfc0131edd5b17850ad654ff2fc855c3ae2f22e960a052e404bea60b8ee722",
+    "work/stage6-fix-20261101/before/verify_stage6.py": "ceec1f3fab019cdec80c12c832a6bb0b3275ed1e96c78d85e4d161bf6ae18246",
+    "work/stage6-fix-20261101/check-counterexamples.py": "4bcfbc10e46c9b659ac21721e5341369442b0bb2e949de30121dae2b1ebcc834",
+    "work/stage6-fix-20261101/core-artifact-verification.json": "48e990262de21884a89d9a7cfffebb74ba71faeb9c3b2f6f7f549833501c5fc8",
+    "work/stage6-fix-20261101/counterexamples.json": "2ec8ef881ed7a2086bd0570b98102e3f5c393c07b6b90f427852bf83e610d17d",
+    "work/stage6-fix-20261101/pilot-tests.log": "88773edfe376d8e75e5ba447de6d6c665d8d23e25d89221f17672928473a35de",
+    "work/stage6-fix-20261101/preflight.json": "0ab74bb6d15ba393e2744d2eb8c44b730f6daed69c742d91337195793ab5c347",
+    "work/stage6-fix-20261101/unit-tests.log": "73a1b01f56a02be98d5d9ab361f814625ba51ea8bfb924779642aa144ec656e8"
+  },
+  "remaining_issues_in_requested_fix": [],
+  "runtime_training_or_summary_modified": false,
+  "full_training_rerun": false,
+  "high_order_integration_rerun": false,
+  "final_test_used": false,
+  "commit_or_push": false
+}

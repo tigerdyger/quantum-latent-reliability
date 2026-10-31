@@ -1,0 +1,10 @@
+test_decoder_context_and_normalization (test_pilot.PilotTests.test_decoder_context_and_normalization) ... ok
+test_latent_sensitivity_detects_disabled_connection (test_pilot.PilotTests.test_latent_sensitivity_detects_disabled_connection) ... ok
+test_loss_gradient_and_deterministic_steps (test_pilot.PilotTests.test_loss_gradient_and_deterministic_steps) ... ok
+test_physics_splits_and_reproducible_samples (test_pilot.PilotTests.test_physics_splits_and_reproducible_samples) ... ok
+test_quadrature_no_latent_and_parameter_counts (test_pilot.PilotTests.test_quadrature_no_latent_and_parameter_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.613s
+
+OK

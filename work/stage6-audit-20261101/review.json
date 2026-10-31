@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "purpose": "stage6_independent_review",
+  "created_at_utc": "2026-10-31T18:53:14.124684+00:00",
+  "status": "two_verifier_gaps_found_existing_results_consistent",
+  "git_head": "214409e3031949c6aac14321ebdb6dcaea63b1dc",
+  "reviewers": "Codex primary agent with independent runner, statistics and verifier review agents",
+  "findings": [
+    {
+      "id": "S6-A01",
+      "priority": 2,
+      "status": "unfixed",
+      "title": "Reject invalid quadrature TV before checking convergence",
+      "file": "tools/verify_stage5.py",
+      "start_line": 103,
+      "end_line": 105,
+      "stage6_call_site": "tools/verify_stage6.py:111",
+      "counterexample": "Changing a passing comparison q_total_variation from 3.901590557425067e-06 to -1 is accepted by verify_distribution.",
+      "impact": "A malformed convergence comparison can be accepted by the Stage-6 artifact audit.",
+      "recommendation": "Validate TV as a finite nonnegative scalar before applying the frozen threshold; add a counterexample regression. Preserve archived verifier/source receipts when publishing a corrected audit.",
+      "current_artifacts": "All 214 saved comparisons are finite and nonnegative; no observed experiment result is invalidated."
+    },
+    {
+      "id": "S6-A02",
+      "priority": 2,
+      "status": "unfixed",
+      "title": "Require complete diagnostic arrays and metric fields",
+      "file": "tools/verify_stage6.py",
+      "start_line": 321,
+      "end_line": 323,
+      "related_location": "tools/verify_stage6.py:404-405",
+      "counterexample": "An empty context values list, an extra fourth value, and empty distribution-history metrics dictionaries are accepted.",
+      "impact": "The verifier can report success after loss of diagnostic evidence because zip truncates and all over an empty dictionary succeeds.",
+      "recommendation": "Require exactly three context values and the five declared compact history metric fields before comparing values; add truncation/extra-value/missing-field regressions.",
+      "current_artifacts": "All 992 context rows and 292 distribution-history rows have the required values/fields."
+    }
+  ],
+  "verification": {
+    "current_tests": {
+      "count": 244,
+      "passed": true,
+      "seconds": 5.231,
+      "log": "work/stage6-audit-20261101/unit-tests.log"
+    },
+    "pilot_tests": {
+      "count": 5,
+      "passed": true,
+      "seconds": 0.902,
+      "log": "work/stage6-audit-20261101/pilot-tests.log"
+    },
+    "artifact_audit": {
+      "status": "verified",
+      "path": "work/stage6-audit-20261101/artifact-verification.json",
+      "limits": "Original verifier passes current artifacts; counterexample checks identified the two uncovered cases above."
+    },
+    "runner": {
+      "runs": 9,
+      "checkpoints": 36,
+      "epoch_history_rows": 3600,
+      "paired_rng_states": 108,
+      "bounded_synthetic_resume": "continuous 11 epochs equals 4 then resume to 11, full saved state",
+      "evidence": "work/stage6-audit-20261101/runner-review.json"
+    },
+    "independent_statistics": {
+      "aggregates": 1184,
+      "contrasts": 977,
+      "context_orders": 992,
+      "csv_values": 7611,
+      "maximum_difference": 0.0,
+      "evidence": "work/stage6-audit-20261101/statistics-review.json"
+    },
+    "actual_values_and_counterexamples": "work/stage6-audit-20261101/verifier-review.json",
+    "plot_reproduction": {
+      "png_byte_identical": true,
+      "evidence": "work/stage6-audit-20261101/plots-verification.json"
+    },
+    "protected_file_count": 610,
+    "protected_sha256_unchanged": true,
+    "parsed_audit_python_and_json": true,
+    "git_diff_check": "passed",
+    "ignore_examples_checked": 48
+  },
+  "commands_used": [
+    ".venv/bin/python -m unittest discover -s tests -v",
+    ".venv/bin/python -m unittest discover -s work/topic-a-pilot-20261025 -p test_pilot.py -v",
+    ".venv/bin/python tools/verify_stage6.py --input work/stage6-main-20261101/run-01 --core work/stage5-main-20261031/run-01 --summary work/stage6-main-20261101/summary --output work/stage6-audit-20261101/artifact-verification.json",
+    ".venv/bin/python work/stage6-audit-20261101/check-runner.py",
+    "work/.stage5-plot-venv/bin/python work/stage6-audit-20261101/check-statistics.py",
+    ".venv/bin/python work/stage6-audit-20261101/check-verifier.py",
+    "work/.stage5-plot-venv/bin/python work/stage6-audit-20261101/check-plots.py"
+  ],
+  "replay_note": "The audit scripts refuse existing output receipts; copy scripts to a fresh work/<audit-directory>/ for a new receipt rather than replacing archived records.",
+  "evidence_sha256": {
+    "work/stage6-audit-20261101/artifact-verification.json": "ea47968b585c8d9fbf0b46e23287e194ce6ad13028e1af3c7aaa33ac71c5db9b",
+    "work/stage6-audit-20261101/check-plots.py": "6404e42f74aa812accf12e58b19f2bc91ed7caf5202080c49da5837dc0131ba6",
+    "work/stage6-audit-20261101/check-runner.py": "79dd0c5287c79e0a94d766ad48ff147103827b41d48421684bc5357035116d3c",
+    "work/stage6-audit-20261101/check-statistics.py": "5f67b03ba7868408147f31ce7e7ce02a3087c054af04de7c1c0b5856cffb2619",
+    "work/stage6-audit-20261101/check-verifier.py": "e649a7d72b7034ad50f1ab70554274afd0099496aaf9971c05dbdbc7ad5a8849",
+    "work/stage6-audit-20261101/pilot-tests.log": "f7b91c6022fdc28d2755ee1cd7f4a62b737cf0b5bf7f0e561a8171c3d73d30fd",
+    "work/stage6-audit-20261101/plots-verification.json": "6e5f8b5b1c57485a8ad2db021d5385fc835f452ee5c84921f28757b006ed2a5a",
+    "work/stage6-audit-20261101/preflight.json": "eb8c17211a776e40334354aac8c3d217e82b144fd9c88abb46719b4cf90047e8",
+    "work/stage6-audit-20261101/runner-review.json": "ac22d566b3f3e18d0e0ba481f573182ecd4f1b267b3651d416566797daf5360c",
+    "work/stage6-audit-20261101/statistics-review.json": "6f5b448a396ca3de3e6249e7ac239d29ac89215c09d3ac92a404670883336c34",
+    "work/stage6-audit-20261101/unit-tests.log": "98f1b68fbc4ec569ea2dcb04ff6cd63764ad36781b6fb7aa7756ce41c685148c",
+    "work/stage6-audit-20261101/verifier-review.json": "7508f5cc56b39a942ee8c8ca186dc4e537337a1721a3c81cf4c841d35fe906eb"
+  },
+  "implementation_modified": false,
+  "full_budget_training_rerun": false,
+  "high_order_integration_rerun": false,
+  "final_test_used": false,
+  "antigravity_used": false,
+  "new_environment_installed": false,
+  "commit_or_push": false,
+  "remaining_action": "Fix the two verifier checks and rerun their targeted counterexamples plus the existing artifact audit before Stage 7."
+}

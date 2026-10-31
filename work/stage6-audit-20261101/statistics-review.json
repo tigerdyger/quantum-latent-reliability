@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "actionable_findings": [],
+  "read_only_inputs": {
+    "core_results": "7a830e3f34e4b51d5c78dc950c90200876413f2b05f9d52230a589c927accc77",
+    "warmup_results": "e34b9e01569f7bb806fab8741119efd10cfbbc7c1bbffe9cb497f339a9f502ac",
+    "summary": "1a0a678472065902ad645f850a854b481ebc6bfa53914c469cb01ec0c522a3f1"
+  },
+  "checked": {
+    "aggregates": 1184,
+    "paired_contrasts": 977,
+    "context_order_diagnostics": 992,
+    "nonmonotonic_triples_retained": 387,
+    "raw_metric_csv_rows": 3710,
+    "contrast_csv_rows": 3901,
+    "shared_baseline_scalars": 32,
+    "figure_groups": 18,
+    "figure_hashes": 2
+  },
+  "maximum_scalar_difference": 0.0,
+  "plot_corruptions_rejected": [
+    "wrong_pair",
+    "wrong_mean",
+    "wrong_sd",
+    "missing_seed",
+    "duplicate_seed",
+    "wrong_direction",
+    "missing_group"
+  ],
+  "plot_incomplete_group_no_subset_mean": "passed",
+  "visual_inspection": "PNG read at 2048x1209 display; seed points, paired SD, labels, zero line and scope visible without clipping.",
+  "limitations": [
+    "Independent scalar extraction checks saved evaluation outputs; no training or new numerical integration performed.",
+    "Synthetic failure/unresolved summary tests are reviewed separately by the parent full test run.",
+    "No final-test points, commits, push or changes to existing artifacts."
+  ]
+}

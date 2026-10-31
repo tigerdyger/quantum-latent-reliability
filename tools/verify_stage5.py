@@ -100,8 +100,12 @@ def verify_distribution(distribution, probabilities, protocol, latent, audit):
             limits = configuration["acceptance_requires_both"]
             delta = abs(item["metrics"]["kl_p_q"] - history[i - 1]["metrics"]["kl_p_q"])
             audit.close(comparison["kl_absolute_change"], delta, "quadrature_history")
+            tv = comparison["q_total_variation"]
+            require(isinstance(tv, (int, float)) and not isinstance(tv, bool)
+                    and math.isfinite(tv) and tv >= 0,
+                    "quadrature q_total_variation must be a finite nonnegative number")
             passed = (delta <= limits["KL_successive_absolute_change"]
-                      and comparison["q_total_variation"] <= limits["successive_Q_total_variation"])
+                      and tv <= limits["successive_Q_total_variation"])
             require(comparison["passed"] is bool(passed), "quadrature pass flag differs from its tolerances")
             consecutive = consecutive + 1 if passed else 0
         require(item["consecutive_passes"] == consecutive, "quadrature consecutive-pass count differs")

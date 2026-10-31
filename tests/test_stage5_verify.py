@@ -68,6 +68,35 @@ class Stage5VerificationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "unresolved result exposes"):
             verifier.verify_distribution(distribution, probabilities, protocol, True, verifier.Audit())
 
+    def test_quadrature_tv_rejects_invalid_values_at_every_comparison(self):
+        invalid = [-1e-9, float("nan"), float("inf"), -float("inf"),
+                   False, True, "0", None, [], {}]
+        # Include both terminal states. NaN/inf must not be allowed to masquerade
+        # as ordinary failed tolerance checks in an unresolved integration.
+        for unresolved in (False, True):
+            probabilities, _, original, protocol = self.distribution_fixture(unresolved)
+            for index in (1, len(original["history"]) - 1):
+                for value in invalid:
+                    bad = copy.deepcopy(original)
+                    bad["history"][index]["comparison"]["q_total_variation"] = value
+                    with self.subTest(unresolved=unresolved, index=index, value=value), \
+                            self.assertRaises(ValueError):
+                        verifier.verify_distribution(bad, probabilities, protocol, True, verifier.Audit())
+
+    def test_quadrature_tv_accepts_zero_and_finite_nonnegative_values(self):
+        for value in (0, 0., 5e-5, 1e-4):
+            probabilities, _, distribution, protocol = self.distribution_fixture()
+            for item in distribution["history"][1:]:
+                item["comparison"]["q_total_variation"] = value
+            with self.subTest(value=value):
+                metrics = verifier.verify_distribution(distribution, probabilities, protocol, True, verifier.Audit())
+                self.assertAlmostEqual(metrics["distribution.kl_p_q"], 0.)
+        probabilities, _, distribution, protocol = self.distribution_fixture(True)
+        # A finite positive value above tolerance is valid diagnostic evidence,
+        # although it correctly prevents selection of a final distribution.
+        metrics = verifier.verify_distribution(distribution, probabilities, protocol, True, verifier.Audit())
+        self.assertTrue(all(value is None for value in metrics.values()))
+
     def test_readout_reconstructs_rmse_and_training_scaled_scores(self):
         arrays = {"point_ids": np.array([f"p{i}" for i in range(7)]),
                   "targets": np.arange(21, dtype=float).reshape(7, 3),
