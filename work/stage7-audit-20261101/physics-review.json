@@ -1,0 +1,22 @@
+{
+  "purpose": "stage7_readonly_physics_audit",
+  "status": "verified",
+  "point_count": 36,
+  "new_points_generated": false,
+  "snapshots_resampled": false,
+  "hamiltonian": "independent dense Kronecker assembly; periodic Pauli operators, site 0 least significant bit",
+  "solver": "scipy.linalg.eigh, EVR, first two eigenpairs; original used numpy.linalg.eigh",
+  "maximum_absolute_differences": {
+    "energy": 1.4210854715202004e-14,
+    "gap": 1.4210854715202004e-14,
+    "probabilities": 1.392774784392259e-13,
+    "targets": 1.7763568394002505e-15,
+    "residual": 9.21928089959827e-15
+  },
+  "absolute_acceptance_tolerance": 2e-12,
+  "all_gaps_above_registered_threshold": true,
+  "arrays_sha256": "c3b64770677b4d38164d8490504f2a2ff899288ac8e3dd1e021c1699158c66b5",
+  "script_sha256": "21209c8179e3259065b2eebe5095ccd21cc333a2bec0e2e75d8fd65cfaf25cc6",
+  "wall_seconds": 0.07061208295635879,
+  "limitations": "Different construction and eigensolver driver, both standard floating-point LAPACK; not an analytic proof."
+}

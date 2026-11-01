@@ -1,0 +1,38 @@
+{
+  "created_at_utc": "2026-11-01T15:33:09.215774+00:00",
+  "command": ".venv/bin/python work/stage7-audit-20261101/check-runner.py",
+  "scope": "read-only actual checkpoint/map identities; synthetic final-bank disk-write failure",
+  "training_run": false,
+  "real_final_data_generated": false,
+  "artifact_identity": {
+    "status": "passed",
+    "checkpoint_contracts_and_masks": 60,
+    "fitted_maps": 57,
+    "source_hashes": 35,
+    "real_final_points_loaded_read_only": 36,
+    "real_final_rejected_points": 0,
+    "seal_created_at_utc": "2026-10-31T19:22:29.714857+00:00",
+    "bank_started_at_utc": "2026-10-31T19:22:37.013812+00:00",
+    "original_final_files_unchanged": true
+  },
+  "interrupted_npz_write": {
+    "status": "confirmed_bug",
+    "location": "quantum_latent/final_data.py:94",
+    "fault": "injected npz disk write failure",
+    "save_row_counts": [
+      1,
+      2
+    ],
+    "previous_valid_samples_shape": [
+      1,
+      256,
+      8
+    ],
+    "previous_valid_archive_overwritten": true,
+    "partial_archive_read_error": "AttributeError: 'bytes' object has no attribute 'shape'",
+    "generation_receipt_status": "failed",
+    "solver_calls": 2,
+    "actual_final_run_affected": false,
+    "reason_actual_unaffected": "actual generation receipt complete; 36 accepted, 0 rejected; no write failure"
+  }
+}

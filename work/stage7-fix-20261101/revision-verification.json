@@ -1,0 +1,25 @@
+{
+  "purpose": "stage7_post_final_revision_boundary_verification",
+  "status": "passed",
+  "created_at_utc": "2026-11-01T15:53:54.501996+00:00",
+  "revision_sha256": "b50fee011ecf22c27c815904e8cfaddc95dc8522f1b875d15f88315ec1733504",
+  "original_seal_sha256": "92d28e2f4500957c29a7eb573c6eab19fa9065adfa239dddcf9ff8cf510fa1b3",
+  "script_sha256": "53a7107b789ccb09d1aa206d2b81fe9a9ea77e6087d52267537f236e1bdc473b",
+  "default_current_source_gate": "sealed source changed or inventory incomplete",
+  "explicit_revision_gate": "passed",
+  "restored_original_runtime": {
+    "status": "verified_original_runtime",
+    "runtime_root": "/private/var/folders/sv/bnckqn15571csyhhwh6yrg300000gn/T/stage7-original-runtime-7dyq22cf",
+    "source_count": 35
+  },
+  "historical_check_command": [
+    "/Users/shaokang/workplace/quantum-latent-reliability/.venv/bin/python",
+    "-c",
+    "import sys,json; sys.path.insert(0,sys.argv[1]); from tools.run_stage7 import verify_seal,ROOT; seal,_,_=verify_seal(sys.argv[2]); print(json.dumps({'status':'verified_original_runtime','runtime_root':str(ROOT),'source_count':len(seal['source_sha256'])}))",
+    "/private/var/folders/sv/bnckqn15571csyhhwh6yrg300000gn/T/stage7-original-runtime-7dyq22cf",
+    "/Users/shaokang/workplace/quantum-latent-reliability/work/stage7-frozen-20261101/seal.json"
+  ],
+  "historical_check_exit_code": 0,
+  "new_final_evaluation": false,
+  "training_or_refitting": false
+}

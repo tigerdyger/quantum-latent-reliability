@@ -1,0 +1,81 @@
+{
+  "status": "passed",
+  "purpose": "stage7_pretest_validation",
+  "final_test_used": false,
+  "created_at_utc": "2026-10-31T19:22:01.151846+00:00",
+  "source_hashes": {
+    "quantum_latent/__init__.py": "88afeeec70ac493429a40236e6ed05ee664ab156626de79c1c34539272768449",
+    "quantum_latent/data.py": "b4e90ce68a5bc074b090ebaa35090eb9e8ca2dcc38649c2c02c88c1b3fc2a289",
+    "quantum_latent/physics.py": "26ae8e2dc4a6d0af5592ef64e873dff4355319467c65bf8a2631c4857dc69236",
+    "quantum_latent/models.py": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a",
+    "quantum_latent/training.py": "68290004cc356f46eae3b994681ffada87b00a5f6f0bcf947121794fbbb2fa00",
+    "quantum_latent/experiment.py": "c2665a6d61c22c453bec4b15e971c3184b156cd9869e476c4baaddc146a02fae",
+    "quantum_latent/evaluation.py": "4ade282b5ecc8b1f5b99993cd21938541769cba289a1d2b50d7b9ac93956c57d",
+    "quantum_latent/probes.py": "5f3338a0aabcc3778a6ccc82eab391dbf4d5360364b6a6eb76693857c1fb21dc",
+    "quantum_latent/protocol.py": "aad2e1ca6bd6542ec9baeb57c13aeba831b4a5a3e991c29d8699a45378393530",
+    "quantum_latent/freeze.py": "cb1287f7cef30d8898607f6f4c2bfd3a29a3aa3e54fefcf7106883076dbef0a6",
+    "tools/build_development_data.py": "76abb84013fecfc2699b2d951ee75c38b4c3fcfdf659d4e27ae0ebbae98ebdd6",
+    "tools/build_stage4_data.py": "3bdf6e5e6f2b0d211837793f17fe3bc532f5c8672a98faff1de9bce1c28bd38c",
+    "tools/check_stage3.py": "25e15f97031b73a43425653a43b5df66eef6a02a618f47d8aafc7c2f1ed6da3f",
+    "tools/check_stage4c.py": "12711ece33f5d8a9986deee25bc0c46ae89e22988efac8dc869d6d1c57ad93e0",
+    "tools/check_stage4d.py": "f6cc85fb2ffedd115394514064acdc16649ffea289c2f7e0b82eb2798da052e7",
+    "tools/freeze_protocol.py": "56ac253b63ac78dbc08b87ec739f9c460f7125b113ab1b449188c20ecd927dde",
+    "requirements-macos.in": "30527ff488a8c2726665cb8669d90032bfd1218405818a70ad66bd0cfd178bec",
+    "requirements-macos.lock": "f94b4ad33939deb8c4a5b9c377a2a53304c0933d0f6be72c8c3eebe6579646fe",
+    "tools/run_stage5.py": "6dafe4bcff5e96cdcd347ee47d3505e5b27f2677f26a760e0c1148ec792fb2d9",
+    "tools/run_stage6.py": "5c30b05675c9cda064e56e79e2ac2241caf0023c7c086c7694047337edd7c862",
+    "tools/summarize_stage5.py": "c8edc173e44861032a97cdae1d03c0b683d584c380515bfbd1ddb85b09bdaae8",
+    "tools/summarize_stage6.py": "2e4a06f62eea621d002166abeb7cf679da32c6e6762df1a316785e7a9e366b39",
+    "tools/verify_stage5.py": "ecd4b4af071d2de6ef8906ecd4e25036e609a4e94acdee936ad0d8adb1f2ae52",
+    "tools/verify_stage6.py": "873967240312f8a8a68574b1c2df8910c4a9dfdee7bbfce6162bb04f866b6627",
+    "quantum_latent/final_data.py": "f493d36989ce3492933443c70c3f3b2495823b8eb89c607f88aeff8cbd9d4a30",
+    "tools/run_stage7.py": "202781327ca17a98badb56f27b1cf0c1bf5d7eca13e32e2a67f33a6dbe9b4e0e",
+    "tools/summarize_stage7.py": "506da127384db72782295983451483cdaceafb1b5a3ceef0fd5ddd7f28739973",
+    "tools/verify_stage7.py": "f50093dadb980d06ae9668347fb63a9f20c36ae6a72486b99bc5899f95c285a4",
+    "tests/test_stage7_runner.py": "8ab3141198ada760c43fa216d108b7c3eca04b5814b3f9b71cbe2a8d486d7d8e",
+    "tests/test_stage7_data.py": "00e6e9547460d8965a978b4338a7cdfc6cddd1053d0e5469e4b1c32370350b0e",
+    "tests/test_stage7_summary.py": "5657d1403171763a64e6afb1c6da6397ca4b60fba524bbff7b9800f1f8d3a885",
+    "tests/test_stage7_boundaries.py": "629a1fa3ea85d7e63d889268e113ff2cbfde65e072ce4cdb46d94b1b695b7859",
+    "tests/test_stage7_verify.py": "6494c44b1085c787ee1b701193e1ebfcca70b2d562ea0517973b3dfb15030cef",
+    "tests/test_stage5_summary.py": "b778aa10b6a0335d2d85a3dc12fa9ef384af7fffc059b835e13077f2d6c03ff1",
+    "work/stage7-validation-20261101/check-development.py": "550fab25365429e814ef615388f4365a89bed9c58d25d526eec14489933c273b"
+  },
+  "git_head": "8b44444b65fa8f79e3837b2cfbdd010756e168f7",
+  "current_suite": {
+    "command": ".venv/bin/python -m unittest discover -s tests -v",
+    "exit_code": 0,
+    "seconds": 10.496151416969951,
+    "log": "work/stage7-validation-20261101/unit-tests.log",
+    "sha256": "31b5524b33fa6aa67cea61f0124fc3e6131efa08bcdd437aff17639f9cbbd31e"
+  },
+  "pilot_regression": {
+    "command": ".venv/bin/python -m unittest discover -s work/topic-a-pilot-20261025 -p test_pilot.py -v",
+    "exit_code": 0,
+    "seconds": 1.1045727499877103,
+    "log": "work/stage7-validation-20261101/pilot-tests.log",
+    "sha256": "2067d7b3f74ce03c6fbcca74ef40a21a7b24e00f0612558539b576e42c0ab993"
+  },
+  "environment": {
+    "command": "uv pip check --python .venv/bin/python",
+    "exit_code": 0,
+    "log": "work/stage7-validation-20261101/environment-uv-check.log",
+    "sha256": "74265cd62360da408fefd086170e390c867714a452b2b794c30b2c99454a9c77"
+  },
+  "source_unchanged": true,
+  "development_check_sha256": "919230355454c86b45df7fcb35fa992cee73ae17c486f0a812b0507bd2efc12a",
+  "environment_initial_attempt": {
+    "command": ".venv/bin/python -m pip check",
+    "exit_code": 1,
+    "seconds": 0.013737750006839633,
+    "log": "work/stage7-validation-20261101/environment-check.log",
+    "sha256": "f009573230eb80269cb28daffeb54e6a535fd585c29316445941b635b61c7abc"
+  },
+  "supersedes_environment_check_only": {
+    "path": "work/stage7-validation-20261101/pretest.json",
+    "sha256": "0b65b80115bf4753424837f60a94cc8228b691d1d4370b44f3047cfb476f283c",
+    "reason": "uv-managed venv has no pip module; use documented uv pip check; no environment or code change"
+  },
+  "validated_at_utc": "2026-10-31T19:22:29.080925+00:00",
+  "current_test_count": 294,
+  "historical_pilot_test_count": 5
+}

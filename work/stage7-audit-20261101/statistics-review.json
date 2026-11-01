@@ -1,0 +1,91 @@
+{
+  "purpose": "independent_stage7_statistics_review",
+  "status": "passed",
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.2"
+  },
+  "input_sha256": {
+    "work/stage7-final-20261101/run-01/results.json": "1914aded2fd09438c3a1647b3d3466525744bc5ecd661a98ed520cb394a5d86f",
+    "work/stage7-final-20261101/summary/summary.json": "14715d8383902c8d512c08b43ba2339b78b77f88297d872a03e8b6801efe0bd8",
+    "work/stage7-final-20261101/summary/metrics.csv": "b29d7271c132b8b35ef03270d2ee378422273b2a5bf4edc11b678393220c0170",
+    "work/stage7-final-20261101/summary/contrasts.csv": "18f10bac3e97f1034951d1916dafaa013554fb39a4f4877201a8d57866a180c0",
+    "work/stage7-frozen-20261101/seal.json": "92d28e2f4500957c29a7eb573c6eab19fa9065adfa239dddcf9ff8cf510fa1b3",
+    "work/stage5-main-20261031/run-01/results.json": "7a830e3f34e4b51d5c78dc950c90200876413f2b05f9d52230a589c927accc77",
+    "data/final-stage7-20261101/arrays.npz": "c3b64770677b4d38164d8490504f2a2ff899288ac8e3dd1e021c1699158c66b5",
+    "data/development-stage4c-20261031/arrays.npz": "6349542ffa5ac1cc9c31e2b511eea69797c606dfe64e71b4937e91416cad495c",
+    "tools/summarize_stage7.py": "506da127384db72782295983451483cdaceafb1b5a3ceef0fd5ddd7f28739973",
+    "work/STAGE7.md": "67b6bb7e57371f3349a6ca667f43b489cbe2bca1c997fe2cc436a588b9b7ba38"
+  },
+  "script_sha256": "8d396e99652340b5f4b56f0d3205f0e7aa3fcdf6f45b732eb1b1c7ae1c4362fc",
+  "original_inputs_unchanged": true,
+  "training_started": false,
+  "new_final_data_generated": false,
+  "scope": "existing authorized final bank, all saved predictions/scalars/MC repeat summaries and compact exports",
+  "counts": {
+    "numeric_comparisons": 8398,
+    "readout_scores": 114,
+    "complete_checkpoints": 60,
+    "metrics.csv_rows": 1226,
+    "contrasts.csv_rows": 2473,
+    "aggregate_groups": 242,
+    "contrasts": 501,
+    "context_orders": 420
+  },
+  "maximum_absolute_difference": 2.220446049250313e-15,
+  "document_claim_checks": {
+    "direct_better_256shot_target_comparisons": 150,
+    "128shot_worse_VAE_target_comparisons": 150,
+    "full_minus_factorized_200_standardized_readout": {
+      "seeds": [
+        2026110101,
+        2026110102,
+        2026110103,
+        2026110104,
+        2026110105
+      ],
+      "differences": [
+        0.1501231339643949,
+        0.11791699224591495,
+        0.1514369183680385,
+        -0.009250630868740922,
+        0.04887603256683182
+      ],
+      "mean": 0.09182048925528785,
+      "sample_sd_ddof1": 0.07016755331341604
+    },
+    "seed_2026110104_reversal_in_all_three_targets": true,
+    "400epoch_full_better_C2_seed_counts": {
+      "factorized_w32": 3,
+      "factorized_w60": 3
+    },
+    "nonmonotonic_seed_counts": {
+      "readout.final.mean_standardized_rmse": 3,
+      "readout.final.rmse.C2": 5
+    }
+  },
+  "synthetic_failure_cases": [
+    {
+      "case": "one failed checkpoint",
+      "outcome": "retained failed seed; no four-seed subset mean or SD",
+      "affected_aggregates": 21
+    },
+    {
+      "case": "shared PCA failure",
+      "outcome": "all affected comparisons unavailable; no replicated fake seeds",
+      "affected_contrasts": 55
+    },
+    {
+      "case": "omitted registered run",
+      "outcome": "rejected",
+      "error": "final evaluation must retain all six core models and five seeds; no warmup"
+    }
+  ],
+  "blocking_statistical_bugs_found": [],
+  "limits": [
+    "No full encoder forward or new posterior Monte Carlo draws in this check.",
+    "Posterior rate checked against stored point rates, not recomputed from encoder outputs.",
+    "Five seeds describe training variation on one fixed dataset; no significance or causal inference added.",
+    "This receipt is a local author-side audit, not external journal peer review."
+  ]
+}

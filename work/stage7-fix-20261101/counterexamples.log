@@ -1,0 +1,13 @@
+original_complete_artifacts {'accepted': True, 'returned_status': 'verified', 'matches_expectation': True, 'seconds': 3.1279677500133403}
+negative_kl_rate {'accepted': False, 'error_type': 'ValueError', 'error': 'posterior KL rate: below legal lower bound 0.0', 'matches_expectation': True, 'seconds': 0.9948487500078045}
+absolute_probability_change_above_one {'accepted': False, 'error_type': 'ValueError', 'error': 'pooled absolute probability change: above legal upper bound 1.0', 'matches_expectation': True, 'seconds': 1.088567917002365}
+negative_original_bernoulli_nll {'accepted': False, 'error_type': 'ValueError', 'error': 'original Bernoulli NLL: below legal lower bound 0.0', 'matches_expectation': True, 'seconds': 0.9923968330258504}
+negative_implied_shuffled_nll {'accepted': False, 'error_type': 'ValueError', 'error': 'within_point implied shuffled Bernoulli NLL: below legal lower bound or nonfinite', 'matches_expectation': True, 'seconds': 1.0178498330060393}
+original_nll_retains_one_of_36_points {'accepted': False, 'error_type': 'ValueError', 'error': 'original Bernoulli NLL: nonfinite value or raw shape differs from (20, 36)', 'matches_expectation': True, 'seconds': 0.9805487499688752}
+missing_raw_hash_inventory {'accepted': False, 'error_type': 'ValueError', 'error': 'final-data artifact hash inventory differs from actual files', 'matches_expectation': True, 'seconds': 0.12241125002037734}
+wrong_distribution_attribution {'accepted': False, 'error_type': 'ValueError', 'error': 'checkpoint distribution provenance differs from sealed core result', 'matches_expectation': True, 'seconds': 0.9861256669973955}
+aggregate_direction_reversed {'accepted': False, 'error_type': 'ValueError', 'error': 'aggregate metric direction differs', 'matches_expectation': True, 'seconds': 2.785200916987378}
+contrast_direction_reversed {'accepted': False, 'error_type': 'ValueError', 'error': 'contrast metric direction differs', 'matches_expectation': True, 'seconds': 2.8069262920180336}
+context_order_direction_reversed {'accepted': False, 'error_type': 'ValueError', 'error': 'context-order metric direction differs', 'matches_expectation': True, 'seconds': 2.899015666975174}
+shared_baseline_marked_failed_and_trained {'accepted': False, 'error_type': 'ValueError', 'error': 'shared baseline kind/status differs', 'matches_expectation': True, 'seconds': 3.2766414170037024}
+{"status": "passed", "counterexamples": 11, "originals_unchanged": true}

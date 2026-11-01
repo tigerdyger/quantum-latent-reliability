@@ -1,0 +1,123 @@
+{
+  "purpose": "stage7_repaired_verifier_counterexample_regression",
+  "created_at_utc": "2026-11-01T15:53:53.777712+00:00",
+  "script_sha256": "6f54834d992c15d0ce34a7695baa30388d1f2dbfcb01d04c39f16f6a3353c1c7",
+  "verifier_sha256": "d10dec96baf5265dce8ce2635b36cc3360f510711868c9ef1b6845c4cbe734b9",
+  "revision_sha256": "b50fee011ecf22c27c815904e8cfaddc95dc8522f1b875d15f88315ec1733504",
+  "original_hashes_before": {
+    "work/stage7-final-20261101/run-01/results.json": "1914aded2fd09438c3a1647b3d3466525744bc5ecd661a98ed520cb394a5d86f",
+    "work/stage7-final-20261101/run-01/completion.json": "3d79a4ee4713091245d93eefdadc5d4f42a23c9233e1a771cfb772c3a5e30c39",
+    "work/stage7-final-20261101/summary/summary.json": "14715d8383902c8d512c08b43ba2339b78b77f88297d872a03e8b6801efe0bd8",
+    "work/stage7-final-20261101/summary/metrics.csv": "b29d7271c132b8b35ef03270d2ee378422273b2a5bf4edc11b678393220c0170",
+    "work/stage7-final-20261101/summary/contrasts.csv": "18f10bac3e97f1034951d1916dafaa013554fb39a4f4877201a8d57866a180c0",
+    "work/stage7-frozen-20261101/seal.json": "92d28e2f4500957c29a7eb573c6eab19fa9065adfa239dddcf9ff8cf510fa1b3",
+    "work/stage7-audit-20261101/check-verifier.py": "bacc71b7e6a4326eaa0e59791f7a931c3303579eeacf88822d3b3e82e685d62f",
+    "work/stage7-audit-20261101/verifier-review.json": "d6ff96e19bb8f40f5516054aa960919aa3d268a8475a476f775e5bceaef1ff59",
+    "data/final-stage7-20261101/arrays.npz": "c3b64770677b4d38164d8490504f2a2ff899288ac8e3dd1e021c1699158c66b5",
+    "data/final-stage7-20261101/manifest.json": "9f685773e0b4403eafa3c9b19d2591ccbfefcc1073afff2ba2d9235299fe25d5",
+    "data/final-stage7-20261101/generation.json": "d4575ad73f6fecb2973248de582b9cb37f69c290c5583ae8ee7a0eccc35886b5"
+  },
+  "fixture_method": "temporary results/completion plus pure summarize_report and CSV serialization",
+  "new_training_refitting_or_final_data": false,
+  "counterexamples": {
+    "negative_kl_rate": {
+      "accepted": false,
+      "error_type": "ValueError",
+      "error": "posterior KL rate: below legal lower bound 0.0",
+      "matches_expectation": true,
+      "seconds": 0.9948487500078045
+    },
+    "absolute_probability_change_above_one": {
+      "accepted": false,
+      "error_type": "ValueError",
+      "error": "pooled absolute probability change: above legal upper bound 1.0",
+      "matches_expectation": true,
+      "seconds": 1.088567917002365
+    },
+    "negative_original_bernoulli_nll": {
+      "accepted": false,
+      "error_type": "ValueError",
+      "error": "original Bernoulli NLL: below legal lower bound 0.0",
+      "matches_expectation": true,
+      "seconds": 0.9923968330258504
+    },
+    "negative_implied_shuffled_nll": {
+      "accepted": false,
+      "error_type": "ValueError",
+      "error": "within_point implied shuffled Bernoulli NLL: below legal lower bound or nonfinite",
+      "matches_expectation": true,
+      "seconds": 1.0178498330060393
+    },
+    "original_nll_retains_one_of_36_points": {
+      "accepted": false,
+      "error_type": "ValueError",
+      "error": "original Bernoulli NLL: nonfinite value or raw shape differs from (20, 36)",
+      "matches_expectation": true,
+      "seconds": 0.9805487499688752
+    },
+    "missing_raw_hash_inventory": {
+      "accepted": false,
+      "error_type": "ValueError",
+      "error": "final-data artifact hash inventory differs from actual files",
+      "matches_expectation": true,
+      "seconds": 0.12241125002037734
+    },
+    "wrong_distribution_attribution": {
+      "accepted": false,
+      "error_type": "ValueError",
+      "error": "checkpoint distribution provenance differs from sealed core result",
+      "matches_expectation": true,
+      "seconds": 0.9861256669973955
+    },
+    "aggregate_direction_reversed": {
+      "accepted": false,
+      "error_type": "ValueError",
+      "error": "aggregate metric direction differs",
+      "matches_expectation": true,
+      "seconds": 2.785200916987378
+    },
+    "contrast_direction_reversed": {
+      "accepted": false,
+      "error_type": "ValueError",
+      "error": "contrast metric direction differs",
+      "matches_expectation": true,
+      "seconds": 2.8069262920180336
+    },
+    "context_order_direction_reversed": {
+      "accepted": false,
+      "error_type": "ValueError",
+      "error": "context-order metric direction differs",
+      "matches_expectation": true,
+      "seconds": 2.899015666975174
+    },
+    "shared_baseline_marked_failed_and_trained": {
+      "accepted": false,
+      "error_type": "ValueError",
+      "error": "shared baseline kind/status differs",
+      "matches_expectation": true,
+      "seconds": 3.2766414170037024
+    }
+  },
+  "original_complete_artifacts": {
+    "accepted": true,
+    "returned_status": "verified",
+    "matches_expectation": true,
+    "seconds": 3.1279677500133403
+  },
+  "original_hashes_after": {
+    "work/stage7-final-20261101/run-01/results.json": "1914aded2fd09438c3a1647b3d3466525744bc5ecd661a98ed520cb394a5d86f",
+    "work/stage7-final-20261101/run-01/completion.json": "3d79a4ee4713091245d93eefdadc5d4f42a23c9233e1a771cfb772c3a5e30c39",
+    "work/stage7-final-20261101/summary/summary.json": "14715d8383902c8d512c08b43ba2339b78b77f88297d872a03e8b6801efe0bd8",
+    "work/stage7-final-20261101/summary/metrics.csv": "b29d7271c132b8b35ef03270d2ee378422273b2a5bf4edc11b678393220c0170",
+    "work/stage7-final-20261101/summary/contrasts.csv": "18f10bac3e97f1034951d1916dafaa013554fb39a4f4877201a8d57866a180c0",
+    "work/stage7-frozen-20261101/seal.json": "92d28e2f4500957c29a7eb573c6eab19fa9065adfa239dddcf9ff8cf510fa1b3",
+    "work/stage7-audit-20261101/check-verifier.py": "bacc71b7e6a4326eaa0e59791f7a931c3303579eeacf88822d3b3e82e685d62f",
+    "work/stage7-audit-20261101/verifier-review.json": "d6ff96e19bb8f40f5516054aa960919aa3d268a8475a476f775e5bceaef1ff59",
+    "data/final-stage7-20261101/arrays.npz": "c3b64770677b4d38164d8490504f2a2ff899288ac8e3dd1e021c1699158c66b5",
+    "data/final-stage7-20261101/manifest.json": "9f685773e0b4403eafa3c9b19d2591ccbfefcc1073afff2ba2d9235299fe25d5",
+    "data/final-stage7-20261101/generation.json": "d4575ad73f6fecb2973248de582b9cb37f69c290c5583ae8ee7a0eccc35886b5"
+  },
+  "originals_unchanged": true,
+  "revision_unchanged": true,
+  "status": "passed"
+}

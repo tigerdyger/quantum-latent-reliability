@@ -1,0 +1,21 @@
+test_baseline_failure_is_retained_and_does_not_cancel_registered_runs (tests.test_stage7_runner.Stage7RunnerTests.test_baseline_failure_is_retained_and_does_not_cancel_registered_runs) ... ok
+test_checkpoint_evaluation_reuses_distribution_without_integration_or_fit (tests.test_stage7_runner.Stage7RunnerTests.test_checkpoint_evaluation_reuses_distribution_without_integration_or_fit) ... ok
+test_evaluate_rejects_seal_drift_before_final_loader (tests.test_stage7_runner.Stage7RunnerTests.test_evaluate_rejects_seal_drift_before_final_loader) ... ok
+test_evaluate_retains_all_identities_and_per_epoch_failure_without_training (tests.test_stage7_runner.Stage7RunnerTests.test_evaluate_retains_all_identities_and_per_epoch_failure_without_training) ... ok
+test_existing_final_bank_is_loaded_and_output_is_never_overwritten (tests.test_stage7_runner.Stage7RunnerTests.test_existing_final_bank_is_loaded_and_output_is_never_overwritten) ... ok
+test_explicit_revision_audits_old_inputs_without_rewriting_pretest_or_seal (tests.test_stage7_runner.Stage7RunnerTests.test_explicit_revision_audits_old_inputs_without_rewriting_pretest_or_seal) ... ok
+test_frozen_readout_preserves_map_and_uses_training_target_scale (tests.test_stage7_runner.Stage7RunnerTests.test_frozen_readout_preserves_map_and_uses_training_target_scale) ... ok
+test_pretest_source_and_environment_changes_are_rejected (tests.test_stage7_runner.Stage7RunnerTests.test_pretest_source_and_environment_changes_are_rejected) ... ok
+test_revision_cannot_expand_source_change_allowlist (tests.test_stage7_runner.Stage7RunnerTests.test_revision_cannot_expand_source_change_allowlist) ... ok
+test_revision_rejects_wrong_scope_inventories_and_hashes (tests.test_stage7_runner.Stage7RunnerTests.test_revision_rejects_wrong_scope_inventories_and_hashes) ... ok
+test_seal_covers_all_core_checkpoints_and_maps_without_final_loader (tests.test_stage7_runner.Stage7RunnerTests.test_seal_covers_all_core_checkpoints_and_maps_without_final_loader) ... ok
+test_seal_refuses_overwrite_without_modifying_original (tests.test_stage7_runner.Stage7RunnerTests.test_seal_refuses_overwrite_without_modifying_original) ... ok
+test_seal_refuses_stale_or_unpassed_pretest (tests.test_stage7_runner.Stage7RunnerTests.test_seal_refuses_stale_or_unpassed_pretest) ... ok
+test_source_drift_aborts_before_next_evaluation_and_retains_pending (tests.test_stage7_runner.Stage7RunnerTests.test_source_drift_aborts_before_next_evaluation_and_retains_pending) ... ok
+test_verify_rejects_changed_inputs_and_snapshot_before_final_io (tests.test_stage7_runner.Stage7RunnerTests.test_verify_rejects_changed_inputs_and_snapshot_before_final_io) ... ok
+test_verify_rejects_omitted_or_changed_inventory_and_maps (tests.test_stage7_runner.Stage7RunnerTests.test_verify_rejects_omitted_or_changed_inventory_and_maps) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.085s
+
+OK

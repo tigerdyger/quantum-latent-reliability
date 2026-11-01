@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/Users/shaokang/workplace/quantum-latent-reliability/work/stage7-fix-20261101/check-revision.py", line 73, in <module>
+    main()
+  File "/Users/shaokang/workplace/quantum-latent-reliability/work/stage7-fix-20261101/check-revision.py", line 60, in main
+    raise AssertionError("Historical verification imported the current tree")
+AssertionError: Historical verification imported the current tree

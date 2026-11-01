@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "purpose": "stage7_author_side_code_and_evidence_review",
+  "status": "review_complete_findings_open",
+  "created_at_utc": "2026-11-01T15:36:55.423609+00:00",
+  "scope": "Phase7 source, frozen protocol, final data, all results and reporting; original artifacts preserved",
+  "authorization": "LI Shaokang requests review of this round; optional Antigravity not used",
+  "skills_used": [
+    "peer-review: evidence and reproducibility sections; user-authorized self-review only"
+  ],
+  "findings": [
+    {
+      "id": "S7-A01",
+      "priority": 2,
+      "status": "confirmed_not_fixed",
+      "location": "quantum_latent/final_data.py:94",
+      "issue": "Direct overwrite of partial.npz can destroy the previous valid partial when a later write fails.",
+      "reproduction": "Real NumPy ZIP writer raises injected OSError during its second save; previously readable snapshots are lost.",
+      "remedy": "Write a temporary NPZ completely and replace the prior partial atomically after success.",
+      "current_result_affected": false
+    },
+    {
+      "id": "S7-A02",
+      "priority": 2,
+      "status": "confirmed_not_fixed",
+      "location": "tools/verify_stage7.py:291; tools/verify_stage5.py:187-208",
+      "issue": "Latent MC validation lacks required point shape and physical range checks.",
+      "reproduction": "Full verification accepts negative KL rate/NLL, absolute probability changes above one, or original NLL with only one point while declaring 36.",
+      "remedy": "Require all raw MC matrices to match registered repeats and accepted point count; validate rate/NLL nonnegative with a justified numerical tolerance and absolute changes in [0,1]; signed delta NLL may remain negative.",
+      "current_result_affected": false
+    },
+    {
+      "id": "S7-A03",
+      "priority": 3,
+      "status": "confirmed_not_fixed",
+      "location": "tools/verify_stage7.py:233-245,284-285",
+      "issue": "Redundant final-data hash inventory and per-checkpoint distribution provenance are not validated.",
+      "reproduction": "Full verification accepts an empty artifacts_sha256 and fabricated warmup run/epoch/hash provenance while constrained numeric data stay unchanged.",
+      "remedy": "Cross-check those attribution fields against the sealed core records and actual final files, or remove redundant unverified fields from the asserted verification contract.",
+      "current_result_affected": false
+    },
+    {
+      "id": "S7-A04",
+      "priority": 3,
+      "status": "confirmed_not_fixed",
+      "location": "tools/verify_stage7.py:139-156,181-185",
+      "issue": "JSON summary metric directions and shared baseline kind/status are not fully checked.",
+      "reproduction": "Full verification accepts reversed error direction and a shared baseline mislabeled as failed/trained despite valid values.",
+      "remedy": "Independently validate direction from metric semantics and shared baseline status/kind.",
+      "current_result_affected": false
+    }
+  ],
+  "checks": {
+    "current_tests": 294,
+    "current_tests_seconds": 9.964,
+    "historical_pilot_tests": 5,
+    "historical_pilot_seconds": 0.813,
+    "existing_artifact_verifier": "passed; independent counterexamples found coverage limits",
+    "checkpoint_identity_checks": 60,
+    "fitted_object_hash_checks": 57,
+    "frozen_source_files": 35,
+    "independently_checked_physical_points": 36,
+    "physics_max_differences": {
+      "energy": 1.4210854715202004e-14,
+      "gap": 1.4210854715202004e-14,
+      "probabilities": 1.392774784392259e-13,
+      "targets": 1.7763568394002505e-15,
+      "residual": 9.21928089959827e-15
+    },
+    "statistics_counts": {
+      "numeric_comparisons": 8398,
+      "readout_scores": 114,
+      "complete_checkpoints": 60,
+      "metrics.csv_rows": 1226,
+      "contrasts.csv_rows": 2473,
+      "aggregate_groups": 242,
+      "contrasts": 501,
+      "context_orders": 420
+    },
+    "statistics_max_absolute_difference": 2.220446049250313e-15,
+    "full_verifier_corrupted_copy_cases": 4,
+    "all_four_corrupted_copies_incorrectly_accepted": true,
+    "actual_metrics_satisfy_new_checks": {
+      "posterior_kl_rate_min_max": [
+        0.0,
+        2.144294355530292
+      ],
+      "original_nll_min_max": [
+        1.5861018658615649,
+        5.478141976520419
+      ],
+      "absolute_probability_change_min_max": [
+        0.0,
+        0.48779258549838467
+      ],
+      "original_nll_point_lengths": [
+        36
+      ],
+      "distribution_provenance_mismatches": [],
+      "summary_direction_mismatches": [],
+      "summary_shared_baseline_status_or_kind_mismatches": [],
+      "final_data_hash_inventory_matches_actual_files": true,
+      "failure_json_exists": false
+    }
+  },
+  "preservation": {
+    "preexisting_files_checked": 928,
+    "changed_before_audit_log_update": [],
+    "allowed_later_edits": [
+      ".gitignore",
+      "work/AI_USE_LOG.md"
+    ],
+    "production_code_changed": false,
+    "frozen_snapshots_or_original_results_changed": false,
+    "after_audit_log_update": {
+      "changed_only": [
+        ".gitignore",
+        "work/AI_USE_LOG.md"
+      ],
+      "unchanged_preexisting_files": 926,
+      "sealed_sources_unchanged": 35,
+      "staged_files": 0,
+      "git_diff_check": "passed"
+    }
+  },
+  "evidence_sha256": {
+    "work/stage7-audit-20261101/artifact-verification.json": "6cb726db61318d3f20e71161828c022cb7f0207150184997f9468c3e7fcf98d9",
+    "work/stage7-audit-20261101/artifact-verification.log": "242308c75c4401ab43bae1274cd2502baea28af37c7a4b48606456f45944cb15",
+    "work/stage7-audit-20261101/check-physics.py": "21209c8179e3259065b2eebe5095ccd21cc333a2bec0e2e75d8fd65cfaf25cc6",
+    "work/stage7-audit-20261101/check-runner.py": "1d7965338778f2ca7b1b61a5a1c32ad8979d5f089bda3025c0dc362966103054",
+    "work/stage7-audit-20261101/check-statistics.py": "8d396e99652340b5f4b56f0d3205f0e7aa3fcdf6f45b732eb1b1c7ae1c4362fc",
+    "work/stage7-audit-20261101/check-verifier.py": "bacc71b7e6a4326eaa0e59791f7a931c3303579eeacf88822d3b3e82e685d62f",
+    "work/stage7-audit-20261101/physics-review.json": "fbbdaf38918d55a79e994f1d82eb8540059d8a7bd73f2b3441a74e0ae7c7a27a",
+    "work/stage7-audit-20261101/physics-review.log": "fbbdaf38918d55a79e994f1d82eb8540059d8a7bd73f2b3441a74e0ae7c7a27a",
+    "work/stage7-audit-20261101/pilot-tests.log": "13d7300d484bc082564549d959236a8a0189102e919d8486fa0d67b1ae703ab9",
+    "work/stage7-audit-20261101/preflight.json": "a5746bb86fe8955379931b1e4d2fb33beedf58b9b75094c26ae4647f7b0c0fa0",
+    "work/stage7-audit-20261101/runner-review.json": "c5c5cb9e57e512cac7aa5c312e5b56cd1dad0ac6098034429cf51099b0f1eb8d",
+    "work/stage7-audit-20261101/statistics-review.json": "3f80e535a250078b6a0df5595c4d6188804fc520f740502d5bf0cca12b408814",
+    "work/stage7-audit-20261101/unit-tests.log": "36f41ee379134a66f1fbdde1ef989fe9425e0ee48b3f06d6f1a9186b8077a9c7",
+    "work/stage7-audit-20261101/verifier-review.json": "d6ff96e19bb8f40f5516054aa960919aa3d268a8475a476f775e5bceaef1ff59"
+  },
+  "work_not_performed": [
+    "fixes to production code or frozen sources",
+    "training or probe refitting",
+    "generation of new final data or measurement draws",
+    "new scientific experiments or high-order quadrature",
+    "Phase8 report/submission work",
+    "commit or push"
+  ],
+  "conclusion": "Current numeric results and documented conclusions agree with independent recomputation. Two P2 failure/verification issues and two P3 metadata verification gaps remain open."
+}

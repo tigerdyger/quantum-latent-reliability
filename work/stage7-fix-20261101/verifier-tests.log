@@ -1,0 +1,19 @@
+test_actual_encoder_forward_and_frozen_map_scores (tests.test_stage7_verify.Stage7VerifierTests.test_actual_encoder_forward_and_frozen_map_scores) ... ok
+test_all_groups_contrasts_orders_and_csv_independently_recomputed (tests.test_stage7_verify.Stage7VerifierTests.test_all_groups_contrasts_orders_and_csv_independently_recomputed) ... ok
+test_all_raw_mc_matrices_require_twenty_by_accepted_points (tests.test_stage7_verify.Stage7VerifierTests.test_all_raw_mc_matrices_require_twenty_by_accepted_points) ... ok
+test_all_summary_direction_labels_and_shared_identity_are_checked (tests.test_stage7_verify.Stage7VerifierTests.test_all_summary_direction_labels_and_shared_identity_are_checked) ... ok
+test_cli_forwards_optional_verification_revision (tests.test_stage7_verify.Stage7VerifierTests.test_cli_forwards_optional_verification_revision) ... ok
+test_csv_scientific_identity_cannot_disagree_with_contrast_id (tests.test_stage7_verify.Stage7VerifierTests.test_csv_scientific_identity_cannot_disagree_with_contrast_id) ... ok
+test_csv_tampering_rejected (tests.test_stage7_verify.Stage7VerifierTests.test_csv_tampering_rejected) ... ok
+test_distribution_attribution_requires_all_sealed_identities (tests.test_stage7_verify.Stage7VerifierTests.test_distribution_attribution_requires_all_sealed_identities) ... ok
+test_duplicate_missing_and_wrong_summary_values_are_rejected (tests.test_stage7_verify.Stage7VerifierTests.test_duplicate_missing_and_wrong_summary_values_are_rejected) ... ok
+test_final_artifact_inventory_requires_exact_names_and_hashes (tests.test_stage7_verify.Stage7VerifierTests.test_final_artifact_inventory_requires_exact_names_and_hashes) ... ok
+test_impossible_raw_latent_metrics_are_rejected (tests.test_stage7_verify.Stage7VerifierTests.test_impossible_raw_latent_metrics_are_rejected) ... ok
+test_raw_mc_requires_finite_real_numbers (tests.test_stage7_verify.Stage7VerifierTests.test_raw_mc_requires_finite_real_numbers) ... ok
+test_signed_delta_nll_and_float32_roundoff_are_preserved (tests.test_stage7_verify.Stage7VerifierTests.test_signed_delta_nll_and_float32_roundoff_are_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.904s
+
+OK
+{"status": "verified", "counts": {}}

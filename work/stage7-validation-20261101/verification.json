@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "purpose": "stage7_execution_verification",
+  "status": "verified",
+  "created_at_utc": "2026-10-31T19:27:48.084118+00:00",
+  "authorization": "LI Shaokang: 接下来推进phase7吧",
+  "git_head": "8b44444b65fa8f79e3837b2cfbdd010756e168f7",
+  "final_test_used": true,
+  "frozen_before_final_generation": true,
+  "timeline": {
+    "pretest_accepted": "2026-10-31T19:22:29.080925+00:00",
+    "seal_created": "2026-10-31T19:22:29.714857+00:00",
+    "final_generation_started": "2026-10-31T19:22:37.013812+00:00"
+  },
+  "pretest": {
+    "current_tests": 294,
+    "pilot_tests": 5,
+    "added_current_tests": 44,
+    "status": "passed",
+    "environment_compatibility": "12 packages passed documented uv pip check; initial missing-pip failure preserved"
+  },
+  "evaluation": {
+    "registered_final_points": 36,
+    "accepted_final_points": 36,
+    "rejected_points": 0,
+    "shots_per_point": 256,
+    "measurement_seed": 2026110901,
+    "trained_core_runs": 30,
+    "evaluated_checkpoints": 60,
+    "trained_vae_probe_maps": 50,
+    "random_encoder_maps": 5,
+    "shared_pca_transform_and_probe": 2,
+    "baseline_entries": 7,
+    "failures": [],
+    "wall_seconds": 39.75772362499265,
+    "training_started": false,
+    "maps_refitted": false,
+    "warmup_included": false,
+    "distribution_scope": "training_parameter_mixture_reused_from_stage5"
+  },
+  "verification": {
+    "artifact_receipt": "work/stage7-validation-20261101/artifact-verification.json",
+    "counts": {
+      "actual_features_comparisons": 112,
+      "frozen_predictions_comparisons": 114,
+      "forward_point_errors_comparisons": 114,
+      "forward_rmse_comparisons": 114,
+      "forward_standardized_comparisons": 224,
+      "readout_maps": 56,
+      "quadrature_history_comparisons": 162,
+      "saved_log_q_comparisons": 60,
+      "distribution_comparisons": 420,
+      "distribution_evaluations": 60,
+      "accepted_distribution_evaluations": 60,
+      "latent_rate_comparisons": 60,
+      "latent_mc_comparisons": 1200,
+      "latent_repeat_mean_comparisons": 4800,
+      "latent_evaluations": 60,
+      "full_mc_forward_repeats": 6,
+      "checkpoints": 60,
+      "summary_seed_values_comparisons": 3675,
+      "summary_mean_comparisons": 735,
+      "summary_sample_sd_comparisons": 735,
+      "shared_contrast_comparisons": 8,
+      "shared_baseline_comparisons": 16,
+      "context_values_comparisons": 420,
+      "csv_values_comparisons": 3699,
+      "aggregate_groups": 242,
+      "contrast_groups": 501,
+      "context_orders": 420
+    },
+    "max_absolute_difference": 6.904199434387692e-16,
+    "full_mc_forward_repeats": 6,
+    "high_order_quadrature_repeated": false,
+    "second_eigensolver_used": false
+  },
+  "preservation": {
+    "sealed_source_count": 35,
+    "sealed_sources_and_original_core_artifacts_unchanged": true,
+    "stage6_raw_results_unchanged": true,
+    "ignored_local_artifacts": {
+      "data/final-stage7-20261101/arrays.npz": true,
+      "data/final-stage7-20261101/manifest.json": true,
+      "data/final-stage7-20261101/generation.json": true,
+      "work/stage7-final-20261101/run-01/results.json": true,
+      "work/stage5-main-20261031/run-01/runs/core-full_w32-seed2026110101/epoch-000200.pt": true,
+      ".venv/pyvenv.cfg": true
+    },
+    "staged_files": []
+  },
+  "evidence_sha256": {
+    "work/stage7-frozen-20261101/seal.json": "92d28e2f4500957c29a7eb573c6eab19fa9065adfa239dddcf9ff8cf510fa1b3",
+    "work/stage7-validation-20261101/pretest.json": "0b65b80115bf4753424837f60a94cc8228b691d1d4370b44f3047cfb476f283c",
+    "work/stage7-validation-20261101/pretest-accepted.json": "ea804552126c9ad158643a3e6bfd1ba624c6e6f4fd2542cdc0daa8152d0adf17",
+    "work/stage7-validation-20261101/development-check.json": "919230355454c86b45df7fcb35fa992cee73ae17c486f0a812b0507bd2efc12a",
+    "work/stage7-validation-20261101/artifact-verification.json": "e143c80a7a68fcca47958d97b424c7f8c41ea957141ffbc9ae802587bfaff8bb",
+    "work/stage7-final-20261101/run-01/completion.json": "3d79a4ee4713091245d93eefdadc5d4f42a23c9233e1a771cfb772c3a5e30c39",
+    "work/stage7-final-20261101/summary/summary.json": "14715d8383902c8d512c08b43ba2339b78b77f88297d872a03e8b6801efe0bd8",
+    "work/stage7-final-20261101/summary/metrics.csv": "b29d7271c132b8b35ef03270d2ee378422273b2a5bf4edc11b678393220c0170",
+    "work/stage7-final-20261101/summary/contrasts.csv": "18f10bac3e97f1034951d1916dafaa013554fb39a4f4877201a8d57866a180c0"
+  },
+  "remaining_work": [
+    "Phase8 report, references, figures, AI statement and portable reproduction/package checks",
+    "Return to course window for latest official submission requirements and user submission"
+  ],
+  "commit_or_push": false,
+  "coursework_submitted": false
+}

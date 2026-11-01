@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "purpose": "stage7_final_evaluation",
+  "status": "complete",
+  "created_at_utc": "2026-10-31T19:22:36.920516+00:00",
+  "final_test_used": true,
+  "training_started": false,
+  "maps_refitted": false,
+  "paths": {
+    "seal": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage7-frozen-20261101/seal.json",
+    "data": "/Users/shaokang/workplace/quantum-latent-reliability/data/final-stage7-20261101",
+    "core": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage5-main-20261031/run-01"
+  },
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.2",
+    "scipy": "1.18.0",
+    "torch": "2.13.0",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "device": "cpu",
+    "threads": 1,
+    "dtype": "torch.float32"
+  },
+  "distribution_scope": "training_parameter_mixture_reused_from_stage5",
+  "provenance": {
+    "seal_sha256": "92d28e2f4500957c29a7eb573c6eab19fa9065adfa239dddcf9ff8cf510fa1b3",
+    "core_results_sha256": "7a830e3f34e4b51d5c78dc950c90200876413f2b05f9d52230a589c927accc77",
+    "source_sha256": {
+      "quantum_latent/__init__.py": "88afeeec70ac493429a40236e6ed05ee664ab156626de79c1c34539272768449",
+      "quantum_latent/data.py": "b4e90ce68a5bc074b090ebaa35090eb9e8ca2dcc38649c2c02c88c1b3fc2a289",
+      "quantum_latent/physics.py": "26ae8e2dc4a6d0af5592ef64e873dff4355319467c65bf8a2631c4857dc69236",
+      "quantum_latent/models.py": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a",
+      "quantum_latent/training.py": "68290004cc356f46eae3b994681ffada87b00a5f6f0bcf947121794fbbb2fa00",
+      "quantum_latent/experiment.py": "c2665a6d61c22c453bec4b15e971c3184b156cd9869e476c4baaddc146a02fae",
+      "quantum_latent/evaluation.py": "4ade282b5ecc8b1f5b99993cd21938541769cba289a1d2b50d7b9ac93956c57d",
+      "quantum_latent/probes.py": "5f3338a0aabcc3778a6ccc82eab391dbf4d5360364b6a6eb76693857c1fb21dc",
+      "quantum_latent/protocol.py": "aad2e1ca6bd6542ec9baeb57c13aeba831b4a5a3e991c29d8699a45378393530",
+      "quantum_latent/freeze.py": "cb1287f7cef30d8898607f6f4c2bfd3a29a3aa3e54fefcf7106883076dbef0a6",
+      "tools/build_development_data.py": "76abb84013fecfc2699b2d951ee75c38b4c3fcfdf659d4e27ae0ebbae98ebdd6",
+      "tools/build_stage4_data.py": "3bdf6e5e6f2b0d211837793f17fe3bc532f5c8672a98faff1de9bce1c28bd38c",
+      "tools/check_stage3.py": "25e15f97031b73a43425653a43b5df66eef6a02a618f47d8aafc7c2f1ed6da3f",
+      "tools/check_stage4c.py": "12711ece33f5d8a9986deee25bc0c46ae89e22988efac8dc869d6d1c57ad93e0",
+      "tools/check_stage4d.py": "f6cc85fb2ffedd115394514064acdc16649ffea289c2f7e0b82eb2798da052e7",
+      "tools/freeze_protocol.py": "56ac253b63ac78dbc08b87ec739f9c460f7125b113ab1b449188c20ecd927dde",
+      "requirements-macos.in": "30527ff488a8c2726665cb8669d90032bfd1218405818a70ad66bd0cfd178bec",
+      "requirements-macos.lock": "f94b4ad33939deb8c4a5b9c377a2a53304c0933d0f6be72c8c3eebe6579646fe",
+      "tools/run_stage5.py": "6dafe4bcff5e96cdcd347ee47d3505e5b27f2677f26a760e0c1148ec792fb2d9",
+      "tools/run_stage6.py": "5c30b05675c9cda064e56e79e2ac2241caf0023c7c086c7694047337edd7c862",
+      "tools/summarize_stage5.py": "c8edc173e44861032a97cdae1d03c0b683d584c380515bfbd1ddb85b09bdaae8",
+      "tools/summarize_stage6.py": "2e4a06f62eea621d002166abeb7cf679da32c6e6762df1a316785e7a9e366b39",
+      "tools/verify_stage5.py": "ecd4b4af071d2de6ef8906ecd4e25036e609a4e94acdee936ad0d8adb1f2ae52",
+      "tools/verify_stage6.py": "873967240312f8a8a68574b1c2df8910c4a9dfdee7bbfce6162bb04f866b6627",
+      "quantum_latent/final_data.py": "f493d36989ce3492933443c70c3f3b2495823b8eb89c607f88aeff8cbd9d4a30",
+      "tools/run_stage7.py": "202781327ca17a98badb56f27b1cf0c1bf5d7eca13e32e2a67f33a6dbe9b4e0e",
+      "tools/summarize_stage7.py": "506da127384db72782295983451483cdaceafb1b5a3ceef0fd5ddd7f28739973",
+      "tools/verify_stage7.py": "f50093dadb980d06ae9668347fb63a9f20c36ae6a72486b99bc5899f95c285a4",
+      "tests/test_stage7_runner.py": "8ab3141198ada760c43fa216d108b7c3eca04b5814b3f9b71cbe2a8d486d7d8e",
+      "tests/test_stage7_data.py": "00e6e9547460d8965a978b4338a7cdfc6cddd1053d0e5469e4b1c32370350b0e",
+      "tests/test_stage7_summary.py": "5657d1403171763a64e6afb1c6da6397ca4b60fba524bbff7b9800f1f8d3a885",
+      "tests/test_stage7_boundaries.py": "629a1fa3ea85d7e63d889268e113ff2cbfde65e072ce4cdb46d94b1b695b7859",
+      "tests/test_stage7_verify.py": "6494c44b1085c787ee1b701193e1ebfcca70b2d562ea0517973b3dfb15030cef",
+      "tests/test_stage5_summary.py": "b778aa10b6a0335d2d85a3dc12fa9ef384af7fffc059b835e13077f2d6c03ff1",
+      "work/stage7-validation-20261101/check-development.py": "550fab25365429e814ef615388f4365a89bed9c58d25d526eec14489933c273b"
+    },
+    "final_data_manifest_sha256": "9f685773e0b4403eafa3c9b19d2591ccbfefcc1073afff2ba2d9235299fe25d5"
+  },
+  "final_data": {
+    "registered_points": 36,
+    "accepted_points": 36,
+    "rejected_count": 0,
+    "accepted_point_ids": [
+      "qpoint-v1-06f609892de4e5c84e5e20e3806a98485013613e875510a3482e1a433d8a9734",
+      "qpoint-v1-1daca657d84d9084f89479e98841ad15933826cf7b4b26846cef7a506fd86f04",
+      "qpoint-v1-1eeecbb893248bb25ae6213852c1efcf9e50f96b7c71ce6026243c0b4c55be4c",
+      "qpoint-v1-2563dab25968d10561a2ae2fb21be5f96873379c19955f04fa69db86b9ebc2d8",
+      "qpoint-v1-2b4cffdb0f2afc9e603557086d66a15031cb2e9c082df014e609aae245a3e55a",
+      "qpoint-v1-2d27a5f2598426aebe8a7f7f8961815157fbc790a0d6c0989ac463924b489ff4",
+      "qpoint-v1-311c30579a49f253621bd278600f94c675c24e05ac46672b32ad0c0d07886e2d",
+      "qpoint-v1-3292c9289c3d2ef15953d8aa8b7688e557a87b58cb290e67314842be3f9b0c5b",
+      "qpoint-v1-35c66819d40f08fe8085387ca2608e775f853cd715e95436853e98a05a0e300f",
+      "qpoint-v1-37d0aa26ad1b68b4df031db6c4ed7ab45322e7909bb3ca35ba1b066124cbc147",
+      "qpoint-v1-397271ca2a665f690833b39f3412c475effd74f095c427a16668f6d5982c736a",
+      "qpoint-v1-3caed0893f5545cf90d2c8f3f850e44e97bfc838ec7a9599cbadce1d4bf1a75c",
+      "qpoint-v1-433d6ffe300c094d6ba0aabcc68e56ccad44746099a8db300eeb520254fe5145",
+      "qpoint-v1-5f62e5537455c67526f12c6c934286497cf9c33cd84dea82a21871d838f5ad99",
+      "qpoint-v1-61b0b92711483e40d1059e8e599a07f9425d59ed334911d85f1210b42dff2cc6",
+      "qpoint-v1-6648431b75dcd00c0f50aeff4d9e54cd3c2327ccf2be0d779eccf867d2a88d6b",
+      "qpoint-v1-713c8906a7b904d30b02ae4720f5f0ec0de395c5ec38d135ab6613ff8ce4d305",
+      "qpoint-v1-7226649e43464bebda37488ae805b48a9ab553bbfb4498b1cf3a44b926bddd43",
+      "qpoint-v1-813bc82a0d26917f4cee2f31bed51f89c7760abb788a1f0191e5d334ea1f7721",
+      "qpoint-v1-8c8c82d6611cbf58ce0d2aa30810d3f03230819d14309f18cd242a1924077ac0",
+      "qpoint-v1-8edcad9b025d009cb33808b6468e82d82be8378af0f23ec65af2e198fa66fdf7",
+      "qpoint-v1-91fae60f1ccc1709cf36d62fb3df76311b76290932b32147d8cacbbbbe39a60e",
+      "qpoint-v1-9fe6b8fedea1a01e6e162103974335875077789357e7324223d05dd656abf18e",
+      "qpoint-v1-a13836263978c6bba13d16a6585af2b7d1f3a379a3fa75e69c667384685aeb60",
+      "qpoint-v1-a64bd3825e341de0eeb58a9ac292a4c6d51525ca43bdcdfc7c9d608f41811c71",
+      "qpoint-v1-b4e02cac94fce617d8e4938a5ad9a20fe1b01c36377a68131bc57e951af94ac1",
+      "qpoint-v1-bbbc72eeff37be54113ed386143a0728220b6aa7f27e66a0a31ecb1f3c4b7def",
+      "qpoint-v1-bdd5494c8e287d972457355808980f04c92e41e5b8ef260ab7e0bcd1a4198171",
+      "qpoint-v1-c67e4339f9b16166c8ff9b09fc4946ed0904b20297092770431cb625b415038f",
+      "qpoint-v1-c8fdd07c8c3d45cda0d99987fa53486aff4a6c7be524810d969022ac02208e83",
+      "qpoint-v1-cb0bccd3c9302e3405aafd2e778e1840feaf18fbc68eb81369e1f92e867dea37",
+      "qpoint-v1-d3c3ab5472c33ee1211c59abef689b666205d6c27d314ba20d5851dbf40547a8",
+      "qpoint-v1-dfcb705e084d3786c5cf9807d1bddb8c866ea6fa5f293918864eacb387122820",
+      "qpoint-v1-e1618314be54fd7a4afbaa45852863e655239bf8a690376b6f6ad7f728fc31a5",
+      "qpoint-v1-e5a330165060578329cd378e0391c739960cfe654a5f2757fa59b7a3fe95b8b3",
+      "qpoint-v1-f5855b61a54e6c86415d2b018f5048267e13c1bccd7c3eda21d8ccdd777aeced"
+    ],
+    "artifacts_sha256": {
+      "arrays.npz": "c3b64770677b4d38164d8490504f2a2ff899288ac8e3dd1e021c1699158c66b5",
+      "manifest.json": "9f685773e0b4403eafa3c9b19d2591ccbfefcc1073afff2ba2d9235299fe25d5",
+      "generation.json": "d4575ad73f6fecb2973248de582b9cb37f69c290c5583ae8ee7a0eccc35886b5"
+    }
+  },
+  "failures": [],
+  "source_and_inputs_unchanged": true,
+  "wall_seconds": 39.75772362499265,
+  "results_sha256": "1914aded2fd09438c3a1647b3d3466525744bc5ecd661a98ed520cb394a5d86f",
+  "runs": {
+    "core-factorized_w32-seed2026110101": {
+      "model_id": "factorized_w32",
+      "variant": "core",
+      "seed": 2026110101,
+      "status": "complete"
+    },
+    "core-factorized_w32-seed2026110102": {
+      "model_id": "factorized_w32",
+      "variant": "core",
+      "seed": 2026110102,
+      "status": "complete"
+    },
+    "core-factorized_w32-seed2026110103": {
+      "model_id": "factorized_w32",
+      "variant": "core",
+      "seed": 2026110103,
+      "status": "complete"
+    },
+    "core-factorized_w32-seed2026110104": {
+      "model_id": "factorized_w32",
+      "variant": "core",
+      "seed": 2026110104,
+      "status": "complete"
+    },
+    "core-factorized_w32-seed2026110105": {
+      "model_id": "factorized_w32",
+      "variant": "core",
+      "seed": 2026110105,
+      "status": "complete"
+    },
+    "core-short_w32-seed2026110101": {
+      "model_id": "short_w32",
+      "variant": "core",
+      "seed": 2026110101,
+      "status": "complete"
+    },
+    "core-short_w32-seed2026110102": {
+      "model_id": "short_w32",
+      "variant": "core",
+      "seed": 2026110102,
+      "status": "complete"
+    },
+    "core-short_w32-seed2026110103": {
+      "model_id": "short_w32",
+      "variant": "core",
+      "seed": 2026110103,
+      "status": "complete"
+    },
+    "core-short_w32-seed2026110104": {
+      "model_id": "short_w32",
+      "variant": "core",
+      "seed": 2026110104,
+      "status": "complete"
+    },
+    "core-short_w32-seed2026110105": {
+      "model_id": "short_w32",
+      "variant": "core",
+      "seed": 2026110105,
+      "status": "complete"
+    },
+    "core-full_w32-seed2026110101": {
+      "model_id": "full_w32",
+      "variant": "core",
+      "seed": 2026110101,
+      "status": "complete"
+    },
+    "core-full_w32-seed2026110102": {
+      "model_id": "full_w32",
+      "variant": "core",
+      "seed": 2026110102,
+      "status": "complete"
+    },
+    "core-full_w32-seed2026110103": {
+      "model_id": "full_w32",
+      "variant": "core",
+      "seed": 2026110103,
+      "status": "complete"
+    },
+    "core-full_w32-seed2026110104": {
+      "model_id": "full_w32",
+      "variant": "core",
+      "seed": 2026110104,
+      "status": "complete"
+    },
+    "core-full_w32-seed2026110105": {
+      "model_id": "full_w32",
+      "variant": "core",
+      "seed": 2026110105,
+      "status": "complete"
+    },
+    "core-ar_w32-seed2026110101": {
+      "model_id": "ar_w32",
+      "variant": "core",
+      "seed": 2026110101,
+      "status": "complete"
+    },
+    "core-ar_w32-seed2026110102": {
+      "model_id": "ar_w32",
+      "variant": "core",
+      "seed": 2026110102,
+      "status": "complete"
+    },
+    "core-ar_w32-seed2026110103": {
+      "model_id": "ar_w32",
+      "variant": "core",
+      "seed": 2026110103,
+      "status": "complete"
+    },
+    "core-ar_w32-seed2026110104": {
+      "model_id": "ar_w32",
+      "variant": "core",
+      "seed": 2026110104,
+      "status": "complete"
+    },
+    "core-ar_w32-seed2026110105": {
+      "model_id": "ar_w32",
+      "variant": "core",
+      "seed": 2026110105,
+      "status": "complete"
+    },
+    "core-factorized_w60-seed2026110101": {
+      "model_id": "factorized_w60",
+      "variant": "core",
+      "seed": 2026110101,
+      "status": "complete"
+    },
+    "core-factorized_w60-seed2026110102": {
+      "model_id": "factorized_w60",
+      "variant": "core",
+      "seed": 2026110102,
+      "status": "complete"
+    },
+    "core-factorized_w60-seed2026110103": {
+      "model_id": "factorized_w60",
+      "variant": "core",
+      "seed": 2026110103,
+      "status": "complete"
+    },
+    "core-factorized_w60-seed2026110104": {
+      "model_id": "factorized_w60",
+      "variant": "core",
+      "seed": 2026110104,
+      "status": "complete"
+    },
+    "core-factorized_w60-seed2026110105": {
+      "model_id": "factorized_w60",
+      "variant": "core",
+      "seed": 2026110105,
+      "status": "complete"
+    },
+    "core-short_w43-seed2026110101": {
+      "model_id": "short_w43",
+      "variant": "core",
+      "seed": 2026110101,
+      "status": "complete"
+    },
+    "core-short_w43-seed2026110102": {
+      "model_id": "short_w43",
+      "variant": "core",
+      "seed": 2026110102,
+      "status": "complete"
+    },
+    "core-short_w43-seed2026110103": {
+      "model_id": "short_w43",
+      "variant": "core",
+      "seed": 2026110103,
+      "status": "complete"
+    },
+    "core-short_w43-seed2026110104": {
+      "model_id": "short_w43",
+      "variant": "core",
+      "seed": 2026110104,
+      "status": "complete"
+    },
+    "core-short_w43-seed2026110105": {
+      "model_id": "short_w43",
+      "variant": "core",
+      "seed": 2026110105,
+      "status": "complete"
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "scope": "temporary-copy verifier audit; no training, new final data, or source edits",
+  "verifier_sha256": "f50093dadb980d06ae9668347fb63a9f20c36ae6a72486b99bc5899f95c285a4",
+  "original_hashes_before": {
+    "work/stage7-final-20261101/run-01/results.json": "1914aded2fd09438c3a1647b3d3466525744bc5ecd661a98ed520cb394a5d86f",
+    "work/stage7-final-20261101/run-01/completion.json": "3d79a4ee4713091245d93eefdadc5d4f42a23c9233e1a771cfb772c3a5e30c39",
+    "work/stage7-final-20261101/summary/summary.json": "14715d8383902c8d512c08b43ba2339b78b77f88297d872a03e8b6801efe0bd8",
+    "work/stage7-final-20261101/summary/metrics.csv": "b29d7271c132b8b35ef03270d2ee378422273b2a5bf4edc11b678393220c0170",
+    "work/stage7-final-20261101/summary/contrasts.csv": "18f10bac3e97f1034951d1916dafaa013554fb39a4f4877201a8d57866a180c0"
+  },
+  "helper_counterexamples": {
+    "negative_kl_rate": {
+      "accepted": true,
+      "returned_status": null,
+      "seconds": 0.0013740419526584446
+    },
+    "absolute_probability_change_above_one": {
+      "accepted": true,
+      "returned_status": null,
+      "seconds": 0.0011283339699730277
+    },
+    "negative_original_bernoulli_nll": {
+      "accepted": true,
+      "returned_status": null,
+      "seconds": 0.0011311249691061676
+    },
+    "one_original_nll_point_while_declaring_36": {
+      "accepted": true,
+      "returned_status": null,
+      "seconds": 0.001081832975614816
+    }
+  },
+  "summary_metadata_counterexamples": {
+    "rmse_direction_reversed": {
+      "accepted": true,
+      "returned_status": null,
+      "seconds": 0.10180295800091699
+    },
+    "contrast_direction_reversed": {
+      "accepted": true,
+      "returned_status": null,
+      "seconds": 0.1019478749949485
+    },
+    "context_order_direction_reversed": {
+      "accepted": true,
+      "returned_status": null,
+      "seconds": 0.10184404195751995
+    },
+    "shared_baseline_marked_failed_and_trained": {
+      "accepted": true,
+      "returned_status": null,
+      "seconds": 0.1018738750135526
+    }
+  },
+  "full_verifier_counterexamples": {
+    "physically_impossible_latent_metrics": {
+      "accepted": true,
+      "returned_status": "verified",
+      "seconds": 2.9980524579877965
+    },
+    "original_nll_retains_one_of_36_points": {
+      "accepted": true,
+      "returned_status": "verified",
+      "seconds": 2.9852010830072686
+    },
+    "missing_raw_hash_inventory_and_wrong_distribution_attribution": {
+      "accepted": true,
+      "returned_status": "verified",
+      "seconds": 3.000894792028703
+    },
+    "reversed_metric_directions_and_shared_baseline_failure_labels": {
+      "accepted": true,
+      "returned_status": "verified",
+      "seconds": 3.010352207988035
+    }
+  },
+  "current_real_artifact_checks": {
+    "posterior_kl_rate_min_max": [
+      0.0,
+      2.144294355530292
+    ],
+    "original_nll_min_max": [
+      1.5861018658615649,
+      5.478141976520419
+    ],
+    "absolute_probability_change_min_max": [
+      0.0,
+      0.48779258549838467
+    ],
+    "original_nll_point_lengths": [
+      36
+    ],
+    "distribution_provenance_mismatches": [],
+    "summary_direction_mismatches": [],
+    "summary_shared_baseline_status_or_kind_mismatches": [],
+    "final_data_hash_inventory_matches_actual_files": true,
+    "failure_json_exists": false
+  },
+  "original_hashes_after": {
+    "work/stage7-final-20261101/run-01/results.json": "1914aded2fd09438c3a1647b3d3466525744bc5ecd661a98ed520cb394a5d86f",
+    "work/stage7-final-20261101/run-01/completion.json": "3d79a4ee4713091245d93eefdadc5d4f42a23c9233e1a771cfb772c3a5e30c39",
+    "work/stage7-final-20261101/summary/summary.json": "14715d8383902c8d512c08b43ba2339b78b77f88297d872a03e8b6801efe0bd8",
+    "work/stage7-final-20261101/summary/metrics.csv": "b29d7271c132b8b35ef03270d2ee378422273b2a5bf4edc11b678393220c0170",
+    "work/stage7-final-20261101/summary/contrasts.csv": "18f10bac3e97f1034951d1916dafaa013554fb39a4f4877201a8d57866a180c0"
+  },
+  "originals_unchanged": true
+}

@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "purpose": "stage7_preseal_development_integration",
+  "final_test_used": false,
+  "data_scope": "existing seven development holdout points only",
+  "counts": {
+    "actual_features_comparisons": 32,
+    "frozen_predictions_comparisons": 34,
+    "forward_point_errors_comparisons": 34,
+    "forward_rmse_comparisons": 34,
+    "forward_standardized_comparisons": 64,
+    "readout_maps": 16,
+    "quadrature_history_comparisons": 33,
+    "saved_log_q_comparisons": 12,
+    "distribution_comparisons": 84,
+    "distribution_evaluations": 12,
+    "accepted_distribution_evaluations": 12,
+    "latent_rate_comparisons": 12,
+    "latent_mc_comparisons": 240,
+    "latent_repeat_mean_comparisons": 960,
+    "latent_evaluations": 12,
+    "development_checkpoint_integrations": 12,
+    "development_baselines": 7
+  },
+  "max_absolute_differences": {
+    "actual_features": 0.0,
+    "frozen_predictions": 0.0,
+    "forward_point_errors": 0.0,
+    "forward_rmse": 0.0,
+    "forward_standardized": 0.0,
+    "quadrature_history": 0.0,
+    "saved_log_q": 0.0,
+    "distribution": 4.675079767757495e-16,
+    "latent_rate": 0.0,
+    "latent_mc": 0.0,
+    "latent_repeat_mean": 0.0
+  },
+  "script_sha256": "550fab25365429e814ef615388f4365a89bed9c58d25d526eec14489933c273b",
+  "core_results_sha256": "7a830e3f34e4b51d5c78dc950c90200876413f2b05f9d52230a589c927accc77"
+}

@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "purpose": "stage7_post_final_repair_acceptance",
+  "status": "passed",
+  "created_at_utc": "2026-11-01T15:57:25.649672+00:00",
+  "review": {
+    "path": "work/stage7-audit-20261101/review.json",
+    "sha256": "6279f098336c762b49a64597d92eb4a0e2ea21c40a537281f687c6a432def04f"
+  },
+  "findings": {
+    "S7-A01": {
+      "status": "fixed_and_verified",
+      "description": "Write and close temporary NPZ before atomic replacement; retain last valid partial after write failure."
+    },
+    "S7-A02": {
+      "status": "fixed_and_verified",
+      "description": "Check exact raw MC shapes, finite physical ranges, and implied shuffled NLL; retain legal signed delta NLL."
+    },
+    "S7-A03": {
+      "status": "fixed_and_verified",
+      "description": "Check exact final-file inventory and per-checkpoint frozen distribution attribution."
+    },
+    "S7-A04": {
+      "status": "fixed_and_verified",
+      "description": "Check independent metric-direction labels and shared-baseline kind/status."
+    }
+  },
+  "revision_sha256": "b50fee011ecf22c27c815904e8cfaddc95dc8522f1b875d15f88315ec1733504",
+  "checks": {
+    "unit_suite": {
+      "command": ".venv/bin/python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "test_count": 306,
+      "seconds": 10.622,
+      "log": "unit-tests.log"
+    },
+    "pilot_regression": {
+      "command": ".venv/bin/python -m unittest discover -s work/topic-a-pilot-20261025 -p test_pilot.py -v",
+      "exit_code": 0,
+      "test_count": 5,
+      "seconds": 1.067,
+      "log": "pilot-tests.log"
+    },
+    "artifact_verification": {
+      "command": ".venv/bin/python tools/verify_stage7.py --input work/stage7-final-20261101/run-01 --summary work/stage7-final-20261101/summary --revision work/stage7-fix-20261101/revision.json --output work/stage7-fix-20261101/artifact-verification.json",
+      "exit_code": 0,
+      "receipt": "artifact-verification.json",
+      "counts": {
+        "actual_features_comparisons": 112,
+        "frozen_predictions_comparisons": 114,
+        "forward_point_errors_comparisons": 114,
+        "forward_rmse_comparisons": 114,
+        "forward_standardized_comparisons": 224,
+        "readout_maps": 56,
+        "quadrature_history_comparisons": 162,
+        "saved_log_q_comparisons": 60,
+        "distribution_comparisons": 420,
+        "distribution_evaluations": 60,
+        "accepted_distribution_evaluations": 60,
+        "latent_rate_comparisons": 60,
+        "latent_mc_comparisons": 1200,
+        "latent_repeat_mean_comparisons": 4800,
+        "latent_evaluations": 60,
+        "full_mc_forward_repeats": 6,
+        "checkpoints": 60,
+        "summary_seed_values_comparisons": 3675,
+        "summary_mean_comparisons": 735,
+        "summary_sample_sd_comparisons": 735,
+        "shared_contrast_comparisons": 8,
+        "shared_baseline_comparisons": 16,
+        "context_values_comparisons": 420,
+        "csv_values_comparisons": 3699,
+        "aggregate_groups": 242,
+        "contrast_groups": 501,
+        "context_orders": 420
+      },
+      "maximum_absolute_difference": 6.904199434387692e-16
+    },
+    "counterexamples": {
+      "command": ".venv/bin/python work/stage7-fix-20261101/check-counterexamples.py --revision work/stage7-fix-20261101/revision.json",
+      "exit_code": 0,
+      "rejected_cases": 11,
+      "all_expected_rejections": true,
+      "original_artifacts_pass": true,
+      "receipt": "counterexamples.json"
+    },
+    "revision_boundary": {
+      "command": ".venv/bin/python work/stage7-fix-20261101/check-revision.py",
+      "exit_code": 0,
+      "receipt": "revision-verification.json",
+      "strict_original_runtime_restored": true,
+      "repaired_source_requires_explicit_revision": true
+    },
+    "whitespace": {
+      "git_diff_check": "passed",
+      "changed_untracked_source_diff_check": "passed"
+    }
+  },
+  "protected_files": [
+    {
+      "baseline": "work/stage7-fix-20261101/preflight.json",
+      "baseline_sha256": "16fb548e29ecf7c11a52ff57190265bb1b4557fd8e90d4d0298f897bf5c518b3",
+      "checked_file_count": 535,
+      "unchanged_file_count": 525,
+      "declared_changes": [
+        ".gitignore",
+        "quantum_latent/final_data.py",
+        "tests/test_stage7_data.py",
+        "tests/test_stage7_runner.py",
+        "tests/test_stage7_verify.py",
+        "tools/run_stage7.py",
+        "tools/verify_stage7.py",
+        "work/AI_USE_LOG.md",
+        "work/PROJECT_PLAN.md",
+        "work/STAGE7.md"
+      ],
+      "unexpected_changes": []
+    },
+    {
+      "baseline": "work/stage7-audit-20261101/preflight.json",
+      "baseline_sha256": "a5746bb86fe8955379931b1e4d2fb33beedf58b9b75094c26ae4647f7b0c0fa0",
+      "checked_file_count": 928,
+      "unchanged_file_count": 918,
+      "declared_changes": [
+        ".gitignore",
+        "quantum_latent/final_data.py",
+        "tests/test_stage7_data.py",
+        "tests/test_stage7_runner.py",
+        "tests/test_stage7_verify.py",
+        "tools/run_stage7.py",
+        "tools/verify_stage7.py",
+        "work/AI_USE_LOG.md",
+        "work/PROJECT_PLAN.md",
+        "work/STAGE7.md"
+      ],
+      "unexpected_changes": []
+    }
+  ],
+  "source_snapshots": {
+    "original_sealed_files": 35,
+    "changed_sources_preserved_before_fix": [
+      "quantum_latent/final_data.py",
+      "tests/test_stage7_data.py",
+      "tests/test_stage7_runner.py",
+      "tests/test_stage7_verify.py",
+      "tools/run_stage7.py",
+      "tools/verify_stage7.py"
+    ]
+  },
+  "preserved_experiment_hashes": {
+    "work/stage7-final-20261101/run-01/results.json": "1914aded2fd09438c3a1647b3d3466525744bc5ecd661a98ed520cb394a5d86f",
+    "work/stage7-final-20261101/run-01/completion.json": "3d79a4ee4713091245d93eefdadc5d4f42a23c9233e1a771cfb772c3a5e30c39",
+    "work/stage7-final-20261101/summary/summary.json": "14715d8383902c8d512c08b43ba2339b78b77f88297d872a03e8b6801efe0bd8",
+    "work/stage7-final-20261101/summary/metrics.csv": "b29d7271c132b8b35ef03270d2ee378422273b2a5bf4edc11b678393220c0170",
+    "work/stage7-final-20261101/summary/contrasts.csv": "18f10bac3e97f1034951d1916dafaa013554fb39a4f4877201a8d57866a180c0",
+    "work/stage7-frozen-20261101/seal.json": "92d28e2f4500957c29a7eb573c6eab19fa9065adfa239dddcf9ff8cf510fa1b3",
+    "work/stage7-audit-20261101/check-verifier.py": "bacc71b7e6a4326eaa0e59791f7a931c3303579eeacf88822d3b3e82e685d62f",
+    "work/stage7-audit-20261101/verifier-review.json": "d6ff96e19bb8f40f5516054aa960919aa3d268a8475a476f775e5bceaef1ff59",
+    "data/final-stage7-20261101/arrays.npz": "c3b64770677b4d38164d8490504f2a2ff899288ac8e3dd1e021c1699158c66b5",
+    "data/final-stage7-20261101/manifest.json": "9f685773e0b4403eafa3c9b19d2591ccbfefcc1073afff2ba2d9235299fe25d5",
+    "data/final-stage7-20261101/generation.json": "d4575ad73f6fecb2973248de582b9cb37f69c290c5583ae8ee7a0eccc35886b5"
+  },
+  "evidence_sha256": {
+    "artifact-verification.json": "cca5f346cd9ce1620a59ece4a6e2f27ec6778de430f648ba93fb8e2298c39a2c",
+    "artifact-verification.log": "242308c75c4401ab43bae1274cd2502baea28af37c7a4b48606456f45944cb15",
+    "check-counterexamples.py": "6f54834d992c15d0ce34a7695baa30388d1f2dbfcb01d04c39f16f6a3353c1c7",
+    "check-revision.py": "53a7107b789ccb09d1aa206d2b81fe9a9ea77e6087d52267537f236e1bdc473b",
+    "counterexamples.json": "25592fb677f5d47da6643c4019378a2d2b07b66af3de9e3642852edcd6d301d2",
+    "counterexamples.log": "9a37fce448c57a1c36487d125b8d6829370c39e70b365802f8b29f332f718c56",
+    "pilot-tests.log": "fbc43ff63f8b4fcef8a3ba64629c9366c8e87d22b1909d8531c8190b5d03fe25",
+    "preflight.json": "16fb548e29ecf7c11a52ff57190265bb1b4557fd8e90d4d0298f897bf5c518b3",
+    "revision-verification-initial.log": "50ad2aede2591501e16d56427f3b2a8089bb74be58a46507db0fdeba6f3d6131",
+    "revision-verification.json": "3543dca98f6f842d2543d7318761173fdbaecc837fa6570b0853f7b04569bbaf",
+    "revision-verification.log": "3543dca98f6f842d2543d7318761173fdbaecc837fa6570b0853f7b04569bbaf",
+    "revision.json": "b50fee011ecf22c27c815904e8cfaddc95dc8522f1b875d15f88315ec1733504",
+    "runner-tests.log": "b260f507ada34e010d1d982963c4f21b42e924d1e212ed91fcb4d9cd94517725",
+    "unit-tests.log": "fbca4bbb8ef94934a147e4e7eeec81d21566d20304343e4daa0cf6fae88e01bd",
+    "verifier-tests.log": "fde07dd1ffdc703091a5ece8e0a109898e32cca8b6ea9e22d344a297657a2442"
+  },
+  "initial_failed_check": {
+    "log": "revision-verification-initial.log",
+    "exit_code": 1,
+    "cause": "Auxiliary restored-runtime path comparison treated macOS /var and /private/var aliases as different.",
+    "resolution": "Resolve temporary path before comparison; rerun passed. No experiment artifacts changed."
+  },
+  "independent_review": {
+    "scope": "atomic write, exact revision allowlist, default evaluation gate, verifier bounds and metadata",
+    "new_blocking_findings": []
+  },
+  "remaining_known_findings": [],
+  "execution_scope": {
+    "new_training": false,
+    "refitting": false,
+    "new_final_data": false,
+    "new_final_evaluation": false,
+    "saved_final_forward_validation": true,
+    "historical_seal_check_only": true,
+    "stage8_started": false
+  },
+  "git": {
+    "branch": "main",
+    "head": "8b44444b65fa8f79e3837b2cfbdd010756e168f7",
+    "staged_files": [],
+    "committed_or_pushed": false
+  },
+  "limits": [
+    "The original pretest and seal describe the original final-evaluation implementation; the repair revision describes the later audit implementation.",
+    "Only six full MC forwards were rechecked by each artifact verification; all 60 raw MC records receive algebraic, shape and bound checks.",
+    "No retraining, map fitting, new final evaluation or high-order quadrature repeated."
+  ]
+}
