@@ -1,0 +1,69 @@
+{
+  "purpose": "stage8b_table2_independent_data_review",
+  "review_date_singapore": "2026-11-07",
+  "status": "passed",
+  "candidate": "report/tables/table2/run-01",
+  "section": "report/sections/04-2-physical-targets-and-baselines.md",
+  "scope": "Independent checks of saved table data, exporter, and Section 4.2 claims; no training, inference, model selection, or new scientific analysis.",
+  "source_values_exactly_matched_to_stage7_metrics": 96,
+  "display_cells_checked": 24,
+  "five_seed_mean_sd_cells_checked": 18,
+  "shared_single_value_cells_checked": 6,
+  "shared_standard_deviations_absent": true,
+  "mean_sd_recalculation": {
+    "maximum_mean_absolute_difference": 0.0,
+    "maximum_sd_absolute_difference": 0.0,
+    "tolerance": 1e-14
+  },
+  "selection": {
+    "physical_points": 36,
+    "snapshots_per_point": 256,
+    "vae_checkpoint": 200,
+    "random_encoder_epoch": null,
+    "shared_baseline_epochs": null,
+    "initialization_seeds": [
+      2026110101,
+      2026110102,
+      2026110103,
+      2026110104,
+      2026110105
+    ],
+    "metric_keys": [
+      "readout.final.rmse.C1",
+      "readout.final.rmse.C2",
+      "readout.final.rmse.m2"
+    ],
+    "units": "Original dimensionless physical-target RMSE; not standardized RMSE.",
+    "cohort_manifest_hash_link": "passed"
+  },
+  "manuscript_claim_checks": {
+    "same_width_target_ordering": "passed",
+    "short_C2_lower_in_three_of_five_paired_seeds": "passed",
+    "direct_lower_than_all_75_vae_seed_target_results_at_200": "passed",
+    "pca_versus_full_mean_target_specific_ordering": "passed",
+    "random_encoder_versus_short_w32_mean_target_specific_ordering": "passed",
+    "embedded_table_matches_export": "passed"
+  },
+  "baseline_semantics_review": "Random encoder weights are untrained but ridge is fitted; PCA projection and five-moment ridge are fitted on development data; direct uses known observable definitions without a fitted readout; final evaluation uses frozen maps.",
+  "exporter_review": "Correct entity, epoch, target and baseline-kind selection; exact original metrics cross-check; complete five-seed groups; no shared SD invented; output refuses overwrite.",
+  "reexport_byte_identical_artifacts": [
+    "table2.md",
+    "source-data.csv",
+    "group-summary.csv",
+    "manifest.json"
+  ],
+  "manifest_hash_check": "passed",
+  "issues": [],
+  "inputs_sha256": {
+    "tools/build_report_table2.py": "e903d68f4742159cd278f0ba02ed7b6c84afc6c4b10e8e8f6f97376a2a80dda0",
+    "report/sections/04-2-physical-targets-and-baselines.md": "61779f15767ddd1189e34512480ee4c04b7d749641cd4471d911d4c1a683d8f2",
+    "work/stage7-final-20261101/summary/summary.json": "14715d8383902c8d512c08b43ba2339b78b77f88297d872a03e8b6801efe0bd8",
+    "work/stage7-final-20261101/summary/metrics.csv": "b29d7271c132b8b35ef03270d2ee378422273b2a5bf4edc11b678393220c0170",
+    "data/final-stage7-20261101/manifest.json": "9f685773e0b4403eafa3c9b19d2591ccbfefcc1073afff2ba2d9235299fe25d5",
+    "report/tables/table2/run-01/source-data.csv": "2f9e4aadf72a207b2e9ba06c65bdb287e54d96691d06c236362bd7837d3267f8",
+    "report/tables/table2/run-01/group-summary.csv": "021adba0ec52c3972d44e3428f89f24bdc9337c86ae53ba3def528910ec17977",
+    "report/tables/table2/run-01/table2.md": "59a8e75e06526761812fdbca9e302fb9b7066b7ba417889e377919e9b0bac74f",
+    "report/tables/table2/run-01/manifest.json": "71243667c02e218abb7fb3bcc3dee8ad4d7e950054324e64247bd26476287b17"
+  },
+  "limits": "Text and data checked. PDF pagination and visual table layout are reviewed separately after report rendering."
+}

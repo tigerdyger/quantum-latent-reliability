@@ -1,0 +1,935 @@
+{
+  "date_local": "2026-11-08",
+  "scope": "Nine existing research/method papers and four software citations; metadata verification only in this unit. Prior reading boundaries remain in original receipts.",
+  "ordered_keys": [
+    "deSchoulepnikoff2025",
+    "Moller2026",
+    "Alemi2018",
+    "Gulrajani2017",
+    "Chen2017",
+    "Zhang2022",
+    "Kingma2014",
+    "Kingma2015",
+    "Ansel2024",
+    "Harris2020",
+    "Virtanen2020",
+    "Hunter2007",
+    "He2019"
+  ],
+  "entries": [
+    {
+      "key": "deSchoulepnikoff2025",
+      "type": "article",
+      "fields": {
+        "author": "de Schoulepnikoff, Paulin and Muñoz-Gil, Gorka and Nautrup, Hendrik Poulsen and Briegel, Hans J.",
+        "title": "{Interpretable representation learning of quantum data enabled by probabilistic variational autoencoders}",
+        "year": "2025",
+        "doi": "10.1103/cwb8-y25k",
+        "url": "https://doi.org/10.1103/cwb8-y25k",
+        "journal": "Physical Review A",
+        "volume": "112",
+        "number": "6",
+        "eid": "062423"
+      },
+      "metadata_sources": [
+        "https://api.crossref.org/works/10.1103/cwb8-y25k"
+      ],
+      "display_authors": [
+        [
+          "Paulin",
+          "de Schoulepnikoff"
+        ],
+        [
+          "Gorka",
+          "Muñoz-Gil"
+        ],
+        [
+          "Hendrik Poulsen",
+          "Nautrup"
+        ],
+        [
+          "Hans J.",
+          "Briegel"
+        ]
+      ],
+      "notes": [
+        "Article number stored in eid; it is not a page range."
+      ]
+    },
+    {
+      "key": "Moller2026",
+      "type": "article",
+      "fields": {
+        "author": "Møller, Frederik and Fernández-Fernández, Gabriel and Schweigler, Thomas and de Schoulepnikoff, Paulin and Schmiedmayer, Jörg and Muñoz-Gil, Gorka",
+        "title": "{Learning minimal representations of many-body physics from snapshots of a quantum simulator}",
+        "year": "2026",
+        "doi": "10.1103/r7pj-gl7r",
+        "url": "https://doi.org/10.1103/r7pj-gl7r",
+        "journal": "Physical Review Research",
+        "volume": "8",
+        "number": "2",
+        "eid": "023094"
+      },
+      "metadata_sources": [
+        "https://api.crossref.org/works/10.1103/r7pj-gl7r"
+      ],
+      "display_authors": [
+        [
+          "Frederik",
+          "Møller"
+        ],
+        [
+          "Gabriel",
+          "Fernández-Fernández"
+        ],
+        [
+          "Thomas",
+          "Schweigler"
+        ],
+        [
+          "Paulin",
+          "de Schoulepnikoff"
+        ],
+        [
+          "Jörg",
+          "Schmiedmayer"
+        ],
+        [
+          "Gorka",
+          "Muñoz-Gil"
+        ]
+      ],
+      "notes": [
+        "Article number stored in eid; it is not a page range."
+      ]
+    },
+    {
+      "key": "Alemi2018",
+      "type": "inproceedings",
+      "fields": {
+        "title": "Fixing a Broken {ELBO}",
+        "author": "Alemi, Alexander and Poole, Ben and Fischer, Ian and Dillon, Joshua and Saurous, Rif A. and Murphy, Kevin",
+        "booktitle": "Proceedings of the 35th International Conference on Machine Learning",
+        "pages": "159--168",
+        "year": "2018",
+        "volume": "80",
+        "series": "Proceedings of Machine Learning Research",
+        "publisher": "PMLR",
+        "url": "https://proceedings.mlr.press/v80/alemi18a.html"
+      },
+      "metadata_sources": [
+        "https://proceedings.mlr.press/v80/alemi18a.html"
+      ],
+      "display_authors": [
+        [
+          "Alexander",
+          "Alemi"
+        ],
+        [
+          "Ben",
+          "Poole"
+        ],
+        [
+          "Ian",
+          "Fischer"
+        ],
+        [
+          "Joshua",
+          "Dillon"
+        ],
+        [
+          "Rif A.",
+          "Saurous"
+        ],
+        [
+          "Kevin",
+          "Murphy"
+        ]
+      ],
+      "notes": [
+        "Official software/publisher BibTeX extracted."
+      ]
+    },
+    {
+      "key": "Gulrajani2017",
+      "type": "inproceedings",
+      "fields": {
+        "author": "Gulrajani, Ishaan and Kumar, Kundan and Ahmed, Faruk and Taiga, Adrien Ali and Visin, Francesco and Vazquez, David and Courville, Aaron",
+        "title": "{PixelVAE: A Latent Variable Model for Natural Images}",
+        "year": "2017",
+        "url": "https://arxiv.org/abs/1611.05013v1",
+        "booktitle": "International Conference on Learning Representations (ICLR)"
+      },
+      "metadata_sources": [
+        "https://arxiv.org/abs/1611.05013v1",
+        "https://ishaan.io/"
+      ],
+      "display_authors": [
+        [
+          "Ishaan",
+          "Gulrajani"
+        ],
+        [
+          "Kundan",
+          "Kumar"
+        ],
+        [
+          "Faruk",
+          "Ahmed"
+        ],
+        [
+          "Adrien Ali",
+          "Taiga"
+        ],
+        [
+          "Francesco",
+          "Visin"
+        ],
+        [
+          "David",
+          "Vazquez"
+        ],
+        [
+          "Aaron",
+          "Courville"
+        ]
+      ],
+      "notes": [
+        "Conference year used rather than first arXiv submission year; URL retains the version previously read. No conference DOI or page range was assigned from these sources.",
+        "ICLR 2017 confirmed by first-author publication list and OpenReview PDF search index. Direct OpenReview access required browser verification; the published PDF was not reread."
+      ]
+    },
+    {
+      "key": "Chen2017",
+      "type": "inproceedings",
+      "fields": {
+        "author": "Chen, Xi and Kingma, Diederik P. and Salimans, Tim and Duan, Yan and Dhariwal, Prafulla and Schulman, John and Sutskever, Ilya and Abbeel, Pieter",
+        "title": "{Variational Lossy Autoencoder}",
+        "year": "2017",
+        "url": "https://arxiv.org/abs/1611.02731v2",
+        "booktitle": "International Conference on Learning Representations (ICLR)"
+      },
+      "metadata_sources": [
+        "https://arxiv.org/abs/1611.02731v2"
+      ],
+      "display_authors": [
+        [
+          "Xi",
+          "Chen"
+        ],
+        [
+          "Diederik P.",
+          "Kingma"
+        ],
+        [
+          "Tim",
+          "Salimans"
+        ],
+        [
+          "Yan",
+          "Duan"
+        ],
+        [
+          "Prafulla",
+          "Dhariwal"
+        ],
+        [
+          "John",
+          "Schulman"
+        ],
+        [
+          "Ilya",
+          "Sutskever"
+        ],
+        [
+          "Pieter",
+          "Abbeel"
+        ]
+      ],
+      "notes": [
+        "Conference year used rather than first arXiv submission year; URL retains the version previously read. No conference DOI or page range was assigned from these sources."
+      ]
+    },
+    {
+      "key": "Zhang2022",
+      "type": "misc",
+      "fields": {
+        "author": "Zhang, Mingtian and Xiao, Tim Z. and Paige, Brooks and Barber, David",
+        "title": "{Improving VAE-based Representation Learning}",
+        "year": "2022",
+        "url": "https://arxiv.org/abs/2205.14539v1",
+        "howpublished": "arXiv preprint",
+        "eprint": "2205.14539",
+        "archivePrefix": "arXiv",
+        "doi": "10.48550/arXiv.2205.14539"
+      },
+      "metadata_sources": [
+        "https://arxiv.org/abs/2205.14539v1",
+        "https://timx.me/publications/"
+      ],
+      "display_authors": [
+        [
+          "Mingtian",
+          "Zhang"
+        ],
+        [
+          "Tim Z.",
+          "Xiao"
+        ],
+        [
+          "Brooks",
+          "Paige"
+        ],
+        [
+          "David",
+          "Barber"
+        ]
+      ],
+      "notes": [
+        "Current arXiv record and coauthor publication list support the preprint citation. Targeted search did not establish a later publication; no claim of exhaustive absence."
+      ]
+    },
+    {
+      "key": "Kingma2014",
+      "type": "inproceedings",
+      "fields": {
+        "author": "Kingma, Diederik P. and Welling, Max",
+        "title": "{Auto-Encoding Variational Bayes}",
+        "year": "2014",
+        "url": "https://arxiv.org/abs/1312.6114v11",
+        "booktitle": "International Conference on Learning Representations (ICLR)"
+      },
+      "metadata_sources": [
+        "https://arxiv.org/abs/1312.6114v11",
+        "https://iclr.cc/archive/2014/old-site/conference-proceedings.html"
+      ],
+      "display_authors": [
+        [
+          "Diederik P.",
+          "Kingma"
+        ],
+        [
+          "Max",
+          "Welling"
+        ]
+      ],
+      "notes": [
+        "Conference year used rather than first arXiv submission year; URL retains the version previously read. No conference DOI or page range was assigned from these sources."
+      ]
+    },
+    {
+      "key": "Kingma2015",
+      "type": "inproceedings",
+      "fields": {
+        "author": "Kingma, Diederik P. and Ba, Jimmy",
+        "title": "{Adam: A Method for Stochastic Optimization}",
+        "year": "2015",
+        "url": "https://arxiv.org/abs/1412.6980v9",
+        "booktitle": "International Conference on Learning Representations (ICLR)"
+      },
+      "metadata_sources": [
+        "https://arxiv.org/abs/1412.6980v9",
+        "https://blog.iclr.cc/2025/04/14/announcing-the-test-of-time-award-winners-from-iclr-2015/"
+      ],
+      "display_authors": [
+        [
+          "Diederik P.",
+          "Kingma"
+        ],
+        [
+          "Jimmy",
+          "Ba"
+        ]
+      ],
+      "notes": [
+        "Conference year used rather than first arXiv submission year; URL retains the version previously read. No conference DOI or page range was assigned from these sources."
+      ]
+    },
+    {
+      "key": "Ansel2024",
+      "type": "inproceedings",
+      "fields": {
+        "author": "Ansel, Jason and Yang, Edward and He, Horace and Gimelshein, Natalia and Jain, Animesh and Voznesensky, Michael and Bao, Bin and Bell, Peter and Berard, David and Burovski, Evgeni and Chauhan, Geeta and Chourdia, Anjali and Constable, Will and Desmaison, Alban and DeVito, Zachary and Ellison, Elias and Feng, Will and Gong, Jiong and Gschwind, Michael and Hirsh, Brian and Huang, Sherlock and Kalambarkar, Kshiteej and Kirsch, Laurent and Lazos, Michael and Lezcano, Mario and Liang, Yanbo and Liang, Jason and Lu, Yinghai and Luk, CK and Maher, Bert and Pan, Yunjie and Puhrsch, Christian and Reso, Matthias and Saroufim, Mark and Siraichi, Marcos Yukio and Suk, Helen and Suo, Michael and Tillet, Phil and Wang, Eikan and Wang, Xiaodong and Wen, William and Zhang, Shunting and Zhao, Xu and Zhou, Keren and Zou, Richard and Mathews, Ajit and Chanan, Gregory and Wu, Peng and Chintala, Soumith",
+        "title": "{PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode Transformation and Graph Compilation}",
+        "year": "2024",
+        "doi": "10.1145/3620665.3640366",
+        "url": "https://doi.org/10.1145/3620665.3640366",
+        "booktitle": "Proceedings of the 29th ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 2",
+        "pages": "929--947",
+        "publisher": "ACM"
+      },
+      "metadata_sources": [
+        "https://raw.githubusercontent.com/pytorch/pytorch/main/CITATION.cff",
+        "https://docs.pytorch.org/assets/pytorch2-2.pdf",
+        "https://api.crossref.org/works/10.1145/3620665.3640366"
+      ],
+      "display_authors": [
+        [
+          "Jason",
+          "Ansel"
+        ],
+        [
+          "Edward",
+          "Yang"
+        ],
+        [
+          "Horace",
+          "He"
+        ],
+        [
+          "Natalia",
+          "Gimelshein"
+        ],
+        [
+          "Animesh",
+          "Jain"
+        ],
+        [
+          "Michael",
+          "Voznesensky"
+        ],
+        [
+          "Bin",
+          "Bao"
+        ],
+        [
+          "Peter",
+          "Bell"
+        ],
+        [
+          "David",
+          "Berard"
+        ],
+        [
+          "Evgeni",
+          "Burovski"
+        ],
+        [
+          "Geeta",
+          "Chauhan"
+        ],
+        [
+          "Anjali",
+          "Chourdia"
+        ],
+        [
+          "Will",
+          "Constable"
+        ],
+        [
+          "Alban",
+          "Desmaison"
+        ],
+        [
+          "Zachary",
+          "DeVito"
+        ],
+        [
+          "Elias",
+          "Ellison"
+        ],
+        [
+          "Will",
+          "Feng"
+        ],
+        [
+          "Jiong",
+          "Gong"
+        ],
+        [
+          "Michael",
+          "Gschwind"
+        ],
+        [
+          "Brian",
+          "Hirsh"
+        ],
+        [
+          "Sherlock",
+          "Huang"
+        ],
+        [
+          "Kshiteej",
+          "Kalambarkar"
+        ],
+        [
+          "Laurent",
+          "Kirsch"
+        ],
+        [
+          "Michael",
+          "Lazos"
+        ],
+        [
+          "Mario",
+          "Lezcano"
+        ],
+        [
+          "Yanbo",
+          "Liang"
+        ],
+        [
+          "Jason",
+          "Liang"
+        ],
+        [
+          "Yinghai",
+          "Lu"
+        ],
+        [
+          "CK",
+          "Luk"
+        ],
+        [
+          "Bert",
+          "Maher"
+        ],
+        [
+          "Yunjie",
+          "Pan"
+        ],
+        [
+          "Christian",
+          "Puhrsch"
+        ],
+        [
+          "Matthias",
+          "Reso"
+        ],
+        [
+          "Mark",
+          "Saroufim"
+        ],
+        [
+          "Marcos Yukio",
+          "Siraichi"
+        ],
+        [
+          "Helen",
+          "Suk"
+        ],
+        [
+          "Michael",
+          "Suo"
+        ],
+        [
+          "Phil",
+          "Tillet"
+        ],
+        [
+          "Eikan",
+          "Wang"
+        ],
+        [
+          "Xiaodong",
+          "Wang"
+        ],
+        [
+          "William",
+          "Wen"
+        ],
+        [
+          "Shunting",
+          "Zhang"
+        ],
+        [
+          "Xu",
+          "Zhao"
+        ],
+        [
+          "Keren",
+          "Zhou"
+        ],
+        [
+          "Richard",
+          "Zou"
+        ],
+        [
+          "Ajit",
+          "Mathews"
+        ],
+        [
+          "Gregory",
+          "Chanan"
+        ],
+        [
+          "Peng",
+          "Wu"
+        ],
+        [
+          "Soumith",
+          "Chintala"
+        ]
+      ],
+      "notes": [
+        "Official preferred-citation author order retained; Crossref author order differs after Helen Suk. Page range from publisher-deposited Crossref metadata. Citation acknowledges framework use; project code does not invoke torch.compile."
+      ]
+    },
+    {
+      "key": "Harris2020",
+      "type": "article",
+      "fields": {
+        "title": "Array programming with {NumPy}",
+        "author": "Charles R. Harris and K. Jarrod Millman and St{\\'{e}}fan J. van der Walt and Ralf Gommers and Pauli Virtanen and David Cournapeau and Eric Wieser and Julian Taylor and Sebastian Berg and Nathaniel J. Smith and Robert Kern and Matti Picus and Stephan Hoyer and Marten H. van Kerkwijk and Matthew Brett and Allan Haldane and Jaime Fern{\\'{a}}ndez del R{\\'{i}}o and Mark Wiebe and Pearu Peterson and Pierre G{\\'{e}}rard-Marchant and Kevin Sheppard and Tyler Reddy and Warren Weckesser and Hameer Abbasi and Christoph Gohlke and Travis E. Oliphant",
+        "year": "2020",
+        "journal": "Nature",
+        "volume": "585",
+        "number": "7825",
+        "pages": "357--362",
+        "doi": "10.1038/s41586-020-2649-2",
+        "publisher": "Springer Science and Business Media {LLC}",
+        "url": "https://doi.org/10.1038/s41586-020-2649-2"
+      },
+      "metadata_sources": [
+        "https://numpy.org/citing-numpy/",
+        "https://api.crossref.org/works/10.1038/s41586-020-2649-2"
+      ],
+      "display_authors": [
+        [
+          "Charles R.",
+          "Harris"
+        ],
+        [
+          "K. Jarrod",
+          "Millman"
+        ],
+        [
+          "Stéfan J.",
+          "van der Walt"
+        ],
+        [
+          "Ralf",
+          "Gommers"
+        ],
+        [
+          "Pauli",
+          "Virtanen"
+        ],
+        [
+          "David",
+          "Cournapeau"
+        ],
+        [
+          "Eric",
+          "Wieser"
+        ],
+        [
+          "Julian",
+          "Taylor"
+        ],
+        [
+          "Sebastian",
+          "Berg"
+        ],
+        [
+          "Nathaniel J.",
+          "Smith"
+        ],
+        [
+          "Robert",
+          "Kern"
+        ],
+        [
+          "Matti",
+          "Picus"
+        ],
+        [
+          "Stephan",
+          "Hoyer"
+        ],
+        [
+          "Marten H.",
+          "van Kerkwijk"
+        ],
+        [
+          "Matthew",
+          "Brett"
+        ],
+        [
+          "Allan",
+          "Haldane"
+        ],
+        [
+          "Jaime Fernández",
+          "del Río"
+        ],
+        [
+          "Mark",
+          "Wiebe"
+        ],
+        [
+          "Pearu",
+          "Peterson"
+        ],
+        [
+          "Pierre",
+          "Gérard-Marchant"
+        ],
+        [
+          "Kevin",
+          "Sheppard"
+        ],
+        [
+          "Tyler",
+          "Reddy"
+        ],
+        [
+          "Warren",
+          "Weckesser"
+        ],
+        [
+          "Hameer",
+          "Abbasi"
+        ],
+        [
+          "Christoph",
+          "Gohlke"
+        ],
+        [
+          "Travis E.",
+          "Oliphant"
+        ]
+      ],
+      "notes": [
+        "Official software/publisher BibTeX extracted."
+      ]
+    },
+    {
+      "key": "Virtanen2020",
+      "type": "article",
+      "fields": {
+        "author": "Virtanen, Pauli and Gommers, Ralf and Oliphant, Travis E. and Haberland, Matt and Reddy, Tyler and Cournapeau, David and Burovski, Evgeni and Peterson, Pearu and Weckesser, Warren and Bright, Jonathan and {van der Walt}, St{\\'e}fan J. and Brett, Matthew and Wilson, Joshua and Millman, K. Jarrod and Mayorov, Nikolay and Nelson, Andrew R. J. and Jones, Eric and Kern, Robert and Larson, Eric and Carey, C J and Polat, {\\.I}lhan and Feng, Yu and Moore, Eric W. and {VanderPlas}, Jake and Laxalde, Denis and Perktold, Josef and Cimrman, Robert and Henriksen, Ian and Quintero, E. A. and Harris, Charles R. and Archibald, Anne M. and Ribeiro, Ant{\\^o}nio H. and Pedregosa, Fabian and {van Mulbregt}, Paul and {SciPy 1.0 Contributors}",
+        "title": "{SciPy} 1.0: Fundamental Algorithms for Scientific Computing in {Python}",
+        "journal": "Nature Methods",
+        "year": "2020",
+        "volume": "17",
+        "pages": "261--272",
+        "adsurl": "https://rdcu.be/b08Wh",
+        "doi": "10.1038/s41592-019-0686-2",
+        "url": "https://doi.org/10.1038/s41592-019-0686-2"
+      },
+      "metadata_sources": [
+        "https://scipy.org/citing-scipy/"
+      ],
+      "display_authors": [
+        [
+          "Pauli",
+          "Virtanen"
+        ]
+      ],
+      "notes": [
+        "Official software/publisher BibTeX extracted.",
+        "SciPy contributor group retained as recommended by the software project."
+      ]
+    },
+    {
+      "key": "Hunter2007",
+      "type": "article",
+      "fields": {
+        "author": "Hunter, John D.",
+        "title": "{Matplotlib}: A {2D} Graphics Environment",
+        "journal": "Computing in Science \\& Engineering",
+        "volume": "9",
+        "number": "3",
+        "pages": "90--95",
+        "publisher": "IEEE COMPUTER SOC",
+        "doi": "10.1109/MCSE.2007.55",
+        "year": "2007",
+        "url": "https://doi.org/10.1109/MCSE.2007.55"
+      },
+      "metadata_sources": [
+        "https://matplotlib.org/stable/project/citing.html",
+        "https://api.crossref.org/works/10.1109/MCSE.2007.55"
+      ],
+      "display_authors": [
+        [
+          "John D.",
+          "Hunter"
+        ]
+      ],
+      "notes": [
+        "Official software/publisher BibTeX extracted."
+      ]
+    },
+    {
+      "key": "He2019",
+      "type": "inproceedings",
+      "fields": {
+        "author": "He, Junxian and Spokoyny, Daniel and Neubig, Graham and Berg-Kirkpatrick, Taylor",
+        "title": "{Lagging Inference Networks and Posterior Collapse in Variational Autoencoders}",
+        "year": "2019",
+        "url": "https://arxiv.org/abs/1901.05534v2",
+        "booktitle": "International Conference on Learning Representations (ICLR)"
+      },
+      "metadata_sources": [
+        "https://arxiv.org/abs/1901.05534v2"
+      ],
+      "display_authors": [
+        [
+          "Junxian",
+          "He"
+        ],
+        [
+          "Daniel",
+          "Spokoyny"
+        ],
+        [
+          "Graham",
+          "Neubig"
+        ],
+        [
+          "Taylor",
+          "Berg-Kirkpatrick"
+        ]
+      ],
+      "notes": [
+        "Conference year used rather than first arXiv submission year; URL retains the version previously read. No conference DOI or page range was assigned from these sources."
+      ]
+    }
+  ],
+  "citation_locations": [
+    {
+      "section": "report/sections/01-introduction.md",
+      "line": 3,
+      "label": "quantum spin snapshots",
+      "url": "https://doi.org/10.1103/cwb8-y25k",
+      "key": "deSchoulepnikoff2025"
+    },
+    {
+      "section": "report/sections/01-introduction.md",
+      "line": 3,
+      "label": "continuous phase trajectories",
+      "url": "https://doi.org/10.1103/r7pj-gl7r",
+      "key": "Moller2026"
+    },
+    {
+      "section": "report/sections/01-introduction.md",
+      "line": 5,
+      "label": "Alemi et al.",
+      "url": "https://proceedings.mlr.press/v80/alemi18a.html",
+      "key": "Alemi2018"
+    },
+    {
+      "section": "report/sections/02-existing-techniques.md",
+      "line": 3,
+      "label": "PixelVAE",
+      "url": "https://arxiv.org/abs/1611.05013v1",
+      "key": "Gulrajani2017"
+    },
+    {
+      "section": "report/sections/02-existing-techniques.md",
+      "line": 3,
+      "label": "Chen et al.",
+      "url": "https://arxiv.org/abs/1611.02731v2",
+      "key": "Chen2017"
+    },
+    {
+      "section": "report/sections/02-existing-techniques.md",
+      "line": 5,
+      "label": "Zhang et al.",
+      "url": "https://arxiv.org/abs/2205.14539v1",
+      "key": "Zhang2022"
+    },
+    {
+      "section": "report/sections/02-existing-techniques.md",
+      "line": 5,
+      "label": "Alemi et al.",
+      "url": "https://proceedings.mlr.press/v80/alemi18a.html",
+      "key": "Alemi2018"
+    },
+    {
+      "section": "report/sections/02-existing-techniques.md",
+      "line": 7,
+      "label": "de Schoulepnikoff et al.",
+      "url": "https://doi.org/10.1103/cwb8-y25k",
+      "key": "deSchoulepnikoff2025"
+    },
+    {
+      "section": "report/sections/02-existing-techniques.md",
+      "line": 7,
+      "label": "Møller et al.",
+      "url": "https://doi.org/10.1103/r7pj-gl7r",
+      "key": "Moller2026"
+    },
+    {
+      "section": "report/sections/03-2-models-and-context-controls.md",
+      "line": 3,
+      "label": "Kingma and Welling",
+      "url": "https://arxiv.org/abs/1312.6114v11",
+      "key": "Kingma2014"
+    },
+    {
+      "section": "report/sections/03-2-models-and-context-controls.md",
+      "line": 13,
+      "label": "Zhang et al.",
+      "url": "https://arxiv.org/abs/2205.14539v1",
+      "key": "Zhang2022"
+    },
+    {
+      "section": "report/sections/03-3-training-protocol.md",
+      "line": 3,
+      "label": "Adam",
+      "url": "https://arxiv.org/abs/1412.6980v9",
+      "key": "Kingma2015"
+    },
+    {
+      "section": "report/sections/03-3-training-protocol.md",
+      "line": 9,
+      "label": "PyTorch",
+      "url": "https://doi.org/10.1145/3620665.3640366",
+      "key": "Ansel2024"
+    },
+    {
+      "section": "report/sections/03-3-training-protocol.md",
+      "line": 9,
+      "label": "NumPy",
+      "url": "https://doi.org/10.1038/s41586-020-2649-2",
+      "key": "Harris2020"
+    },
+    {
+      "section": "report/sections/03-3-training-protocol.md",
+      "line": 9,
+      "label": "SciPy",
+      "url": "https://doi.org/10.1038/s41592-019-0686-2",
+      "key": "Virtanen2020"
+    },
+    {
+      "section": "report/sections/03-3-training-protocol.md",
+      "line": 9,
+      "label": "Matplotlib",
+      "url": "https://doi.org/10.1109/MCSE.2007.55",
+      "key": "Hunter2007"
+    },
+    {
+      "section": "report/sections/05-discussion.md",
+      "line": 3,
+      "label": "Chen et al.",
+      "url": "https://arxiv.org/abs/1611.02731v2",
+      "key": "Chen2017"
+    },
+    {
+      "section": "report/sections/05-discussion.md",
+      "line": 3,
+      "label": "Alemi et al.",
+      "url": "https://proceedings.mlr.press/v80/alemi18a.html",
+      "key": "Alemi2018"
+    },
+    {
+      "section": "report/sections/05-discussion.md",
+      "line": 5,
+      "label": "Zhang et al.",
+      "url": "https://arxiv.org/abs/2205.14539v1",
+      "key": "Zhang2022"
+    },
+    {
+      "section": "report/sections/05-discussion.md",
+      "line": 9,
+      "label": "He et al.",
+      "url": "https://arxiv.org/abs/1901.05534v2",
+      "key": "He2019"
+    }
+  ],
+  "software_paragraph": "Models were implemented and trained with [PyTorch](https://doi.org/10.1145/3620665.3640366). We used [NumPy](https://doi.org/10.1038/s41586-020-2649-2) for exact diagonalization, array calculations and linear probes, [SciPy](https://doi.org/10.1038/s41592-019-0686-2) for Gauss–Hermite quadrature nodes and weights, and [Matplotlib](https://doi.org/10.1109/MCSE.2007.55) for figures.",
+  "bibliography_style": "Numbered, first appearance; full author metadata in BibTeX, et al. for more than six authors in the reading copy.",
+  "assembly_note": "Source hyperlinks retained in section drafts. Citation locations map them to BibTeX keys for later PDF assembly."
+}

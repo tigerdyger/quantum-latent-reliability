@@ -1,0 +1,1129 @@
+{
+  "purpose": "stage8b_section43_saved_evidence_check",
+  "status": "passed",
+  "scope": "Saved final 256-shot readout; no training, inference, new statistical tests or model selection.",
+  "checks": {
+    "context_contrasts": 16,
+    "paired_values_checked": 80,
+    "contrast_csv_values_checked": 80,
+    "unique_aggregate_seed_values_checked": 120,
+    "maximum_absolute_differences": {
+      "pair_difference": 0.0,
+      "mean": 0.0,
+      "sample_sd_ddof1": 0.0
+    },
+    "summary_tolerance": 1e-14
+  },
+  "physical_points": 36,
+  "shots_per_point": 256,
+  "seeds": [
+    2026110101,
+    2026110102,
+    2026110103,
+    2026110104,
+    2026110105
+  ],
+  "checkpoint_roles": {
+    "200": "primary",
+    "400": "budget_sensitivity"
+  },
+  "contrasts": [
+    {
+      "contrast_id": "context:same_width:full_w32:200:readout.final.mean_standardized_rmse:factorized_w32:200:readout.final.mean_standardized_rmse",
+      "family": "context",
+      "panel": "same_width",
+      "lhs": {
+        "entity": "full_w32",
+        "epoch": 200,
+        "metric": "readout.final.mean_standardized_rmse"
+      },
+      "rhs": {
+        "entity": "factorized_w32",
+        "epoch": 200,
+        "metric": "readout.final.mean_standardized_rmse"
+      },
+      "pairing": "same_training_seed",
+      "rhs_shared_reference": false,
+      "shared_baseline": false,
+      "direction": "lower_error_is_better",
+      "sign_counts": {
+        "negative": 1,
+        "zero": 0,
+        "positive": 4,
+        "unavailable": 0
+      },
+      "status": "complete",
+      "n_valid": 5,
+      "n_expected": 5,
+      "missing_seeds": [],
+      "seed_values": [
+        {
+          "seed": 2026110101,
+          "value": 0.1501231339643949
+        },
+        {
+          "seed": 2026110102,
+          "value": 0.11791699224591495
+        },
+        {
+          "seed": 2026110103,
+          "value": 0.1514369183680385
+        },
+        {
+          "seed": 2026110104,
+          "value": -0.009250630868740922
+        },
+        {
+          "seed": 2026110105,
+          "value": 0.04887603256683182
+        }
+      ],
+      "mean": 0.09182048925528785,
+      "sample_sd_ddof1": 0.07016755331341604
+    },
+    {
+      "contrast_id": "context:same_width:full_w32:200:readout.final.rmse.C1:factorized_w32:200:readout.final.rmse.C1",
+      "family": "context",
+      "panel": "same_width",
+      "lhs": {
+        "entity": "full_w32",
+        "epoch": 200,
+        "metric": "readout.final.rmse.C1"
+      },
+      "rhs": {
+        "entity": "factorized_w32",
+        "epoch": 200,
+        "metric": "readout.final.rmse.C1"
+      },
+      "pairing": "same_training_seed",
+      "rhs_shared_reference": false,
+      "shared_baseline": false,
+      "direction": "lower_error_is_better",
+      "sign_counts": {
+        "negative": 1,
+        "zero": 0,
+        "positive": 4,
+        "unavailable": 0
+      },
+      "status": "complete",
+      "n_valid": 5,
+      "n_expected": 5,
+      "missing_seeds": [],
+      "seed_values": [
+        {
+          "seed": 2026110101,
+          "value": 0.033260336817039576
+        },
+        {
+          "seed": 2026110102,
+          "value": 0.026499761633821707
+        },
+        {
+          "seed": 2026110103,
+          "value": 0.022884756303358563
+        },
+        {
+          "seed": 2026110104,
+          "value": -0.002148748461681921
+        },
+        {
+          "seed": 2026110105,
+          "value": 0.010116567994409485
+        }
+      ],
+      "mean": 0.01812253485738948,
+      "sample_sd_ddof1": 0.014115861314023698
+    },
+    {
+      "contrast_id": "context:same_width:full_w32:200:readout.final.rmse.C2:factorized_w32:200:readout.final.rmse.C2",
+      "family": "context",
+      "panel": "same_width",
+      "lhs": {
+        "entity": "full_w32",
+        "epoch": 200,
+        "metric": "readout.final.rmse.C2"
+      },
+      "rhs": {
+        "entity": "factorized_w32",
+        "epoch": 200,
+        "metric": "readout.final.rmse.C2"
+      },
+      "pairing": "same_training_seed",
+      "rhs_shared_reference": false,
+      "shared_baseline": false,
+      "direction": "lower_error_is_better",
+      "sign_counts": {
+        "negative": 2,
+        "zero": 0,
+        "positive": 3,
+        "unavailable": 0
+      },
+      "status": "complete",
+      "n_valid": 5,
+      "n_expected": 5,
+      "missing_seeds": [],
+      "seed_values": [
+        {
+          "seed": 2026110101,
+          "value": 0.01728815022136565
+        },
+        {
+          "seed": 2026110102,
+          "value": -0.005637149214014453
+        },
+        {
+          "seed": 2026110103,
+          "value": 0.018764294246427282
+        },
+        {
+          "seed": 2026110104,
+          "value": -0.003307678940727629
+        },
+        {
+          "seed": 2026110105,
+          "value": 0.005743928839832421
+        }
+      ],
+      "mean": 0.006570309030576654,
+      "sample_sd_ddof1": 0.011300940034015742
+    },
+    {
+      "contrast_id": "context:same_width:full_w32:200:readout.final.rmse.m2:factorized_w32:200:readout.final.rmse.m2",
+      "family": "context",
+      "panel": "same_width",
+      "lhs": {
+        "entity": "full_w32",
+        "epoch": 200,
+        "metric": "readout.final.rmse.m2"
+      },
+      "rhs": {
+        "entity": "factorized_w32",
+        "epoch": 200,
+        "metric": "readout.final.rmse.m2"
+      },
+      "pairing": "same_training_seed",
+      "rhs_shared_reference": false,
+      "shared_baseline": false,
+      "direction": "lower_error_is_better",
+      "sign_counts": {
+        "negative": 1,
+        "zero": 0,
+        "positive": 4,
+        "unavailable": 0
+      },
+      "status": "complete",
+      "n_valid": 5,
+      "n_expected": 5,
+      "missing_seeds": [],
+      "seed_values": [
+        {
+          "seed": 2026110101,
+          "value": 0.034928746431340335
+        },
+        {
+          "seed": 2026110102,
+          "value": 0.03907117059850411
+        },
+        {
+          "seed": 2026110103,
+          "value": 0.045965510730333246
+        },
+        {
+          "seed": 2026110104,
+          "value": -0.0006395721593173663
+        },
+        {
+          "seed": 2026110105,
+          "value": 0.012071380217327076
+        }
+      ],
+      "mean": 0.02627944716363748,
+      "sample_sd_ddof1": 0.019700776841718972
+    },
+    {
+      "contrast_id": "context:same_width:full_w32:400:readout.final.mean_standardized_rmse:factorized_w32:400:readout.final.mean_standardized_rmse",
+      "family": "context",
+      "panel": "same_width",
+      "lhs": {
+        "entity": "full_w32",
+        "epoch": 400,
+        "metric": "readout.final.mean_standardized_rmse"
+      },
+      "rhs": {
+        "entity": "factorized_w32",
+        "epoch": 400,
+        "metric": "readout.final.mean_standardized_rmse"
+      },
+      "pairing": "same_training_seed",
+      "rhs_shared_reference": false,
+      "shared_baseline": false,
+      "direction": "lower_error_is_better",
+      "sign_counts": {
+        "negative": 0,
+        "zero": 0,
+        "positive": 5,
+        "unavailable": 0
+      },
+      "status": "complete",
+      "n_valid": 5,
+      "n_expected": 5,
+      "missing_seeds": [],
+      "seed_values": [
+        {
+          "seed": 2026110101,
+          "value": 0.39162144110509167
+        },
+        {
+          "seed": 2026110102,
+          "value": 0.004850360922422303
+        },
+        {
+          "seed": 2026110103,
+          "value": 0.19802494820723962
+        },
+        {
+          "seed": 2026110104,
+          "value": 0.09385863542179165
+        },
+        {
+          "seed": 2026110105,
+          "value": 0.04211463097002188
+        }
+      ],
+      "mean": 0.14609400332531342,
+      "sample_sd_ddof1": 0.15529854779881633
+    },
+    {
+      "contrast_id": "context:same_width:full_w32:400:readout.final.rmse.C1:factorized_w32:400:readout.final.rmse.C1",
+      "family": "context",
+      "panel": "same_width",
+      "lhs": {
+        "entity": "full_w32",
+        "epoch": 400,
+        "metric": "readout.final.rmse.C1"
+      },
+      "rhs": {
+        "entity": "factorized_w32",
+        "epoch": 400,
+        "metric": "readout.final.rmse.C1"
+      },
+      "pairing": "same_training_seed",
+      "rhs_shared_reference": false,
+      "shared_baseline": false,
+      "direction": "lower_error_is_better",
+      "sign_counts": {
+        "negative": 0,
+        "zero": 0,
+        "positive": 5,
+        "unavailable": 0
+      },
+      "status": "complete",
+      "n_valid": 5,
+      "n_expected": 5,
+      "missing_seeds": [],
+      "seed_values": [
+        {
+          "seed": 2026110101,
+          "value": 0.06905733915806442
+        },
+        {
+          "seed": 2026110102,
+          "value": 0.013954936422543949
+        },
+        {
+          "seed": 2026110103,
+          "value": 0.040963427396034945
+        },
+        {
+          "seed": 2026110104,
+          "value": 0.026152344744625425
+        },
+        {
+          "seed": 2026110105,
+          "value": 0.00039320410271374145
+        }
+      ],
+      "mean": 0.030104250364796494,
+      "sample_sd_ddof1": 0.026431179604568283
+    },
+    {
+      "contrast_id": "context:same_width:full_w32:400:readout.final.rmse.C2:factorized_w32:400:readout.final.rmse.C2",
+      "family": "context",
+      "panel": "same_width",
+      "lhs": {
+        "entity": "full_w32",
+        "epoch": 400,
+        "metric": "readout.final.rmse.C2"
+      },
+      "rhs": {
+        "entity": "factorized_w32",
+        "epoch": 400,
+        "metric": "readout.final.rmse.C2"
+      },
+      "pairing": "same_training_seed",
+      "rhs_shared_reference": false,
+      "shared_baseline": false,
+      "direction": "lower_error_is_better",
+      "sign_counts": {
+        "negative": 3,
+        "zero": 0,
+        "positive": 2,
+        "unavailable": 0
+      },
+      "status": "complete",
+      "n_valid": 5,
+      "n_expected": 5,
+      "missing_seeds": [],
+      "seed_values": [
+        {
+          "seed": 2026110101,
+          "value": 0.11230013976474056
+        },
+        {
+          "seed": 2026110102,
+          "value": -0.02241071400858096
+        },
+        {
+          "seed": 2026110103,
+          "value": 0.04718505106076702
+        },
+        {
+          "seed": 2026110104,
+          "value": -0.013798584782308956
+        },
+        {
+          "seed": 2026110105,
+          "value": -0.013886126297805057
+        }
+      ],
+      "mean": 0.02187795314736252,
+      "sample_sd_ddof1": 0.05772779186216132
+    },
+    {
+      "contrast_id": "context:same_width:full_w32:400:readout.final.rmse.m2:factorized_w32:400:readout.final.rmse.m2",
+      "family": "context",
+      "panel": "same_width",
+      "lhs": {
+        "entity": "full_w32",
+        "epoch": 400,
+        "metric": "readout.final.rmse.m2"
+      },
+      "rhs": {
+        "entity": "factorized_w32",
+        "epoch": 400,
+        "metric": "readout.final.rmse.m2"
+      },
+      "pairing": "same_training_seed",
+      "rhs_shared_reference": false,
+      "shared_baseline": false,
+      "direction": "lower_error_is_better",
+      "sign_counts": {
+        "negative": 0,
+        "zero": 0,
+        "positive": 5,
+        "unavailable": 0
+      },
+      "status": "complete",
+      "n_valid": 5,
+      "n_expected": 5,
+      "missing_seeds": [],
+      "seed_values": [
+        {
+          "seed": 2026110101,
+          "value": 0.06819898773664945
+        },
+        {
+          "seed": 2026110102,
+          "value": 0.001561586079260019
+        },
+        {
+          "seed": 2026110103,
+          "value": 0.03394964514974852
+        },
+        {
+          "seed": 2026110104,
+          "value": 0.03145104661318934
+        },
+        {
+          "seed": 2026110105,
+          "value": 0.031226708927234816
+        }
+      ],
+      "mean": 0.03327759490121643,
+      "sample_sd_ddof1": 0.02362944644201579
+    },
+    {
+      "contrast_id": "context:matched_effective:full_w32:200:readout.final.mean_standardized_rmse:factorized_w60:200:readout.final.mean_standardized_rmse",
+      "family": "context",
+      "panel": "matched_effective",
+      "lhs": {
+        "entity": "full_w32",
+        "epoch": 200,
+        "metric": "readout.final.mean_standardized_rmse"
+      },
+      "rhs": {
+        "entity": "factorized_w60",
+        "epoch": 200,
+        "metric": "readout.final.mean_standardized_rmse"
+      },
+      "pairing": "same_training_seed",
+      "rhs_shared_reference": false,
+      "shared_baseline": false,
+      "direction": "lower_error_is_better",
+      "sign_counts": {
+        "negative": 0,
+        "zero": 0,
+        "positive": 5,
+        "unavailable": 0
+      },
+      "status": "complete",
+      "n_valid": 5,
+      "n_expected": 5,
+      "missing_seeds": [],
+      "seed_values": [
+        {
+          "seed": 2026110101,
+          "value": 0.15505480110157105
+        },
+        {
+          "seed": 2026110102,
+          "value": 0.1321300349566932
+        },
+        {
+          "seed": 2026110103,
+          "value": 0.11956222853038076
+        },
+        {
+          "seed": 2026110104,
+          "value": 0.017268713595531338
+        },
+        {
+          "seed": 2026110105,
+          "value": 0.055349222961563305
+        }
+      ],
+      "mean": 0.09587300022914794,
+      "sample_sd_ddof1": 0.057443555035482576
+    },
+    {
+      "contrast_id": "context:matched_effective:full_w32:200:readout.final.rmse.C1:factorized_w60:200:readout.final.rmse.C1",
+      "family": "context",
+      "panel": "matched_effective",
+      "lhs": {
+        "entity": "full_w32",
+        "epoch": 200,
+        "metric": "readout.final.rmse.C1"
+      },
+      "rhs": {
+        "entity": "factorized_w60",
+        "epoch": 200,
+        "metric": "readout.final.rmse.C1"
+      },
+      "pairing": "same_training_seed",
+      "rhs_shared_reference": false,
+      "shared_baseline": false,
+      "direction": "lower_error_is_better",
+      "sign_counts": {
+        "negative": 0,
+        "zero": 0,
+        "positive": 5,
+        "unavailable": 0
+      },
+      "status": "complete",
+      "n_valid": 5,
+      "n_expected": 5,
+      "missing_seeds": [],
+      "seed_values": [
+        {
+          "seed": 2026110101,
+          "value": 0.03416987038904949
+        },
+        {
+          "seed": 2026110102,
+          "value": 0.02760301090537043
+        },
+        {
+          "seed": 2026110103,
+          "value": 0.016300089025904796
+        },
+        {
+          "seed": 2026110104,
+          "value": 0.003701072230871908
+        },
+        {
+          "seed": 2026110105,
+          "value": 0.011225806758630635
+        }
+      ],
+      "mean": 0.01859996986196545,
+      "sample_sd_ddof1": 0.012299608067017775
+    },
+    {
+      "contrast_id": "context:matched_effective:full_w32:200:readout.final.rmse.C2:factorized_w60:200:readout.final.rmse.C2",
+      "family": "context",
+      "panel": "matched_effective",
+      "lhs": {
+        "entity": "full_w32",
+        "epoch": 200,
+        "metric": "readout.final.rmse.C2"
+      },
+      "rhs": {
+        "entity": "factorized_w60",
+        "epoch": 200,
+        "metric": "readout.final.rmse.C2"
+      },
+      "pairing": "same_training_seed",
+      "rhs_shared_reference": false,
+      "shared_baseline": false,
+      "direction": "lower_error_is_better",
+      "sign_counts": {
+        "negative": 0,
+        "zero": 0,
+        "positive": 5,
+        "unavailable": 0
+      },
+      "status": "complete",
+      "n_valid": 5,
+      "n_expected": 5,
+      "missing_seeds": [],
+      "seed_values": [
+        {
+          "seed": 2026110101,
+          "value": 0.01970859445107675
+        },
+        {
+          "seed": 2026110102,
+          "value": 0.007968795920225355
+        },
+        {
+          "seed": 2026110103,
+          "value": 0.011302478453222825
+        },
+        {
+          "seed": 2026110104,
+          "value": 0.005326931605399779
+        },
+        {
+          "seed": 2026110105,
+          "value": 0.008273491258322357
+        }
+      ],
+      "mean": 0.010516058337649414,
+      "sample_sd_ddof1": 0.005558009220186094
+    },
+    {
+      "contrast_id": "context:matched_effective:full_w32:200:readout.final.rmse.m2:factorized_w60:200:readout.final.rmse.m2",
+      "family": "context",
+      "panel": "matched_effective",
+      "lhs": {
+        "entity": "full_w32",
+        "epoch": 200,
+        "metric": "readout.final.rmse.m2"
+      },
+      "rhs": {
+        "entity": "factorized_w60",
+        "epoch": 200,
+        "metric": "readout.final.rmse.m2"
+      },
+      "pairing": "same_training_seed",
+      "rhs_shared_reference": false,
+      "shared_baseline": false,
+      "direction": "lower_error_is_better",
+      "sign_counts": {
+        "negative": 0,
+        "zero": 0,
+        "positive": 5,
+        "unavailable": 0
+      },
+      "status": "complete",
+      "n_valid": 5,
+      "n_expected": 5,
+      "missing_seeds": [],
+      "seed_values": [
+        {
+          "seed": 2026110101,
+          "value": 0.035113757868319134
+        },
+        {
+          "seed": 2026110102,
+          "value": 0.037094877996657394
+        },
+        {
+          "seed": 2026110103,
+          "value": 0.04040770654342574
+        },
+        {
+          "seed": 2026110104,
+          "value": 0.0020612862460746284
+        },
+        {
+          "seed": 2026110105,
+          "value": 0.012811639090237966
+        }
+      ],
+      "mean": 0.025497853548942972,
+      "sample_sd_ddof1": 0.017025517851680043
+    },
+    {
+      "contrast_id": "context:matched_effective:full_w32:400:readout.final.mean_standardized_rmse:factorized_w60:400:readout.final.mean_standardized_rmse",
+      "family": "context",
+      "panel": "matched_effective",
+      "lhs": {
+        "entity": "full_w32",
+        "epoch": 400,
+        "metric": "readout.final.mean_standardized_rmse"
+      },
+      "rhs": {
+        "entity": "factorized_w60",
+        "epoch": 400,
+        "metric": "readout.final.mean_standardized_rmse"
+      },
+      "pairing": "same_training_seed",
+      "rhs_shared_reference": false,
+      "shared_baseline": false,
+      "direction": "lower_error_is_better",
+      "sign_counts": {
+        "negative": 0,
+        "zero": 0,
+        "positive": 5,
+        "unavailable": 0
+      },
+      "status": "complete",
+      "n_valid": 5,
+      "n_expected": 5,
+      "missing_seeds": [],
+      "seed_values": [
+        {
+          "seed": 2026110101,
+          "value": 0.3912832457794462
+        },
+        {
+          "seed": 2026110102,
+          "value": 0.012139804043200197
+        },
+        {
+          "seed": 2026110103,
+          "value": 0.17316340079006362
+        },
+        {
+          "seed": 2026110104,
+          "value": 0.1059935414341798
+        },
+        {
+          "seed": 2026110105,
+          "value": 0.03349440783641755
+        }
+      ],
+      "mean": 0.14321487997666146,
+      "sample_sd_ddof1": 0.1525118959225064
+    },
+    {
+      "contrast_id": "context:matched_effective:full_w32:400:readout.final.rmse.C1:factorized_w60:400:readout.final.rmse.C1",
+      "family": "context",
+      "panel": "matched_effective",
+      "lhs": {
+        "entity": "full_w32",
+        "epoch": 400,
+        "metric": "readout.final.rmse.C1"
+      },
+      "rhs": {
+        "entity": "factorized_w60",
+        "epoch": 400,
+        "metric": "readout.final.rmse.C1"
+      },
+      "pairing": "same_training_seed",
+      "rhs_shared_reference": false,
+      "shared_baseline": false,
+      "direction": "lower_error_is_better",
+      "sign_counts": {
+        "negative": 1,
+        "zero": 0,
+        "positive": 4,
+        "unavailable": 0
+      },
+      "status": "complete",
+      "n_valid": 5,
+      "n_expected": 5,
+      "missing_seeds": [],
+      "seed_values": [
+        {
+          "seed": 2026110101,
+          "value": 0.06597118763902886
+        },
+        {
+          "seed": 2026110102,
+          "value": 0.01082230714939772
+        },
+        {
+          "seed": 2026110103,
+          "value": 0.035433286667361966
+        },
+        {
+          "seed": 2026110104,
+          "value": 0.025039379400067598
+        },
+        {
+          "seed": 2026110105,
+          "value": -0.0006813443574410771
+        }
+      ],
+      "mean": 0.027316963299683014,
+      "sample_sd_ddof1": 0.025598779589484894
+    },
+    {
+      "contrast_id": "context:matched_effective:full_w32:400:readout.final.rmse.C2:factorized_w60:400:readout.final.rmse.C2",
+      "family": "context",
+      "panel": "matched_effective",
+      "lhs": {
+        "entity": "full_w32",
+        "epoch": 400,
+        "metric": "readout.final.rmse.C2"
+      },
+      "rhs": {
+        "entity": "factorized_w60",
+        "epoch": 400,
+        "metric": "readout.final.rmse.C2"
+      },
+      "pairing": "same_training_seed",
+      "rhs_shared_reference": false,
+      "shared_baseline": false,
+      "direction": "lower_error_is_better",
+      "sign_counts": {
+        "negative": 3,
+        "zero": 0,
+        "positive": 2,
+        "unavailable": 0
+      },
+      "status": "complete",
+      "n_valid": 5,
+      "n_expected": 5,
+      "missing_seeds": [],
+      "seed_values": [
+        {
+          "seed": 2026110101,
+          "value": 0.11846306502665352
+        },
+        {
+          "seed": 2026110102,
+          "value": -0.009054710710565197
+        },
+        {
+          "seed": 2026110103,
+          "value": 0.03935687846946197
+        },
+        {
+          "seed": 2026110104,
+          "value": -0.001599462371540003
+        },
+        {
+          "seed": 2026110105,
+          "value": -0.01787910597858952
+        }
+      ],
+      "mean": 0.025857332887084153,
+      "sample_sd_ddof1": 0.056222019340124545
+    },
+    {
+      "contrast_id": "context:matched_effective:full_w32:400:readout.final.rmse.m2:factorized_w60:400:readout.final.rmse.m2",
+      "family": "context",
+      "panel": "matched_effective",
+      "lhs": {
+        "entity": "full_w32",
+        "epoch": 400,
+        "metric": "readout.final.rmse.m2"
+      },
+      "rhs": {
+        "entity": "factorized_w60",
+        "epoch": 400,
+        "metric": "readout.final.rmse.m2"
+      },
+      "pairing": "same_training_seed",
+      "rhs_shared_reference": false,
+      "shared_baseline": false,
+      "direction": "lower_error_is_better",
+      "sign_counts": {
+        "negative": 0,
+        "zero": 0,
+        "positive": 5,
+        "unavailable": 0
+      },
+      "status": "complete",
+      "n_valid": 5,
+      "n_expected": 5,
+      "missing_seeds": [],
+      "seed_values": [
+        {
+          "seed": 2026110101,
+          "value": 0.06749768136957446
+        },
+        {
+          "seed": 2026110102,
+          "value": 0.0005599335612905751
+        },
+        {
+          "seed": 2026110103,
+          "value": 0.03130038656035062
+        },
+        {
+          "seed": 2026110104,
+          "value": 0.03162591777086086
+        },
+        {
+          "seed": 2026110105,
+          "value": 0.030195835875607722
+        }
+      ],
+      "mean": 0.03223595102753685,
+      "sample_sd_ddof1": 0.023728512387611648
+    }
+  ],
+  "seed104_same_width_200_differences": {
+    "readout.final.mean_standardized_rmse": -0.009250630868740922,
+    "readout.final.rmse.C1": -0.002148748461681921,
+    "readout.final.rmse.C2": -0.003307678940727629,
+    "readout.final.rmse.m2": -0.0006395721593173663
+  },
+  "full_lower_C2_seeds_at_400": {
+    "same_width": [
+      2026110102,
+      2026110104,
+      2026110105
+    ],
+    "matched_effective": [
+      2026110102,
+      2026110104,
+      2026110105
+    ]
+  },
+  "model_configs": [
+    {
+      "id": "factorized_w32",
+      "context": 0,
+      "latent_dim": 2,
+      "encoder_width": 32,
+      "decoder_width": 32,
+      "parameter_counts": {
+        "allocated": 4556,
+        "effective": 2508,
+        "encoder_allocated": 1476,
+        "encoder_effective": 1476,
+        "decoder_allocated": 3080,
+        "decoder_effective": 1032
+      }
+    },
+    {
+      "id": "short_w32",
+      "context": 2,
+      "latent_dim": 2,
+      "encoder_width": 32,
+      "decoder_width": 32,
+      "parameter_counts": {
+        "allocated": 4556,
+        "effective": 2924,
+        "encoder_allocated": 1476,
+        "encoder_effective": 1476,
+        "decoder_allocated": 3080,
+        "decoder_effective": 1448
+      }
+    },
+    {
+      "id": "full_w32",
+      "context": 7,
+      "latent_dim": 2,
+      "encoder_width": 32,
+      "decoder_width": 32,
+      "parameter_counts": {
+        "allocated": 4556,
+        "effective": 3404,
+        "encoder_allocated": 1476,
+        "encoder_effective": 1476,
+        "decoder_allocated": 3080,
+        "decoder_effective": 1928
+      }
+    },
+    {
+      "id": "factorized_w60",
+      "context": 0,
+      "latent_dim": 2,
+      "encoder_width": 32,
+      "decoder_width": 60,
+      "parameter_counts": {
+        "allocated": 7244,
+        "effective": 3404,
+        "encoder_allocated": 1476,
+        "encoder_effective": 1476,
+        "decoder_allocated": 5768,
+        "decoder_effective": 1928
+      }
+    },
+    {
+      "id": "short_w43",
+      "context": 2,
+      "latent_dim": 2,
+      "encoder_width": 32,
+      "decoder_width": 43,
+      "parameter_counts": {
+        "allocated": 5612,
+        "effective": 3419,
+        "encoder_allocated": 1476,
+        "encoder_effective": 1476,
+        "decoder_allocated": 4136,
+        "decoder_effective": 1943
+      }
+    }
+  ],
+  "comparison_panels": {
+    "same_width": [
+      "factorized_w32",
+      "short_w32",
+      "full_w32",
+      "ar_w32"
+    ],
+    "matched_effective": [
+      "factorized_w60",
+      "short_w43",
+      "full_w32"
+    ]
+  },
+  "shared_full_checkpoints": [
+    {
+      "run_id": "core-full_w32-seed2026110101",
+      "model_id": "full_w32",
+      "seed": 2026110101,
+      "epoch": 200,
+      "sha256": "fa97e911757472ff1888138766e63902913deb94066ea013f608bbed19d7aa69",
+      "probe_sha256": "d3e35ba5ddc19d0b3ef04b4fd59c9eae4fdb047771b6a18899ce9b8ce6c3cf66"
+    },
+    {
+      "run_id": "core-full_w32-seed2026110101",
+      "model_id": "full_w32",
+      "seed": 2026110101,
+      "epoch": 400,
+      "sha256": "ba668d2a996ad4b776fc72e0c67a8fab9999103ccc50081bf995ce967cb91b88",
+      "probe_sha256": "59c44c90956160a45f4fa2db2ad39213b30f8428e71378ad81cb6275242934bd"
+    },
+    {
+      "run_id": "core-full_w32-seed2026110102",
+      "model_id": "full_w32",
+      "seed": 2026110102,
+      "epoch": 200,
+      "sha256": "a9ce6b8adeac8f7920550a12c1c7819d00cc21e1038bf848f435351a2da32479",
+      "probe_sha256": "f3e095c9530fba3e9792a30736612b057998672cb50cb912bcd4c989530fb06f"
+    },
+    {
+      "run_id": "core-full_w32-seed2026110102",
+      "model_id": "full_w32",
+      "seed": 2026110102,
+      "epoch": 400,
+      "sha256": "d146c114725f1af77f5de873a9e20359055fd6fbbe40657b89a080bf5f41deaf",
+      "probe_sha256": "d2ecf37be63b2052ae2562580d04eb64562417f0b6a197aeef6c04bf374223a6"
+    },
+    {
+      "run_id": "core-full_w32-seed2026110103",
+      "model_id": "full_w32",
+      "seed": 2026110103,
+      "epoch": 200,
+      "sha256": "dc1f6916c431bb29b858fbc955943307c478d53c03be9c17229498e95764ec88",
+      "probe_sha256": "31a581d9b7edb87f3313cadd52c9fb78d7dd2de296c0d673669af4f12f7bd14b"
+    },
+    {
+      "run_id": "core-full_w32-seed2026110103",
+      "model_id": "full_w32",
+      "seed": 2026110103,
+      "epoch": 400,
+      "sha256": "ef9d5ea3bfc34abda8c6aea0af3fb78b51c8ed3c383c3676b1b2fbd50a573758",
+      "probe_sha256": "18a70f4727f0f68aa6548f9fc41422f73b94f5461a0985f6bdf818b6c61c1284"
+    },
+    {
+      "run_id": "core-full_w32-seed2026110104",
+      "model_id": "full_w32",
+      "seed": 2026110104,
+      "epoch": 200,
+      "sha256": "81949603933cdbd9b5b6371bbb9bb41a7b91173acc4c2fd0d4ae6d2563870312",
+      "probe_sha256": "9233ffea3356bce384c26889cc92fba17777fc233db179ba72e5ebd50e77d6f1"
+    },
+    {
+      "run_id": "core-full_w32-seed2026110104",
+      "model_id": "full_w32",
+      "seed": 2026110104,
+      "epoch": 400,
+      "sha256": "44918e996fe385d4d7c961ca799525ee4c376013826056700de6d0b1f57a2810",
+      "probe_sha256": "6d82e350cbf53a81b50b96e968a91c6bfc977a53f58273be0ece6066f51ec2f9"
+    },
+    {
+      "run_id": "core-full_w32-seed2026110105",
+      "model_id": "full_w32",
+      "seed": 2026110105,
+      "epoch": 200,
+      "sha256": "1f88522d3d947ba9314de917e27de84b77b9812b013e13d421a707cf0f2f07f1",
+      "probe_sha256": "5c88fa51bd1c0b716da25d47b44289c31089ed39f2181f33abca9b4454c93f0b"
+    },
+    {
+      "run_id": "core-full_w32-seed2026110105",
+      "model_id": "full_w32",
+      "seed": 2026110105,
+      "epoch": 400,
+      "sha256": "36b9636a1688f7a0acca2c1e6fa557070e1e3c911df9d77fb51c7e8d558cbba0",
+      "probe_sha256": "ea7851f752ebd4b5d14f4d4bf63bcd449de187c0dd88484ae2f32ff5b7740242"
+    }
+  ],
+  "capacity_scope": "Effective counts exclude permanently masked weights. Factorized_w60 and full_w32 both have 3404; decoder widths differ. These counts do not equate function classes or statistical capacity. Full checkpoints are reused across panels.",
+  "provenance": {
+    "seal_sha256": "92d28e2f4500957c29a7eb573c6eab19fa9065adfa239dddcf9ff8cf510fa1b3",
+    "core_results_sha256": "7a830e3f34e4b51d5c78dc950c90200876413f2b05f9d52230a589c927accc77",
+    "source_sha256": {
+      "quantum_latent/__init__.py": "88afeeec70ac493429a40236e6ed05ee664ab156626de79c1c34539272768449",
+      "quantum_latent/data.py": "b4e90ce68a5bc074b090ebaa35090eb9e8ca2dcc38649c2c02c88c1b3fc2a289",
+      "quantum_latent/physics.py": "26ae8e2dc4a6d0af5592ef64e873dff4355319467c65bf8a2631c4857dc69236",
+      "quantum_latent/models.py": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a",
+      "quantum_latent/training.py": "68290004cc356f46eae3b994681ffada87b00a5f6f0bcf947121794fbbb2fa00",
+      "quantum_latent/experiment.py": "c2665a6d61c22c453bec4b15e971c3184b156cd9869e476c4baaddc146a02fae",
+      "quantum_latent/evaluation.py": "4ade282b5ecc8b1f5b99993cd21938541769cba289a1d2b50d7b9ac93956c57d",
+      "quantum_latent/probes.py": "5f3338a0aabcc3778a6ccc82eab391dbf4d5360364b6a6eb76693857c1fb21dc",
+      "quantum_latent/protocol.py": "aad2e1ca6bd6542ec9baeb57c13aeba831b4a5a3e991c29d8699a45378393530",
+      "quantum_latent/freeze.py": "cb1287f7cef30d8898607f6f4c2bfd3a29a3aa3e54fefcf7106883076dbef0a6",
+      "tools/build_development_data.py": "76abb84013fecfc2699b2d951ee75c38b4c3fcfdf659d4e27ae0ebbae98ebdd6",
+      "tools/build_stage4_data.py": "3bdf6e5e6f2b0d211837793f17fe3bc532f5c8672a98faff1de9bce1c28bd38c",
+      "tools/check_stage3.py": "25e15f97031b73a43425653a43b5df66eef6a02a618f47d8aafc7c2f1ed6da3f",
+      "tools/check_stage4c.py": "12711ece33f5d8a9986deee25bc0c46ae89e22988efac8dc869d6d1c57ad93e0",
+      "tools/check_stage4d.py": "f6cc85fb2ffedd115394514064acdc16649ffea289c2f7e0b82eb2798da052e7",
+      "tools/freeze_protocol.py": "56ac253b63ac78dbc08b87ec739f9c460f7125b113ab1b449188c20ecd927dde",
+      "requirements-macos.in": "30527ff488a8c2726665cb8669d90032bfd1218405818a70ad66bd0cfd178bec",
+      "requirements-macos.lock": "f94b4ad33939deb8c4a5b9c377a2a53304c0933d0f6be72c8c3eebe6579646fe",
+      "tools/run_stage5.py": "6dafe4bcff5e96cdcd347ee47d3505e5b27f2677f26a760e0c1148ec792fb2d9",
+      "tools/run_stage6.py": "5c30b05675c9cda064e56e79e2ac2241caf0023c7c086c7694047337edd7c862",
+      "tools/summarize_stage5.py": "c8edc173e44861032a97cdae1d03c0b683d584c380515bfbd1ddb85b09bdaae8",
+      "tools/summarize_stage6.py": "2e4a06f62eea621d002166abeb7cf679da32c6e6762df1a316785e7a9e366b39",
+      "tools/verify_stage5.py": "ecd4b4af071d2de6ef8906ecd4e25036e609a4e94acdee936ad0d8adb1f2ae52",
+      "tools/verify_stage6.py": "873967240312f8a8a68574b1c2df8910c4a9dfdee7bbfce6162bb04f866b6627",
+      "quantum_latent/final_data.py": "f493d36989ce3492933443c70c3f3b2495823b8eb89c607f88aeff8cbd9d4a30",
+      "tools/run_stage7.py": "202781327ca17a98badb56f27b1cf0c1bf5d7eca13e32e2a67f33a6dbe9b4e0e",
+      "tools/summarize_stage7.py": "506da127384db72782295983451483cdaceafb1b5a3ceef0fd5ddd7f28739973",
+      "tools/verify_stage7.py": "f50093dadb980d06ae9668347fb63a9f20c36ae6a72486b99bc5899f95c285a4",
+      "tests/test_stage7_runner.py": "8ab3141198ada760c43fa216d108b7c3eca04b5814b3f9b71cbe2a8d486d7d8e",
+      "tests/test_stage7_data.py": "00e6e9547460d8965a978b4338a7cdfc6cddd1053d0e5469e4b1c32370350b0e",
+      "tests/test_stage7_summary.py": "5657d1403171763a64e6afb1c6da6397ca4b60fba524bbff7b9800f1f8d3a885",
+      "tests/test_stage7_boundaries.py": "629a1fa3ea85d7e63d889268e113ff2cbfde65e072ce4cdb46d94b1b695b7859",
+      "tests/test_stage7_verify.py": "6494c44b1085c787ee1b701193e1ebfcca70b2d562ea0517973b3dfb15030cef",
+      "tests/test_stage5_summary.py": "b778aa10b6a0335d2d85a3dc12fa9ef384af7fffc059b835e13077f2d6c03ff1",
+      "work/stage7-validation-20261101/check-development.py": "550fab25365429e814ef615388f4365a89bed9c58d25d526eec14489933c273b"
+    },
+    "final_data_manifest_sha256": "9f685773e0b4403eafa3c9b19d2591ccbfefcc1073afff2ba2d9235299fe25d5",
+    "results_sha256": "1914aded2fd09438c3a1647b3d3466525744bc5ecd661a98ed520cb394a5d86f",
+    "completion_sha256": "3d79a4ee4713091245d93eefdadc5d4f42a23c9233e1a771cfb772c3a5e30c39",
+    "summary_script_sha256": "506da127384db72782295983451483cdaceafb1b5a3ceef0fd5ddd7f28739973",
+    "metric_helper_sha256": "c8edc173e44861032a97cdae1d03c0b683d584c380515bfbd1ddb85b09bdaae8"
+  },
+  "source_sha256": {
+    "work/stage7-final-20261101/summary/summary.json": "14715d8383902c8d512c08b43ba2339b78b77f88297d872a03e8b6801efe0bd8",
+    "work/stage7-final-20261101/summary/metrics.csv": "b29d7271c132b8b35ef03270d2ee378422273b2a5bf4edc11b678393220c0170",
+    "work/stage7-final-20261101/summary/contrasts.csv": "18f10bac3e97f1034951d1916dafaa013554fb39a4f4877201a8d57866a180c0",
+    "work/stage4-frozen-v1.0/protocol-v1.0.json": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806",
+    "configs/stage4-draft.json": "aab8f16b3679515f8a1bf285ba6cbdb2b7ff6dfadacfe337368cce8372b9267e",
+    "data/final-stage7-20261101/manifest.json": "9f685773e0b4403eafa3c9b19d2591ccbfefcc1073afff2ba2d9235299fe25d5"
+  },
+  "script_sha256": "424204f6f70d9f15c795ec358b95c72f70f5f53b71390ef6b47fa14b4d154c4e",
+  "working_directory": "/Users/shaokang/workplace/quantum-latent-reliability",
+  "command": "/Users/shaokang/workplace/quantum-latent-reliability/.venv/bin/python work/stage8b-section43-20261107/check_evidence.py --output work/stage8b-section43-20261107/evidence.json",
+  "issues": []
+}

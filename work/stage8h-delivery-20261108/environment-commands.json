@@ -1,0 +1,41 @@
+[
+  {
+    "argv": [
+      "uv",
+      "venv",
+      "--python",
+      "3.12.13",
+      "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/venv"
+    ],
+    "exit_code": 0,
+    "seconds": 0.043046167,
+    "log": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/environment-1.log"
+  },
+  {
+    "argv": [
+      "uv",
+      "pip",
+      "sync",
+      "--python",
+      "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/venv/bin/python",
+      "requirements-macos.lock",
+      "--require-hashes",
+      "--offline"
+    ],
+    "exit_code": 0,
+    "seconds": 0.488090041,
+    "log": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/environment-2.log"
+  },
+  {
+    "argv": [
+      "uv",
+      "pip",
+      "check",
+      "--python",
+      "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/venv/bin/python"
+    ],
+    "exit_code": 0,
+    "seconds": 0.010850041999999949,
+    "log": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/environment-3.log"
+  }
+]

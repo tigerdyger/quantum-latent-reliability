@@ -1,0 +1,99 @@
+{
+  "purpose": "stage8b_figure3_independent_data_review",
+  "review_date_singapore": "2026-11-07",
+  "status": "passed",
+  "candidate": "report/figures/figure3/run-01",
+  "scope": "Saved paired values, plot artists and Section 4.4 claims checked; no training, new physical inference, significance testing or model selection.",
+  "paired_differences_exactly_checked": 54,
+  "original_warmup_constant_values_exactly_checked": 108,
+  "groups_checked": 18,
+  "comparators": "Warmup minus core_matched; CSV core rows restricted to seeds2026110101-2026110103.",
+  "source_checks": "Selected differences and source values equal saved Stage6 JSON aggregates and CSV records exactly.",
+  "mean_sd_recalculation_maximum_absolute_difference": {
+    "mean": 0.0,
+    "sample_sd_ddof1": 0.0
+  },
+  "scopes": {
+    "KL": "35 training point mixture",
+    "readout_and_latent": "7 development holdout points,256shots",
+    "warmup_final_test_used": false
+  },
+  "plot_checks": {
+    "seed_markers": 54,
+    "mean_sd_groups": 18,
+    "all_points_and_sd_inside_axes": true,
+    "negative_values_preserved": true,
+    "scales": "linear",
+    "xlimits": [
+      [
+        -0.07473501346200251,
+        0.0847987965688963
+      ],
+      [
+        -0.32638487126408094,
+        0.1282252639354623
+      ],
+      [
+        -4.187607301519203,
+        3.284444323000765
+      ]
+    ]
+  },
+  "manuscript_checks": {
+    "full_paired_readout_improvement_and_latent_increase_all_three_seeds_at_both_budgets": "passed",
+    "full_KL_mean_changes": "passed",
+    "short_readout_400_mean_worse_despite_two_seed_improvements": "passed",
+    "warmup_400_readout_means": {
+      "factorized_w32": 0.16368707384623632,
+      "short_w32": 0.2658094462195023,
+      "full_w32": 0.17770681785073014
+    },
+    "full_minus_factorized_400_target_means": {
+      "C2": -0.0009621628900534478,
+      "m2": -0.000592756093803562
+    },
+    "warmup_schedule_and_exclusion_from_final_evaluation": "passed"
+  },
+  "guard_probes": [
+    {
+      "case": "missing_contrast_seed",
+      "status": "rejected",
+      "message": "contrast must retain all three registered seed identities: ('full_w32', 200, 'readout.development_holdout.mean_standardized_rmse')"
+    },
+    {
+      "case": "wrong_rhs_schedule",
+      "status": "rejected",
+      "message": "duplicate or invalid paired contrast: ('full_w32', 200, 'readout.development_holdout.mean_standardized_rmse')"
+    },
+    {
+      "case": "wrong_contrast_mean",
+      "status": "rejected",
+      "message": "contrast mean disagrees with its paired seeds: ('full_w32', 200, 'readout.development_holdout.mean_standardized_rmse')"
+    },
+    {
+      "case": "wrong_constant_source_value",
+      "status": "rejected",
+      "message": "saved contrast disagrees with paired source values"
+    },
+    {
+      "case": "wrong_original_core_mean",
+      "status": "accepted_without_output_change",
+      "reason": "Original aggregate mean is unused; exported values and contrast statistics are independently checked from paired seeds."
+    }
+  ],
+  "manifest_inputs_dependencies_artifact_hashes": "passed",
+  "issues": [],
+  "input_sha256": {
+    "tools/plot_report_figure3.py": "265a1bc60bb64490f8fb78d4c33b4008196f69816565b54bc53cb575b7b93598",
+    "work/stage6-main-20261101/summary/summary.json": "1a0a678472065902ad645f850a854b481ebc6bfa53914c469cb01ec0c522a3f1",
+    "work/stage6-main-20261101/summary/metrics.csv": "0eb7b33d1d6877088bbe049bf0b9fcc17b5090386bcd8d35ecf87396ceef09dd",
+    "work/stage6-main-20261101/summary/contrasts.csv": "1d900b8b0b01eaef8402c51c2fddc242a0d86e2bcbd21c6afa0cdafe77e64036",
+    "report/sections/04-4-kl-warmup-sensitivity.md": "2ae0051e749e03561730d077dd10ddb9ccef59d2cbc289c6d4a1dce79939dabb",
+    "report/figures/figure3/run-01/seed-data.csv": "cbbdc95bd9c1fd826c189a19f0136e31609affd42b765e43321f555c86eb658d",
+    "report/figures/figure3/run-01/group-summary.csv": "b441e38d7bdff5cb1d7237ba733749f156e98548e0da60b0f2e1509451754107",
+    "report/figures/figure3/run-01/manifest.json": "4f17c07042baefcf907ce5faf0731a932b5399d9139665248e8dfba30254dfb0",
+    "tools/plot_stage6.py": "292d36c76a02e2ee1d1bf647346bb69383e3f88c1948de9fabdfe4237c12e194",
+    "tools/plot_report_figure2.py": "21599d3c972083c61edec421894bb2d5e88cf47c52b9016b5da331d108d9731d"
+  },
+  "limits": "Programmatic plot coordinates and bounds checked; full visual readability review is performed separately by root."
+}

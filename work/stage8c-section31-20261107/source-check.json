@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-11-07T14:02:56.692479+00:00",
+  "scope": "Stored source checks for Section 3.1; no eigensolve, sampling or model evaluation.",
+  "diagnostics": {
+    "development": {
+      "points": 49,
+      "snapshots_per_point": 256,
+      "target_max_abs_error": 0.0,
+      "min_gap": 0.005884973029557372,
+      "max_residual": 1.868701973014786e-14,
+      "max_norm_error": 1.9984014443252818e-15
+    },
+    "final": {
+      "points": 36,
+      "snapshots_per_point": 256,
+      "target_max_abs_error": 0.0,
+      "min_gap": 0.03004139751178414,
+      "max_residual": 2.245740825720811e-14,
+      "max_norm_error": 1.887379141862766e-15
+    }
+  },
+  "source_sha256": {
+    "work/stage4-frozen-v1.0/protocol-v1.0.json": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806",
+    "work/stage7-frozen-20261101/seal.json": "92d28e2f4500957c29a7eb573c6eab19fa9065adfa239dddcf9ff8cf510fa1b3",
+    "data/final-stage7-20261101/generation.json": "d4575ad73f6fecb2973248de582b9cb37f69c290c5583ae8ee7a0eccc35886b5",
+    "data/development-stage4c-20261031/manifest.json": "5460a5bf01e104d4b97be7897f68fd028b8bc21a128cf2c4b229c64a4560863b",
+    "data/development-stage4c-20261031/arrays.npz": "6349542ffa5ac1cc9c31e2b511eea69797c606dfe64e71b4937e91416cad495c",
+    "data/final-stage7-20261101/manifest.json": "9f685773e0b4403eafa3c9b19d2591ccbfefcc1073afff2ba2d9235299fe25d5",
+    "data/final-stage7-20261101/arrays.npz": "c3b64770677b4d38164d8490504f2a2ff899288ac8e3dd1e021c1699158c66b5"
+  },
+  "anchored_split": [
+    35,
+    7,
+    7
+  ],
+  "development_banks": 2,
+  "final_inside_training_hull": true,
+  "seal_precedes_generation": true
+}

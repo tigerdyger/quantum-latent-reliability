@@ -1,0 +1,97 @@
+[
+  {
+    "run": 1,
+    "attempts": [
+      {
+        "compiler": "texlive",
+        "exit_code": 12,
+        "command": [
+          "/Users/shaokang/.cache/codex-runtimes/codex-texlive/full/bin/universal-darwin/latexmk",
+          "-norc",
+          "-xelatex",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "-synctex=1",
+          "/Users/shaokang/workplace/quantum-latent-reliability/report/assembly/run-01/main.tex"
+        ]
+      }
+    ],
+    "full_result_ignored": "report/assembly/run-01/compile-result.json"
+  },
+  {
+    "run": 2,
+    "attempts": [
+      {
+        "compiler": "texlive",
+        "exit_code": 0,
+        "command": [
+          "/Users/shaokang/.cache/codex-runtimes/codex-texlive/full/bin/universal-darwin/latexmk",
+          "-norc",
+          "-xelatex",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "-synctex=1",
+          "/Users/shaokang/workplace/quantum-latent-reliability/report/assembly/run-02/main.tex"
+        ]
+      }
+    ],
+    "full_result_ignored": "report/assembly/run-02/compile-result.json"
+  },
+  {
+    "run": 3,
+    "attempts": [
+      {
+        "compiler": "texlive",
+        "exit_code": 0,
+        "command": [
+          "/Users/shaokang/.cache/codex-runtimes/codex-texlive/full/bin/universal-darwin/latexmk",
+          "-norc",
+          "-xelatex",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "-synctex=1",
+          "/Users/shaokang/workplace/quantum-latent-reliability/report/assembly/run-03/main.tex"
+        ]
+      }
+    ],
+    "full_result_ignored": "report/assembly/run-03/compile-result.json"
+  },
+  {
+    "run": 4,
+    "attempts": [
+      {
+        "compiler": "texlive",
+        "exit_code": 0,
+        "command": [
+          "/Users/shaokang/.cache/codex-runtimes/codex-texlive/full/bin/universal-darwin/latexmk",
+          "-norc",
+          "-xelatex",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "-synctex=1",
+          "/Users/shaokang/workplace/quantum-latent-reliability/report/assembly/run-04/main.tex"
+        ]
+      }
+    ],
+    "full_result_ignored": "report/assembly/run-04/compile-result.json"
+  },
+  {
+    "run": 5,
+    "attempts": [
+      {
+        "compiler": "texlive",
+        "exit_code": 0,
+        "command": [
+          "/Users/shaokang/.cache/codex-runtimes/codex-texlive/full/bin/universal-darwin/latexmk",
+          "-norc",
+          "-xelatex",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "-synctex=1",
+          "/Users/shaokang/workplace/quantum-latent-reliability/report/assembly/run-05/main.tex"
+        ]
+      }
+    ],
+    "full_result_ignored": "report/assembly/run-05/compile-result.json"
+  }
+]

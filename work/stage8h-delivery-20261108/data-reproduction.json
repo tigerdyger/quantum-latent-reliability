@@ -1,0 +1,21 @@
+{
+  "files": {
+    "protocol.json": {
+      "reproduced_sha256": "da56e1324886e7dfbea0f79da4253a1f130c28d791139683e699052b39895d0d",
+      "original_sha256": "da56e1324886e7dfbea0f79da4253a1f130c28d791139683e699052b39895d0d",
+      "byte_identical": true
+    },
+    "arrays.npz": {
+      "reproduced_sha256": "6349542ffa5ac1cc9c31e2b511eea69797c606dfe64e71b4937e91416cad495c",
+      "original_sha256": "6349542ffa5ac1cc9c31e2b511eea69797c606dfe64e71b4937e91416cad495c",
+      "byte_identical": true
+    },
+    "manifest.json": {
+      "reproduced_sha256": "5460a5bf01e104d4b97be7897f68fd028b8bc21a128cf2c4b229c64a4560863b",
+      "original_sha256": "5460a5bf01e104d4b97be7897f68fd028b8bc21a128cf2c4b229c64a4560863b",
+      "byte_identical": true
+    }
+  },
+  "stage5_inputs_accepted": true,
+  "planned_core_runs": 30
+}

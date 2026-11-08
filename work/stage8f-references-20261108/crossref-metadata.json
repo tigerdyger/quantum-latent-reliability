@@ -1,0 +1,1715 @@
+{
+  "deSchoulepnikoff2025": {
+    "url": "https://api.crossref.org/works/10.1103/cwb8-y25k",
+    "status": "success",
+    "metadata": {
+      "DOI": "10.1103/cwb8-y25k",
+      "title": [
+        "Interpretable representation learning of quantum data enabled by probabilistic variational autoencoders"
+      ],
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0008-8781-1901",
+          "authenticated-orcid": true,
+          "given": "Paulin",
+          "family": "de Schoulepnikoff",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/054pv6659",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "University of Innsbruck"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-9223-0660",
+          "authenticated-orcid": true,
+          "given": "Gorka",
+          "family": "Muñoz-Gil",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/054pv6659",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "University of Innsbruck"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7815-7006",
+          "authenticated-orcid": true,
+          "given": "Hendrik Poulsen",
+          "family": "Nautrup",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/054pv6659",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "University of Innsbruck"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9065-1565",
+          "authenticated-orcid": true,
+          "given": "Hans J.",
+          "family": "Briegel",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/054pv6659",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "University of Innsbruck"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Physical Review A"
+      ],
+      "volume": "112",
+      "issue": "6",
+      "article-number": "062423",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            12,
+            10
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            12,
+            10
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "publisher": "American Physical Society (APS)"
+    }
+  },
+  "Moller2026": {
+    "url": "https://api.crossref.org/works/10.1103/r7pj-gl7r",
+    "status": "success",
+    "metadata": {
+      "DOI": "10.1103/r7pj-gl7r",
+      "title": [
+        "Learning minimal representations of many-body physics from snapshots of a quantum simulator"
+      ],
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-5095-4393",
+          "authenticated-orcid": true,
+          "given": "Frederik",
+          "family": "Møller",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/03gnh5541",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Institute of Science and Technology Austria"
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/014cpn338",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Vienna Center for Quantum Science and Technology (VCQ)"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6719-8275",
+          "authenticated-orcid": true,
+          "given": "Gabriel",
+          "family": "Fernández-Fernández",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/03g5ew477",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "ICFO"
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/03g5ew477",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Institut de Ciències Fotòniques"
+            },
+            {
+              "name": "The Barcelona Institute of Science and Technology"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Thomas",
+          "family": "Schweigler",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/014cpn338",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Vienna Center for Quantum Science and Technology (VCQ)"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0008-8781-1901",
+          "authenticated-orcid": true,
+          "given": "Paulin",
+          "family": "de Schoulepnikoff",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/054pv6659",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "University of Innsbruck"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7799-5614",
+          "authenticated-orcid": true,
+          "given": "Jörg",
+          "family": "Schmiedmayer",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/014cpn338",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Vienna Center for Quantum Science and Technology (VCQ)"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-9223-0660",
+          "authenticated-orcid": true,
+          "given": "Gorka",
+          "family": "Muñoz-Gil",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/054pv6659",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "University of Innsbruck"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Physical Review Research"
+      ],
+      "volume": "8",
+      "issue": "2",
+      "article-number": "023094",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            29
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            29
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "publisher": "American Physical Society (APS)"
+    }
+  },
+  "Harris2020": {
+    "url": "https://api.crossref.org/works/10.1038/s41586-020-2649-2",
+    "status": "success",
+    "metadata": {
+      "DOI": "10.1038/s41586-020-2649-2",
+      "title": [
+        "Array programming with NumPy"
+      ],
+      "author": [
+        {
+          "given": "Charles R.",
+          "family": "Harris",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5263-5070",
+          "authenticated-orcid": false,
+          "given": "K. Jarrod",
+          "family": "Millman",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-9276-1891",
+          "authenticated-orcid": false,
+          "given": "Stéfan J.",
+          "family": "van der Walt",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-0300-3333",
+          "authenticated-orcid": false,
+          "given": "Ralf",
+          "family": "Gommers",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Pauli",
+          "family": "Virtanen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "David",
+          "family": "Cournapeau",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Eric",
+          "family": "Wieser",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Julian",
+          "family": "Taylor",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sebastian",
+          "family": "Berg",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Nathaniel J.",
+          "family": "Smith",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Robert",
+          "family": "Kern",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1771-9949",
+          "authenticated-orcid": false,
+          "given": "Matti",
+          "family": "Picus",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5207-0380",
+          "authenticated-orcid": false,
+          "given": "Stephan",
+          "family": "Hoyer",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Marten H.",
+          "family": "van Kerkwijk",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Matthew",
+          "family": "Brett",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Allan",
+          "family": "Haldane",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jaime Fernández",
+          "family": "del Río",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-3603-8038",
+          "authenticated-orcid": false,
+          "given": "Mark",
+          "family": "Wiebe",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7328-4305",
+          "authenticated-orcid": false,
+          "given": "Pearu",
+          "family": "Peterson",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Pierre",
+          "family": "Gérard-Marchant",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8700-2292",
+          "authenticated-orcid": false,
+          "given": "Kevin",
+          "family": "Sheppard",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tyler",
+          "family": "Reddy",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Warren",
+          "family": "Weckesser",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hameer",
+          "family": "Abbasi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8108-7707",
+          "authenticated-orcid": false,
+          "given": "Christoph",
+          "family": "Gohlke",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Travis E.",
+          "family": "Oliphant",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Nature"
+      ],
+      "volume": "585",
+      "issue": "7825",
+      "page": "357-362",
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            9,
+            16
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2020,
+            9,
+            17
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2020,
+            9,
+            16
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "publisher": "Springer Science and Business Media LLC"
+    }
+  },
+  "Virtanen2020": {
+    "url": "https://api.crossref.org/works/10.1038/s41592-019-0686-2",
+    "status": "failed",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1038/s41592-019-0686-2"
+  },
+  "Hunter2007": {
+    "url": "https://api.crossref.org/works/10.1109/MCSE.2007.55",
+    "status": "success",
+    "metadata": {
+      "DOI": "10.1109/mcse.2007.55",
+      "title": [
+        "Matplotlib: A 2D Graphics Environment"
+      ],
+      "author": [
+        {
+          "given": "John D.",
+          "family": "Hunter",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Computing in Science &amp; Engineering"
+      ],
+      "volume": "9",
+      "issue": "3",
+      "page": "90-95",
+      "published": {
+        "date-parts": [
+          [
+            2007
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2007
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)"
+    }
+  },
+  "Ansel2024": {
+    "url": "https://api.crossref.org/works/10.1145/3620665.3640366",
+    "status": "success",
+    "metadata": {
+      "DOI": "10.1145/3620665.3640366",
+      "title": [
+        "PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode Transformation and Graph Compilation"
+      ],
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0007-5207-2179",
+          "authenticated-orcid": false,
+          "given": "Jason",
+          "family": "Ansel",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, United States of America"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0008-0621-7872",
+          "authenticated-orcid": false,
+          "given": "Edward",
+          "family": "Yang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0004-1133-816X",
+          "authenticated-orcid": false,
+          "given": "Horace",
+          "family": "He",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0002-9867-5075",
+          "authenticated-orcid": false,
+          "given": "Natalia",
+          "family": "Gimelshein",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "OpenAI, San Francisco, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6777-9168",
+          "authenticated-orcid": false,
+          "given": "Animesh",
+          "family": "Jain",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, United States of America"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0000-0539-0667",
+          "authenticated-orcid": false,
+          "given": "Michael",
+          "family": "Voznesensky",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0008-8090-7660",
+          "authenticated-orcid": false,
+          "given": "Bin",
+          "family": "Bao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0003-6824-4343",
+          "authenticated-orcid": false,
+          "given": "Peter",
+          "family": "Bell",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Quansight, Austin, TX, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0005-4954-1849",
+          "authenticated-orcid": false,
+          "given": "David",
+          "family": "Berard",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8149-0483",
+          "authenticated-orcid": false,
+          "given": "Evgeni",
+          "family": "Burovski",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Quansight, Austin, TX, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0003-0830-7330",
+          "authenticated-orcid": false,
+          "given": "Geeta",
+          "family": "Chauhan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Melo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0005-4276-2227",
+          "authenticated-orcid": false,
+          "given": "Anjali",
+          "family": "Chourdia",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Melo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0001-7846-744X",
+          "authenticated-orcid": false,
+          "given": "Will",
+          "family": "Constable",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Melo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0002-4359-1974",
+          "authenticated-orcid": false,
+          "given": "Alban",
+          "family": "Desmaison",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Melo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0002-8863-1503",
+          "authenticated-orcid": false,
+          "given": "Zachary",
+          "family": "DeVito",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Melo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0005-8337-3498",
+          "authenticated-orcid": false,
+          "given": "Elias",
+          "family": "Ellison",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Melo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0009-6406-4699",
+          "authenticated-orcid": false,
+          "given": "Will",
+          "family": "Feng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0009-0845-5628",
+          "authenticated-orcid": false,
+          "given": "Jiong",
+          "family": "Gong",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Intel, Shanghai, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0001-4963-4915",
+          "authenticated-orcid": false,
+          "given": "Michael",
+          "family": "Gschwind",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0004-1239-3320",
+          "authenticated-orcid": false,
+          "given": "Brian",
+          "family": "Hirsh",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0005-7558-5570",
+          "authenticated-orcid": false,
+          "given": "Sherlock",
+          "family": "Huang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0009-8198-4526",
+          "authenticated-orcid": false,
+          "given": "Kshiteej",
+          "family": "Kalambarkar",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Quansight, Austin, TX, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0007-4121-2308",
+          "authenticated-orcid": false,
+          "given": "Laurent",
+          "family": "Kirsch",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0007-8706-9447",
+          "authenticated-orcid": false,
+          "given": "Michael",
+          "family": "Lazos",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Melo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0006-8893-2276",
+          "authenticated-orcid": false,
+          "given": "Mario",
+          "family": "Lezcano",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Quansight, Austin, TX, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0003-2111-0014",
+          "authenticated-orcid": false,
+          "given": "Yanbo",
+          "family": "Liang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Melo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0008-5462-1466",
+          "authenticated-orcid": false,
+          "given": "Jason",
+          "family": "Liang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0003-1993-8648",
+          "authenticated-orcid": false,
+          "given": "Yinghai",
+          "family": "Lu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0009-9938-8327",
+          "authenticated-orcid": false,
+          "given": "C. K.",
+          "family": "Luk",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, United States of America"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0004-6873-645X",
+          "authenticated-orcid": false,
+          "given": "Bert",
+          "family": "Maher",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0002-9351-431X",
+          "authenticated-orcid": false,
+          "given": "Yunjie",
+          "family": "Pan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Michigan, Ann Arbor, MI, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0002-3925-967X",
+          "authenticated-orcid": false,
+          "given": "Christian",
+          "family": "Puhrsch",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1582-5860",
+          "authenticated-orcid": false,
+          "given": "Matthias",
+          "family": "Reso",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0009-2612-6588",
+          "authenticated-orcid": false,
+          "given": "Mark",
+          "family": "Saroufim",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5377-8607",
+          "authenticated-orcid": false,
+          "given": "Marcos Yukio",
+          "family": "Siraichi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Quansight, Austin, TX, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0007-6048-3189",
+          "authenticated-orcid": false,
+          "given": "Helen",
+          "family": "Suk",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0008-8370-5554",
+          "authenticated-orcid": false,
+          "given": "Shunting",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, United States"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0000-5454-3113",
+          "authenticated-orcid": false,
+          "given": "Michael",
+          "family": "Suo",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0007-0636-8710",
+          "authenticated-orcid": false,
+          "given": "Phil",
+          "family": "Tillet",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "OpenAI, San Francisco, CA, United States of America"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2906-8677",
+          "authenticated-orcid": false,
+          "given": "Xu",
+          "family": "Zhao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0009-2648-5193",
+          "authenticated-orcid": false,
+          "given": "Eikan",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Intel, Shanghai, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7977-3182",
+          "authenticated-orcid": false,
+          "given": "Keren",
+          "family": "Zhou",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "OpenAI, San Francisco, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0000-9597-1405",
+          "authenticated-orcid": false,
+          "given": "Richard",
+          "family": "Zou",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5436-9952",
+          "authenticated-orcid": false,
+          "given": "Xiaodong",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0003-4199-0434",
+          "authenticated-orcid": false,
+          "given": "Ajit",
+          "family": "Mathews",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0009-1502-9520",
+          "authenticated-orcid": false,
+          "given": "William",
+          "family": "Wen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0006-0635-4725",
+          "authenticated-orcid": false,
+          "given": "Gregory",
+          "family": "Chanan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2913-3280",
+          "authenticated-orcid": false,
+          "given": "Peng",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2147-9850",
+          "authenticated-orcid": false,
+          "given": "Soumith",
+          "family": "Chintala",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Meta, Menlo Park, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Proceedings of the 29th ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 2"
+      ],
+      "page": "929-947",
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            4,
+            27
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            4,
+            27
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            4,
+            27
+          ]
+        ]
+      },
+      "type": "proceedings-article",
+      "publisher": "ACM",
+      "event": {
+        "name": "ASPLOS '24: 29th ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 2",
+        "location": "La Jolla CA USA",
+        "acronym": "ASPLOS '24",
+        "sponsor": [
+          "SIGARCH ACM Special Interest Group on Computer Architecture",
+          "SIGOPS ACM Special Interest Group on Operating Systems",
+          "SIGPLAN ACM Special Interest Group on Programming Languages",
+          "SIGBED ACM Special Interest Group on Embedded Systems"
+        ]
+      }
+    }
+  }
+}

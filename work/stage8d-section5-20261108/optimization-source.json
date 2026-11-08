@@ -1,0 +1,95 @@
+{
+  "schema": "stage8d_section5_optimization_source_v1",
+  "created_at_utc": "2026-11-08T09:36:49.212859+00:00",
+  "scope": "沿既有 L8 定向核查 He 论文；复核既有 Chen/Alemi 章节阅读记录。未广泛检索。",
+  "local_sources": [
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage4-literature-20261029/EVIDENCE.md",
+      "sha256": "f85275e2a722c4dd80f4be5e85ae9dc976956328c6549d07251a2b182c8ca1d7"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8d-section2-20261107/context-sources.json",
+      "sha256": "98309257f9c11c4f886a2f59b5d935541111459092bdd83e41894793a112f9ed"
+    }
+  ],
+  "he": {
+    "local_id": "L8",
+    "title": "Lagging Inference Networks and Posterior Collapse in Variational Autoencoders",
+    "authors": [
+      "Junxian He",
+      "Daniel Spokoyny",
+      "Graham Neubig",
+      "Taylor Berg-Kirkpatrick"
+    ],
+    "publication": "ICLR 2019 conference paper; confirmed by arXiv comments, also present in indexed OpenReview PDF header",
+    "version": "arXiv:1901.05534v2",
+    "first_submission_date": "2019-01-16",
+    "version_date": "2019-01-28",
+    "arxiv_doi": "10.48550/arXiv.1901.05534",
+    "doi_scope": "arXiv identifier, not asserted to be a publisher DOI",
+    "metadata_url": "https://arxiv.org/abs/1901.05534",
+    "read_version_url": "https://arxiv.org/html/1901.05534v2",
+    "publication_url": "https://openreview.net/forum?id=rylDfnCqF7",
+    "actually_read": [
+      "Abstract and introduction; Sections2.1-2.3 definitions",
+      "Sections3.1-3.2: ELBO interpretation and synthetic training trajectories",
+      "Sections4.1-4.2 and Algorithm1: separate inference updates and stopping criterion; Eq5",
+      "Section4.3 and Section5 opening paragraphs distinguishing KL annealing",
+      "Section6.4: comparison with annealing and beta-VAE"
+    ],
+    "supported_statement": "Training dynamics can affect latent-variable use: He et al. link collapse to lagging inference and reduce it through additional inference-network updates.",
+    "specific_method": "Aggressive inference-network optimization before generator updates; validation mutual information controls when standard joint training resumes.",
+    "rate_identity": "R = I_q(X;Z) + KL(q(z)||p(z)), with q(z) the data-aggregated posterior; Eq5.",
+    "project_inference_boundary": "Our warmup is not their algorithm. This source does not establish inference lag, sufficient optimization, or convergence in our models.",
+    "reading_extent": "Relevant sections only; no full-paper line-by-line review or reproduction."
+  },
+  "existing_context_checks": [
+    {
+      "source": "L2 Chen et al., Variational Lossy Autoencoder, arXiv:1611.02731v2",
+      "url": "https://arxiv.org/pdf/1611.02731v2",
+      "basis": "既有 context-sources.json 所记实际阅读：§2.2、§3.1，尤其 §3.1 末段；本轮未重新下载全文。",
+      "verdict": "足够支持：information preference 具有渐近且变分下界优化充分的前提；不能据此断言我们的固定训练预算达到了该前提。"
+    },
+    {
+      "source": "L7 Alemi et al., Fixing a Broken ELBO, ICML 2018, PMLR80:159-168",
+      "url": "https://proceedings.mlr.press/v80/alemi18a/alemi18a.pdf",
+      "basis": "既有 context-sources.json 所记实际阅读：§2，Eqs2/5/6；本轮未重新下载全文。",
+      "verdict": "足够支持：rate 为互信息上界，一般不等于互信息；不能仅由 rate 判断物理目标可读性。He Eq5 提供同一结论的显式分解。"
+    }
+  ],
+  "retrieval_log": [
+    {
+      "request": "arXiv abstract and versioned HTML",
+      "result": "success"
+    },
+    {
+      "request": "site:openreview.net exact paper-title search",
+      "result": "找到发表版 PDF 索引，页眉显示 ICLR2019；其他论文的 incidental search hits 未采用。"
+    },
+    {
+      "request": "https://openreview.net/forum?id=rylDfnCqF7",
+      "result": "redirect to browser verification; forum metadata not directly read"
+    },
+    {
+      "request": "https://openreview.net/pdf?id=rylDfnCqF7",
+      "result": "redirect to browser verification; direct PDF not read"
+    },
+    {
+      "request": "https://openreview.net/pdf/47f79f4015dbabc7f2eab6e432cddf975cf1c486.pdf",
+      "result": "HTTP429 Too Many Requests; no content-absence inference"
+    }
+  ],
+  "execution_note": "首次本地只读命令使用 python，环境未配置该别名而失败；改用 python3 后成功。未变动实验环境。",
+  "execution_counts": {
+    "new_primary_papers_checked": 1,
+    "reused_prior_reading_records": 2,
+    "experiments": 0,
+    "model_evaluations": 0,
+    "tests": 0,
+    "author_code_runs": 0
+  },
+  "files_created_by_this_subtask": [
+    "work/stage8d-section5-20261108/optimization-source.json"
+  ],
+  "other_actions": "未下载作者数据、权重或代码；未修改现有文件；未提交或推送。"
+}

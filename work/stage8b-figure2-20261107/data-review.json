@@ -1,0 +1,113 @@
+{
+  "purpose": "stage8b_figure2_independent_data_review",
+  "review_date_singapore": "2026-11-07",
+  "status": "passed",
+  "scope": "Saved data and plotting program checks; no training, fitting, new scientific analysis, or full test suite run.",
+  "candidate": "report/figures/figure2/run-02",
+  "numeric_seed_values_compared_exactly": 55,
+  "numeric_groups_compared_exactly": 11,
+  "not_applicable_groups": 1,
+  "ar_readout_empty_not_zero": true,
+  "csv_identity_scope_unit_check": "passed",
+  "stage7_metrics_csv_values": "55/55 exact",
+  "stage7_summary_values": "55/55 exact",
+  "stage5_training_mixture_values": "20/20 exact",
+  "independent_mean_sd_recalculation": {
+    "maximum_mean_absolute_difference": 0.0,
+    "maximum_sd_absolute_difference": 0.0,
+    "tolerance": 1e-14
+  },
+  "plotted_seed_markers": 55,
+  "plotted_mean_sd_groups": 11,
+  "axes_scales": "linear",
+  "xlimits": [
+    [
+      -0.012,
+      0.275
+    ],
+    [
+      -0.018,
+      0.42
+    ],
+    [
+      -0.23,
+      5.1
+    ]
+  ],
+  "all_points_and_mean_sd_inside_axes": true,
+  "vertical_offsets": "separate all five seeds, including zero-valued AR, without changing metric values",
+  "negative_checks": [
+    {
+      "case": "missing_seed",
+      "status": "rejected",
+      "exception": "ValueError",
+      "message": "invalid seed inventory: factorized_w32, readout.final.mean_standardized_rmse"
+    },
+    {
+      "case": "duplicate_seed",
+      "status": "rejected",
+      "exception": "ValueError",
+      "message": "invalid seed inventory: factorized_w32, readout.final.mean_standardized_rmse"
+    },
+    {
+      "case": "fabricated_ar_readout",
+      "status": "rejected",
+      "exception": "ValueError",
+      "message": "AR readout must be absent, not encoded as a score"
+    },
+    {
+      "case": "wrong_core_provenance",
+      "status": "rejected",
+      "exception": "ValueError",
+      "message": "final/core summaries refer to different core experiments"
+    },
+    {
+      "case": "wrong_mean",
+      "status": "rejected",
+      "exception": "ValueError",
+      "message": "factorized_w32, readout.final.mean_standardized_rmse: mean disagrees with seeds"
+    },
+    {
+      "case": "wrong_sample_sd",
+      "status": "rejected",
+      "exception": "ValueError",
+      "message": "factorized_w32, readout.final.mean_standardized_rmse: sample_sd_ddof1 disagrees with seeds"
+    },
+    {
+      "case": "wrong_primary_budget",
+      "status": "rejected",
+      "exception": "ValueError",
+      "message": "requires complete core/final summaries with registered primary budget"
+    },
+    {
+      "case": "wrong_final_cohort",
+      "status": "rejected",
+      "exception": "ValueError",
+      "message": "expected 36 final points and no warmup models"
+    },
+    {
+      "case": "warmup_as_final",
+      "status": "rejected",
+      "exception": "ValueError",
+      "message": "expected 36 final points and no warmup models"
+    },
+    {
+      "case": "changed_training_mixture_values",
+      "status": "rejected",
+      "exception": "ValueError",
+      "message": "final distribution score differs from original training-mixture score"
+    }
+  ],
+  "manifest_script_inputs_artifact_hashes": "passed",
+  "inputs_sha256": {
+    "tools/plot_report_figure2.py": "21599d3c972083c61edec421894bb2d5e88cf47c52b9016b5da331d108d9731d",
+    "work/stage7-final-20261101/summary/summary.json": "14715d8383902c8d512c08b43ba2339b78b77f88297d872a03e8b6801efe0bd8",
+    "work/stage5-main-20261031/summary/summary.json": "027649d4b64773f0914dc2eb905fdf53f7d7a339810dc5546cc53aaded4ef8b0",
+    "work/stage7-final-20261101/summary/metrics.csv": "b29d7271c132b8b35ef03270d2ee378422273b2a5bf4edc11b678393220c0170",
+    "report/figures/figure2/run-02/seed-data.csv": "b2af229b13a0522f700da42b9a1438c44eec896738463b06053ed431f5429669",
+    "report/figures/figure2/run-02/group-summary.csv": "4d00e5050783d508206add2bb246c7cfba14928a62208bd90e896e2aac0d8bdc",
+    "report/figures/figure2/run-02/manifest.json": "a7e3045911dd4b0417d81c45abde36504c332d37ffe39cfda49f01fffa7ebd48"
+  },
+  "issues": [],
+  "visual_review_scope": "Programmatic points, N/A, limits and geometry only; human-style visual inspection recorded by root separately."
+}

@@ -1,0 +1,67 @@
+{
+  "filepath": "report/references.bib",
+  "total_entries": 13,
+  "valid_entries": 13,
+  "errors": [],
+  "warnings": [
+    {
+      "type": "missing_recommended_field",
+      "field": "pages",
+      "severity": "medium",
+      "message": "Entry deSchoulepnikoff2025: Missing recommended field \"pages\"",
+      "entry": "deSchoulepnikoff2025"
+    },
+    {
+      "type": "missing_recommended_field",
+      "field": "pages",
+      "severity": "medium",
+      "message": "Entry Moller2026: Missing recommended field \"pages\"",
+      "entry": "Moller2026"
+    },
+    {
+      "type": "missing_recommended_field",
+      "field": "pages",
+      "severity": "medium",
+      "message": "Entry Gulrajani2017: Missing recommended field \"pages\"",
+      "entry": "Gulrajani2017"
+    },
+    {
+      "type": "missing_recommended_field",
+      "field": "pages",
+      "severity": "medium",
+      "message": "Entry Chen2017: Missing recommended field \"pages\"",
+      "entry": "Chen2017"
+    },
+    {
+      "type": "missing_recommended_field",
+      "field": "pages",
+      "severity": "medium",
+      "message": "Entry Kingma2014: Missing recommended field \"pages\"",
+      "entry": "Kingma2014"
+    },
+    {
+      "type": "missing_recommended_field",
+      "field": "pages",
+      "severity": "medium",
+      "message": "Entry Kingma2015: Missing recommended field \"pages\"",
+      "entry": "Kingma2015"
+    },
+    {
+      "type": "missing_recommended_field",
+      "field": "pages",
+      "severity": "medium",
+      "message": "Entry He2019: Missing recommended field \"pages\"",
+      "entry": "He2019"
+    }
+  ],
+  "duplicates": [],
+  "venue_standard_checked": null,
+  "min_count_checked": null,
+  "manuscript_results": {
+    "checked": false,
+    "manuscript_filepath": null,
+    "cited_keys": [],
+    "missing_keys": [],
+    "unused_keys": []
+  }
+}

@@ -1,0 +1,528 @@
+{
+  "purpose": "stage8c_section33_training_protocol_source_and_saved_record_review",
+  "status": "passed",
+  "reviewed_at_utc": "2026-11-07T14:28:44.119354+00:00",
+  "actual_commands": [
+    {
+      "command": ".venv/bin/python -",
+      "description": "Read-only JSON/bytes audit: all 39 contracts, histories, summaries and 78 attempt records; compare frozen run inventory, completion receipts, source hashes, paired settings and final seal chronology; write this review JSON."
+    },
+    {
+      "command": "sed -n '178,220p' .venv/lib/python3.12/site-packages/torch/nn/utils/clip_grad.py",
+      "description": "Confirmed installed clipping function defaults to L2 norm over all parameter gradients."
+    },
+    {
+      "command": "cat report/sections/03-3-training-protocol.md",
+      "description": "Read final Section3.3 draft including all60core200/400checkpoint wording; compare claims against current audit."
+    }
+  ],
+  "source_sha256": {
+    "work/stage4-frozen-v1.0/protocol-v1.0.json": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806",
+    "work/stage4-frozen-v1.0/planned-runs.json": "1ee1378af647018f91eb1272fa83603f9601aa0b5d48caffce4e5828b1e75765",
+    "work/stage4-frozen-v1.0/manifest.json": "df37dd4fcd0c9ae9772eb6ed829c7dcd3c264499943403670f3feff2bf98d727",
+    "work/stage7-frozen-20261101/seal.json": "92d28e2f4500957c29a7eb573c6eab19fa9065adfa239dddcf9ff8cf510fa1b3",
+    "work/stage7-final-20261101/run-01/completion.json": "3d79a4ee4713091245d93eefdadc5d4f42a23c9233e1a771cfb772c3a5e30c39",
+    "data/final-stage7-20261101/generation.json": "d4575ad73f6fecb2973248de582b9cb37f69c290c5583ae8ee7a0eccc35886b5",
+    "data/final-stage7-20261101/manifest.json": "9f685773e0b4403eafa3c9b19d2591ccbfefcc1073afff2ba2d9235299fe25d5",
+    "work/stage5-main-20261031/run-01/completion.json": "132437ebc13c6a6e8c244377e8edb03c74d924571892dc1b9a130839287ec0b9",
+    "work/stage6-main-20261101/run-01/completion.json": "9b441a87ea4861559b30e63e6d885843603ba9dee525c7afcefcb41adbf19606",
+    "quantum_latent/experiment.py": "c2665a6d61c22c453bec4b15e971c3184b156cd9869e476c4baaddc146a02fae",
+    "quantum_latent/models.py": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a",
+    "tools/run_stage5.py": "6dafe4bcff5e96cdcd347ee47d3505e5b27f2677f26a760e0c1148ec792fb2d9",
+    "tools/run_stage6.py": "5c30b05675c9cda064e56e79e2ac2241caf0023c7c086c7694047337edd7c862",
+    ".venv/lib/python3.12/site-packages/torch/nn/utils/clip_grad.py": "5e30dac17eb0311ab1a12e46ed2484decb66165427644d2601d13570ab0ee4d7",
+    "report/sections/03-3-training-protocol.md": "2cbf0320d1dc6c5c9a244fe2b575a1627d49a84fe56a2275422a7e64d5480e7a"
+  },
+  "reviewed_training_records": {
+    "run_count": 39,
+    "contract_count": 39,
+    "history_count": 39,
+    "summary_count": 39,
+    "attempt_count": 78,
+    "epoch_records_checked": 15600,
+    "inventory_file_count": 195,
+    "inventory_sha256": "ac02517ba4558eb429d3749cce39f2d1ee7eb0b8849f72e8791958d46c5ccebf",
+    "columns": [
+      "run_id",
+      "contract_sha256",
+      "history_sha256",
+      "attempt_file_inventory_sha256"
+    ],
+    "runs": [
+      [
+        "core-ar_w32-seed2026110101",
+        "c86fe5d84683328a6705f2ac561a3ec0a13eb3298b90ea8df9f2b616e67a7642",
+        "35155d612f627afa134cdd226761ccc76d1a0d12fb9d7462ad78994769028685",
+        "51cfe196233b8a1e8bd134a77dd3aa27cf34a72d03fa672cca69e16e7b857d8e"
+      ],
+      [
+        "core-ar_w32-seed2026110102",
+        "4182032eba974e4e7cd3d2e3fc90219d06ee8440158eb5ec28ca4103c55439bf",
+        "b58804a8fedcebe3cacfc5d13893f9da6591c63754c5f42734e8cc67063e8c45",
+        "ffcf383d17995064bcfefe388fd2fba48f65accb67d52a846e861e551e99f3a3"
+      ],
+      [
+        "core-ar_w32-seed2026110103",
+        "1f304e7e1a95c326dcf493ad8e312e8e48a5c5d6200c4d8c6c897376cbb471d0",
+        "17dcdce7903c51960edb508a1fbc5e8ee5d75d3299a19bf409de8c6be254b1f2",
+        "c7791101d98a0b155797aaeb315755e815da369626d6c240fd877ec7e768b5cd"
+      ],
+      [
+        "core-ar_w32-seed2026110104",
+        "1b0292daad872d553f1c87a7cd941fb5f56a2d3ea8b17d063a1e9598f80e4440",
+        "e5f5fada2e47e215be7720a1733e084360f089555f4eb0abf6d5af3bfe9b178b",
+        "8a92b606374f037caea26a07b8abf25eb413989547bf4aeaaf26419ef31a7e4b"
+      ],
+      [
+        "core-ar_w32-seed2026110105",
+        "8500f566d190c23a20ef4a97b141edfc279c5c1a8705b441452c33506bf75c72",
+        "3a674fdfe9f4b471ce22cfaf6dad3a7b4281dfab011c4a8b53d9c258b856b7ed",
+        "9d9ae26000b9780b3445801b6f2a0d740bd99303c1175d923a34a8ded0813203"
+      ],
+      [
+        "core-factorized_w32-seed2026110101",
+        "87cb0e35d7b4971b9f8ebe8b8db7095173212a030d9000cda47453109e0454f6",
+        "0ca4368b2662ea3527401e477e956a0f5cf00516239e6aeb54a8261490e2314d",
+        "6594e57d87b70b55b601deaa70e7eca88bc1ba5b212780353974b6cd29116d2c"
+      ],
+      [
+        "core-factorized_w32-seed2026110102",
+        "574ea6530c5a90b59f065b5738f28eea442c232bb0d1e95f25d98456cce857e8",
+        "b9ed96ece16905e3c7a14114b4a75b6538d769be7ce40f081877d8e6ea458269",
+        "221d87bfb64f88e4141b11bfb38a3c2335c53eb3ab9a760606beee6f30357e54"
+      ],
+      [
+        "core-factorized_w32-seed2026110103",
+        "a5bfa472ea269b0094ae997802eca8801b93cadd2d6583a82abf7071b7a4fc5c",
+        "722344ecd0e5dcebc703f67646afd9f6cd8318fb34c25205403fd48ae4401db2",
+        "1252c95faad33b08ba10d0cbbeb613bf7b10019d2658d34c43532bbeb5a12dc4"
+      ],
+      [
+        "core-factorized_w32-seed2026110104",
+        "f83053860c10ab0e837811b41cbfe186ee1640a129b668de90e733c019d961c5",
+        "da00b4439941cebf61f84747cd3923b5266e0ad9e9410ebf6454900cfc659aa8",
+        "5f0db6f166cbf4e4820d0dc63e4fc1c9780d519a88b26f551eb48cf57070acd5"
+      ],
+      [
+        "core-factorized_w32-seed2026110105",
+        "17771f99b65d3c723041cb8c3dd2cd9cc6186bc4104a7e066317be0c0fcb6fe9",
+        "4f61bb8894e175a20d98f2845337b7f89971dfade7d9307744b43e2fceb18acd",
+        "a4f981872d57830c1747214fb8bdb983e8332fe8ceddc33ea701f2244f542844"
+      ],
+      [
+        "core-factorized_w60-seed2026110101",
+        "a196d87946972a2ebb4c3760687f93edf285b5c6a6ac0b337e521913299c19b4",
+        "0458b3829c9e6748d843301c828cb3075991a2e5c97c5d612f288651eb4ba571",
+        "a35de05fec82494d1d3a192eaa6e24c064effc82e3d3f5620fc0627fe7e888fb"
+      ],
+      [
+        "core-factorized_w60-seed2026110102",
+        "8286e6680d06222f96d88eb661d0cde3fba35b18e5c049885bad03000f2ea27f",
+        "14dd8306c77386cef5f27fd7beb69f1e65020efe87590ab0977da954ef1a1cba",
+        "0d3bb21aea8466f8d5277d9fbbaf4cf742bf4dfbbdfd4942705bfa24c4d98481"
+      ],
+      [
+        "core-factorized_w60-seed2026110103",
+        "27a6826aac8f77d49b075e4451967754438ec59833ea6a675b4893fc39e8c660",
+        "bbfa9cf8609b968e2f63f61a3a763f03836accae4303651692af54a73dc545fe",
+        "ea5f201e45c8898e4c05aaffae5794f75beab4e8eebebb04d791377bdcb9d025"
+      ],
+      [
+        "core-factorized_w60-seed2026110104",
+        "1bb688917d99850a91a6058e4e667c6dbeb265542d6d8af1605a44f06f0576eb",
+        "ed21da7f93f951f41b77c40fa3bd02d91097a39dc64fe109470a36acfbcee868",
+        "6a2833dd80448080e85fd45cfc10bc88f9ee1908cc81b51ba45076bafbea8e7d"
+      ],
+      [
+        "core-factorized_w60-seed2026110105",
+        "bf68ffa26d9aa9b6768242a42302a83826d2174150fe5f192e85eadb464d722e",
+        "1080634020ed0954e27b5cc75b19df14fec2c3d5e1737053fec1fa9bcf46c8d6",
+        "bdefbfc3dc97712d01ff974878f119c450005e1f5f65fe95a8e8f2405e848903"
+      ],
+      [
+        "core-full_w32-seed2026110101",
+        "37a923ac0bd69d453abfb2d317c2c367f90e4311e54c462a52f0d4e4bd5ed537",
+        "20968b6811bebcf5f5145e45f799887871c25f021541df1d857895e78969aa0f",
+        "8d683d11ce7cd1bd3872b9db67be2f1c13ae266bd4e4f2b720b15f84ca011858"
+      ],
+      [
+        "core-full_w32-seed2026110102",
+        "feecc12696447f4ad856d74561f78664adf5aa04185ad54e2e71f2c17ee9447b",
+        "e4be94ddfc5fe89748f3a75213316dfcc0aebfbb4b32c092d3c960b18cb08db9",
+        "16a442c0d12ed4a84b47259fad2679a3eb2b194d7fb3648fcf8cd3a21f315d41"
+      ],
+      [
+        "core-full_w32-seed2026110103",
+        "a9a373fbb72cefe622b56f8c24dd0ff61a49b415b24e8c2fe08c9a0f381b0517",
+        "5a868fdd24f081a7aa85b7beaff2a3125ae1c2bd7ed2bb5555426204864c09fb",
+        "ed6478f67181cee08a0c13f174c5ec6183b61d7292348d99c45d6e0e49cee3b9"
+      ],
+      [
+        "core-full_w32-seed2026110104",
+        "29979dfc2278b040fb26648e8b6183d42b4dd9793a95cb7d107909c76b1a57ee",
+        "faede04d31e27d83ec9eeccecf5e9e19587210e3574744eb40d97d10d005c2c7",
+        "56ece26bf85de5b88b36dc7165c8e33e58ba3b4c0945c701ee0310b3c521824a"
+      ],
+      [
+        "core-full_w32-seed2026110105",
+        "deaf99dc216bb919fd87c8383037cc8d2aa6018ccf94b10d66dddf4cf327b8cd",
+        "163d8f6195085cce3a570b04e0d4d1900debca6879ef74e05b10922b4ba92dcb",
+        "1ce117dc2be76341662ad79d48bd75e7d080e74d341dceaf32efefdfbabcabe5"
+      ],
+      [
+        "core-short_w32-seed2026110101",
+        "2346e6569df98c8dee47c7c3a9f7e7d29ddfa5f96a72309431046bdb2cfef4aa",
+        "300de5dea7e0973be58ba1661427e9cd1ca4806c9d6860845ca507dac02c98d8",
+        "d59a8137a4411ca4f9f1bc6206bfbf8cba7fcddc1a5ec363f6eedf394c06e3b9"
+      ],
+      [
+        "core-short_w32-seed2026110102",
+        "5ed3ec018c414102ddf4bfe0049c6c3b19a1c95108946382ee87028b0fa2be64",
+        "78eb0adc4275c135bfc9c1127059f20735f2722d65cf49002a7e005b50575fb7",
+        "0ee41d4dd142b95b7009bec5a3c62cd642f4a8efc51cf6c87a218ecf6626c51c"
+      ],
+      [
+        "core-short_w32-seed2026110103",
+        "1b93c3594fe8dbed9dcc203b782377c1b6fc90e33a98154451a539f04b42d330",
+        "d1f719f026c5d2599787ef62e5d185c26e9b084e09770af206f25d37564ae12f",
+        "459dc4da79e992481aaa0c6faa86cfec7472cc11142977cefe74f05373f26817"
+      ],
+      [
+        "core-short_w32-seed2026110104",
+        "328f5f90aa3fa73ef79d8ef263deb0fdd1c16fd5d0f1bf89f2d40177ee16fa75",
+        "f2cae0910ac375e21dd7607b44e11ecfc659ca4d9071f8e80f9efe6ca03ffe7f",
+        "08f65a71d97ef96bd76232c1a19dab7d36135ddae156c119cba2554b5b4dd391"
+      ],
+      [
+        "core-short_w32-seed2026110105",
+        "96e073209dc07de05bb5d021ac01e1b92720c59a425792dd0101fc31a5327a3b",
+        "b510f948d56e20ed46374c1277bcd3bb9d59d53f9074646d3550602403ae1900",
+        "35fe767f3bf3f006b9c7cba83d18a2cfa744cc60cc8928b1ba431396adaf50a9"
+      ],
+      [
+        "core-short_w43-seed2026110101",
+        "5dca2edc9b92d1b9848bcaace526219c5d6b0b258f4cafe86e99c0acd22f0f95",
+        "44220c26b1ffc8bcc5b78e92865fdcf00e295e1f6ca3f9ca5431ad2cd78d5bb7",
+        "8a81193a5ccd88c9041503487c5739352c46fd6dd039754022d3ce4b65cd084c"
+      ],
+      [
+        "core-short_w43-seed2026110102",
+        "18c6f975dfd83cf864497965f60b53870160031781f100aa1f0160baea94a1fb",
+        "7c46f2e530542bc8013687222ffa13bf533698fff793d303c95b1e421bdf8106",
+        "dbc69c2d6669ae7ed7543f6b63c72a0fd548db80086446b9725bfa82a5d513dc"
+      ],
+      [
+        "core-short_w43-seed2026110103",
+        "6f9644c2ae4b16c7fdf18ec08a8ad42a0e63f6325a6ea5f9481bca67ced92238",
+        "73ca953fa5dd9d299618e6b37a1282562816ab976878990b5e922223ae78ecc8",
+        "a7f63944d473df536fcda08bda006802aeb98aba435150ec956a85ab068c7ac8"
+      ],
+      [
+        "core-short_w43-seed2026110104",
+        "5a3fa1c03c70e596c17a02b9e65985a4f04f6867da985ae07747ccbcc81d8806",
+        "6310e027afb0f5d769acf714b754efce4c18341c5c929b0f71dacdac390abff0",
+        "ffa2db313458e9aaa110f787cb7b1088999678d7e414037fdd7d3adf83ec4afa"
+      ],
+      [
+        "core-short_w43-seed2026110105",
+        "b8b8360b57137d7634023957b9c66817828d9550508233931120aecaff87f6de",
+        "ce0dea394882d631df7a36c841d9a22f49cc6a99c041270e76f68c78abedf279",
+        "0d8778eba8f6ec31d8db659a74a564aecaabdf5e3ea22d56a3c822481b809a9e"
+      ],
+      [
+        "warmup-factorized_w32-seed2026110101",
+        "c53b0a5c96f8174200c01a9c9cf86196abab559d8450799519da35e49d2cf07a",
+        "1edc4ac15476ff0816a909de229dc59a56f13e5f2ae68fe2926282b243733848",
+        "7a22890d50b48f967c63cf3083563f2e22fddd42bf5637afd07f5565cde393a8"
+      ],
+      [
+        "warmup-factorized_w32-seed2026110102",
+        "8b952c213690e2032a7cd556e61325fbb778e515cf71348758e614b1fedb1647",
+        "47142fc55760abc997e5ff0061a4415038aa3528fac2f22503050026b0a8760f",
+        "002aa31c0f4c671f55a8744cf36a81e02c90a1890b3ca47bac58bdab523f5dc5"
+      ],
+      [
+        "warmup-factorized_w32-seed2026110103",
+        "670091d3b5ba2ca02b2367dc79fbea92be3a013b199a5083487831b574bd63b5",
+        "1af0b3e08dc544a519f8a2fa7111fdfebd2ce0c5226d4f91d653a7a56213c67c",
+        "2b2a16b0fcd195cff4607e5ef4fcc2bcfa9c4c38d1885cefaaa3ab4a81418a18"
+      ],
+      [
+        "warmup-full_w32-seed2026110101",
+        "55d855f0bdaa568deac01810c2679026da5646963852d3a4343f59920064d46b",
+        "f21bee2453c77fd33c49110c6b9759492529517e1ed15c4404dbdcfd8015c352",
+        "1570f5c6be589726ff429c8e4f2ef96fb35b8a0a050023c8cb80ce7830d0fe37"
+      ],
+      [
+        "warmup-full_w32-seed2026110102",
+        "d51ec7208c0cc19343ed269a82eb6603a5b3ebf96d077ae92fee105f59547c8c",
+        "f51d6e471dbdda4e6bc31a27b18e522d07926d7d12373023ddfbfb2480b33420",
+        "186c03d7cd88ab0a506586b93dc454f27d898ecd8aadfacc6ef4b76bada0df0f"
+      ],
+      [
+        "warmup-full_w32-seed2026110103",
+        "0f1a52f465287ce3a6e15db05918822e4ac8caa50904cc9ae0ddc0a56928cd68",
+        "25bf309f2ac644e46ab505ae47cf2ef648ce0908908783f6ed4cbd048541e5d1",
+        "a432c07804ec960394a46951e579201dddd9256d0c55e700dcf2b419e95ab46b"
+      ],
+      [
+        "warmup-short_w32-seed2026110101",
+        "93dcd70d260613fc06104c28da0bcab24499c39d5459f74b6afb5c91d620d926",
+        "c6f991e078f8c8cf3fa5211f78e2193aab0579c94c007b82c42e008b44ae70f4",
+        "e527906dbd0f2c518785234806490d24ae3e7fe21098ce252b407b4494a36c6b"
+      ],
+      [
+        "warmup-short_w32-seed2026110102",
+        "f77dcb87b588fb45c1ddef0597ce4c85925cf44cc7741d94722ae77e1343147a",
+        "4104b22c5f77d72993465921cfae619b1346b6b4d5235569be3d9fd01539c817",
+        "9bbbc82d5fe08e39fffe72bc658fff1f975775b0a21df9c91eb7aa1ff7d403e3"
+      ],
+      [
+        "warmup-short_w32-seed2026110103",
+        "f71d0024d0a53fa8a6e5fdfa16fe2da73a0e823db2b409d424a4ae7710de67c2",
+        "9c498dd1571fa2a4b6d623b8ad7e0c26e2ffe4bd846b4b0da21f0dc73fe0355d",
+        "220373e3b29ec48d22820116c0e577b337e920bea3b9c085a2d94e92d9adf723"
+      ]
+    ]
+  },
+  "verified_common_execution": {
+    "optimizer": "Adam",
+    "learning_rate": 0.002,
+    "batch_size": 256,
+    "global_gradient_l2_norm_limit": 10.0,
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "threads": 1,
+    "deterministic_algorithms": true,
+    "training_samples": 8960,
+    "batches_per_epoch": 35,
+    "validation_every_epochs": 10,
+    "checkpoint_epochs": [
+      50,
+      100,
+      200,
+      400
+    ],
+    "primary_checkpoint_epoch": 200,
+    "budget_check_epoch": 400,
+    "selection_policy": "fixed_epochs_no_metric_selection",
+    "all_histories_complete_1_through_400": true,
+    "all_summary_histories_match": true,
+    "all_runs_first_attempt_scratch_to_200_then_resume_to_400": true,
+    "resume_boundary_verified_in_all_completion_receipts": true,
+    "all_runs_share_data_and_sample_byte_descriptors": true,
+    "shared_data": {
+      "id": "3e203487ab9fdb0b11d3b1034cde46b0f6bc183002b61e3682aec63cfbbe89b3",
+      "training_samples": {
+        "dtype": "torch.float32",
+        "sha256": "96ad0e365d6818bc3e9ff74d96758717a3a9ccdbb8d81b039294008d55dd9232",
+        "shape": [
+          8960,
+          8
+        ]
+      },
+      "validation_samples": {
+        "dtype": "torch.float32",
+        "sha256": "58d5165284bfb6b3e9c598b271a1907c1e781f9c5a31958f28071b24d76c063a",
+        "shape": [
+          1792,
+          8
+        ]
+      }
+    },
+    "all_recorded_model_and_training_sources_match_frozen_and_current_bytes": true
+  },
+  "core": {
+    "runs": 30,
+    "unique_configurations": 6,
+    "training_seed_ids": [
+      2026110101,
+      2026110102,
+      2026110103,
+      2026110104,
+      2026110105
+    ],
+    "beta": 1.0,
+    "rng_offsets": {
+      "initialization": 0,
+      "batch": 1000,
+      "posterior": 2000,
+      "evaluation": 3000
+    },
+    "total_batch_updates_from_histories": 420000,
+    "budget_check_is_continuation_not_independent_run": true
+  },
+  "warmup": {
+    "runs": 9,
+    "models": [
+      "factorized_w32",
+      "short_w32",
+      "full_w32"
+    ],
+    "training_seed_ids": [
+      2026110101,
+      2026110102,
+      2026110103
+    ],
+    "beta_first_ten_epochs": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "beta_epochs_10_through_400": 1.0,
+    "other_model_data_seed_training_settings_match_paired_core": true,
+    "pairs": [
+      [
+        "warmup-factorized_w32-seed2026110101",
+        "core-factorized_w32-seed2026110101"
+      ],
+      [
+        "warmup-factorized_w32-seed2026110102",
+        "core-factorized_w32-seed2026110102"
+      ],
+      [
+        "warmup-factorized_w32-seed2026110103",
+        "core-factorized_w32-seed2026110103"
+      ],
+      [
+        "warmup-full_w32-seed2026110101",
+        "core-full_w32-seed2026110101"
+      ],
+      [
+        "warmup-full_w32-seed2026110102",
+        "core-full_w32-seed2026110102"
+      ],
+      [
+        "warmup-full_w32-seed2026110103",
+        "core-full_w32-seed2026110103"
+      ],
+      [
+        "warmup-short_w32-seed2026110101",
+        "core-short_w32-seed2026110101"
+      ],
+      [
+        "warmup-short_w32-seed2026110102",
+        "core-short_w32-seed2026110102"
+      ],
+      [
+        "warmup-short_w32-seed2026110103",
+        "core-short_w32-seed2026110103"
+      ]
+    ],
+    "total_batch_updates_from_histories": 126000,
+    "final_test_eligible": false
+  },
+  "final_seal_and_order": {
+    "core_runs_in_seal": 30,
+    "sealed_core_checkpoints": 60,
+    "evaluation_epochs": [
+      200,
+      400
+    ],
+    "final_runs_exactly_match_core_inventory": true,
+    "warmup_in_final": false,
+    "final_points": 36,
+    "final_training_started": false,
+    "final_maps_refitted": false,
+    "final_manifest_and_generation_bound_to_seal_sha256": true,
+    "timestamps_utc": {
+      "protocol_freeze": "2026-10-30T18:04:29.655014+00:00",
+      "first_core_training_start": "2026-10-31T12:18:04.291270+00:00",
+      "last_core_training_end_from_start_plus_wall": "2026-10-31T12:46:37.645624+00:00",
+      "first_warmup_training_start": "2026-10-31T16:57:01.691192+00:00",
+      "last_warmup_training_end_from_start_plus_wall": "2026-10-31T17:02:39.323306+00:00",
+      "final_seal": "2026-10-31T19:22:29.714857+00:00",
+      "final_data_generation_start": "2026-10-31T19:22:37.013812+00:00"
+    },
+    "order_assertions_passed": true,
+    "end_timestamp_note": "End times are derived from saved start timestamps plus recorded elapsed wall seconds; they are not independent finish timestamps."
+  },
+  "code_review_facts": [
+    {
+      "fact": "Fresh runs initialize model and Adam, start with epoch=0 and empty history; model/optimizer/RNG restoration is conditional on resume=True.",
+      "source": "quantum_latent/experiment.py:287-327"
+    },
+    {
+      "fact": "Each epoch uses a new randperm of all training samples; optimizer steps follow per-batch loss.backward and global clip_grad_norm_(model.parameters(),10).",
+      "source": "quantum_latent/experiment.py:189-217"
+    },
+    {
+      "fact": "Initialization seed pairs same-shape encoder tensors across VAE contexts and decoder widths; full decoder tensor pairing requires matching decoder shapes.",
+      "source": "quantum_latent/experiment.py:58-72 and quantum_latent/models.py:52-70"
+    },
+    {
+      "fact": "Separate torch.Generator objects control batch order, posterior draws and validation evaluation; changing training seed changes all derived streams. AR has no posterior sampling.",
+      "source": "quantum_latent/experiment.py:42-48,289-291 and quantum_latent/models.py:150-158"
+    }
+  ],
+  "interpretation_limits": [
+    "Five training seeds vary initialization and stochastic training streams on one fixed measurement dataset and split.",
+    "400 epochs continues the same run from 200; checkpoint count does not increase the number of independent runs.",
+    "This review reads saved JSON records and source bytes. It does not deserialize checkpoints or revalidate their model/optimizer tensor contents.",
+    "Budget completion is recorded; convergence and optimal hyperparameters are not inferred."
+  ],
+  "boundaries": {
+    "models_loaded": false,
+    "training_run": false,
+    "evaluation_rerun": false,
+    "tests_rerun": false,
+    "new_data_generated": false,
+    "files_written": [
+      "work/stage8c-section33-20261107/training-review.json"
+    ]
+  },
+  "actionable_findings": [],
+  "section_review": {
+    "file": "report/sections/03-3-training-protocol.md",
+    "sha256": "2cbf0320d1dc6c5c9a244fe2b575a1627d49a84fe56a2275422a7e64d5480e7a",
+    "reviewed_at_utc": "2026-11-07T14:29:34.577389+00:00",
+    "status": "passed",
+    "claim_checks": [
+      {
+        "claim": "6 configurations x 5 seed IDs reused across configurations = 30 core runs initialized from scratch",
+        "basis": "Frozen inventory, all 30 core contracts, first attempt resume=False and fresh initialization code path",
+        "result": "matches"
+      },
+      {
+        "claim": "Adam lr=0.002, batch=256, clipping=10, float32 CPU single thread, 8960 shuffled snapshots per epoch",
+        "basis": "All 39 training contracts and 15600 history rows; epoch randperm and Adam/clipping source paths",
+        "result": "matches"
+      },
+      {
+        "claim": "Separate initialization, minibatch, posterior and stochastic validation streams; seed IDs matched across configurations and variation includes later training randomness",
+        "basis": "All seed maps use offsets 0/+1000/+2000/+3000, initialization fork and three local Generator objects",
+        "result": "matches"
+      },
+      {
+        "claim": "Fixed primary 200, then resume to400; restore model/optimizer/RNG;50/100 monitoring and validation every10",
+        "basis": "All 78 attempt records,39 contract milestone lists,39 complete histories and resume source path; no tensor deserialization in this review",
+        "result": "matches"
+      },
+      {
+        "claim": "9 warmup runs,3 width32 VAEs,first3 seeds, beta=min(1,e/10),same200/400 budgets",
+        "basis": "All9 registered warmup contracts and400-row beta histories",
+        "result": "matches"
+      },
+      {
+        "claim": "Warmup counterparts match initial weights,data,optimizer settings and RNG streams",
+        "basis": "All9 pairs have identical model configs,seed maps and data descriptors; training settings differ only in beta_schedule. Identical initial weights follow from the same deterministic initialization code and seed, not from a new checkpoint tensor comparison.",
+        "result": "matches"
+      },
+      {
+        "claim": "Warmup is evaluated on development data only; all60core200/400checkpoints enter final evaluation",
+        "basis": "Warmup eligibility false in frozen plan andS6completion;S7seal contains exactly30core IDs x2epochs; finalcompletion identities match that inventory",
+        "result": "matches"
+      }
+    ],
+    "actionable_findings": [],
+    "optional_precision": "Clipping is a global L2 gradient norm threshold, as established from the installed PyTorch clip_grad_norm_ default norm_type=2.0 over all model.parameters(). Current wording is compatible.",
+    "literature_citation_check": "Adam citation left to the parallel literature review."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "purpose": "stage8b_section43_verification",
+  "checked_at_utc": "2026-11-07T13:06:07.167511+00:00",
+  "status": "passed",
+  "scope": "English Results Section 4.3; awaiting user review.",
+  "git_head": "f873de239a3e70d3c9d0cee9c6f46e3636a67af7",
+  "evidence_checks": {
+    "context_contrasts": 16,
+    "paired_values_checked": 80,
+    "contrast_csv_values_checked": 80,
+    "unique_aggregate_seed_values_checked": 120,
+    "maximum_absolute_differences": {
+      "pair_difference": 0.0,
+      "mean": 0.0,
+      "sample_sd_ddof1": 0.0
+    },
+    "summary_tolerance": 1e-14
+  },
+  "reproduction_command": ".venv/bin/python work/stage8b-section43-20261107/check_evidence.py --output work/stage8b-section43-20261107/evidence-reproduction.json",
+  "manuscript_checks": {
+    "numeric_rounding": "Three mean/SD pairs checked directly against saved contrasts.",
+    "capacity": "Full_w32 and factorized_w60 both have 3404 effective parameters; widths remain different.",
+    "pairing": "Five seeds paired within each comparison; full checkpoints reused across comparisons.",
+    "budget": "All five aggregate-error differences positive at 400; checkpoints extend the same runs.",
+    "C2_exception": "Full lower for three seeds in both 400-epoch comparisons; two larger positive differences make the mean positive.",
+    "seed104": "Already described in approved Section 4.1; preserved through the cross-reference.",
+    "actual_draft_review": "Independent scientific and English review passed; root completed final anti-defensive prose review.",
+    "prose_word_count_whitespace": 172
+  },
+  "protected_sha256": {
+    "configs/stage4-draft.json": "aab8f16b3679515f8a1bf285ba6cbdb2b7ff6dfadacfe337368cce8372b9267e",
+    "work/stage4-frozen-v1.0/protocol-v1.0.json": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806",
+    "work/stage7-frozen-20261101/seal.json": "92d28e2f4500957c29a7eb573c6eab19fa9065adfa239dddcf9ff8cf510fa1b3",
+    "work/stage5-main-20261031/summary/summary.json": "027649d4b64773f0914dc2eb905fdf53f7d7a339810dc5546cc53aaded4ef8b0",
+    "work/stage6-main-20261101/summary/summary.json": "1a0a678472065902ad645f850a854b481ebc6bfa53914c469cb01ec0c522a3f1",
+    "work/stage7-final-20261101/summary/summary.json": "14715d8383902c8d512c08b43ba2339b78b77f88297d872a03e8b6801efe0bd8",
+    "work/stage7-fix-20261101/verification.json": "a15b1e10d031ea627e5a25337038170da86324f92fcc45cef11aa57298a7dd05",
+    "report/sections/04-1-three-evaluations.md": "af4c8fe7394a8a753ae1888f3d7bba7894984931f333b386b16230a0e7ee66b5",
+    "report/figures/figure2/run-02/manifest.json": "a7e3045911dd4b0417d81c45abde36504c332d37ffe39cfda49f01fffa7ebd48",
+    "report/sections/04-2-physical-targets-and-baselines.md": "61779f15767ddd1189e34512480ee4c04b7d749641cd4471d911d4c1a683d8f2",
+    "report/tables/table2/run-01/table2.md": "59a8e75e06526761812fdbca9e302fb9b7066b7ba417889e377919e9b0bac74f",
+    "report/tables/table2/run-01/manifest.json": "71243667c02e218abb7fb3bcc3dee8ad4d7e950054324e64247bd26476287b17"
+  },
+  "approved_figure2_and_table2_artifacts": "All artifact hashes match original manifests.",
+  "file_sha256": {
+    "report/sections/04-3-capacity-seeds-and-budget.md": "33d9870ebc469876de997bcd2f6f6d7bcb3ca2eff51ee0ee049344630af34364",
+    "work/stage8b-section43-20261107/check_evidence.py": "424204f6f70d9f15c795ec358b95c72f70f5f53b71390ef6b47fa14b4d154c4e",
+    "work/stage8b-section43-20261107/evidence.json": "ebe3bfee19350aad1078c6318dc5fc89ebf0c2049eb6c7f1028f9139abb18402",
+    "work/STAGE8B.md": "c443319c296773b68c68293181c54fc5e94a621628cc637fda70e910bc38ce6f",
+    "work/AI_USE_LOG.md": "445627f147446570588519f6f0917b7638dc9e8102acf00510e360497bcf204a",
+    "work/PROJECT_PLAN.md": "ab963eb775f38d295d9c016b7ee42714ed85a994a7c0447459772becb285ce81",
+    "README.md": "5e7ecbba7978d1ed418de8c3dd3462a01534a1175d6e81fa0d2b61da6c2d6ea1",
+    ".gitignore": "09758d20786e2c3b7ce48d495f124ccbc4b54b530d4c21d8f8e8d4c3925b691d"
+  },
+  "git_diff_check": "passed",
+  "new_file_whitespace_check": "passed",
+  "local_ignored_report_file": "report/sections/04-3-capacity-seeds-and-budget.md",
+  "allowlisted_evidence": [
+    "work/stage8b-section43-20261107/check_evidence.py",
+    "work/stage8b-section43-20261107/evidence.json",
+    "work/stage8b-section43-20261107/verification.json"
+  ],
+  "experiments_run": false,
+  "full_model_test_suite_run": false,
+  "new_statistical_tests": false,
+  "push_performed": false,
+  "remaining": "User review of Section 4.3; full-report typesetting is a later unit.",
+  "markdown_links": {
+    "checked": 22,
+    "missing": 0
+  }
+}

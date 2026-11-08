@@ -1,0 +1,153 @@
+{
+  "schema": "stage8d_section2_context_sources_v1",
+  "created_at_utc": "2026-11-07T15:34:07.880251+00:00",
+  "scope": "Targeted verification of existing sources L1/L2/L7 for Section2 Existing Techniques; primary-source metadata and relevant passages only. No broad literature search, author-code reproduction, experiments, model evaluation or push.",
+  "local_starting_evidence": {
+    "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage4-literature-20261029/EVIDENCE.md",
+    "sha256": "f85275e2a722c4dd80f4be5e85ae9dc976956328c6549d07251a2b182c8ca1d7",
+    "entries": [
+      "L1",
+      "L2",
+      "L7"
+    ]
+  },
+  "papers": [
+    {
+      "local_id": "L1",
+      "title": "Improving VAE-based Representation Learning",
+      "authors": [
+        "Mingtian Zhang",
+        "Tim Z. Xiao",
+        "Brooks Paige",
+        "David Barber"
+      ],
+      "version": "arXiv:2205.14539v1",
+      "version_date": "2022-05-28",
+      "publication_year": 2022,
+      "publication_status_on_reviewed_record": "arXiv preprint; no journal-reference field on the reviewed abstract page; no broader publication-status search performed.",
+      "metadata_url": "https://arxiv.org/abs/2205.14539v1",
+      "full_text_url": "https://arxiv.org/html/2205.14539v1",
+      "arxiv_doi": "10.48550/arXiv.2205.14539",
+      "actually_read": [
+        "Abstract metadata; Section3 probe definitions and Section4 classification assumption",
+        "Sections4.1-4.3 context construction",
+        "Sections5.1-5.3, Tables1-3 and Figure5 caption/training-dynamics discussion"
+      ],
+      "supported_claims": [
+        "The image study compares conditional independence (h=0), local horizons1/2 and Full PixelVAE, with common encoder architecture.",
+        "MNIST Table2 shows increasing linear-probe accuracy but slightly decreasing nonlinear-probe accuracy across these contexts.",
+        "CIFAR10 Table3 shows improvements in both probes, with Full PixelVAE highest; context effects therefore depend on dataset and readout."
+      ],
+      "limits": [
+        "Image horizon h is not the chain prefix length k.",
+        "Common encoder architecture does not mean shared trained weights.",
+        "Three seeds in Tables2/3 describe probe results; the passages do not establish three independently trained VAEs.",
+        "Do not reuse its approximate KL-as-MI label as exact mutual information.",
+        "Figures were not visually remeasured; this review used HTML text, tables and captions."
+      ]
+    },
+    {
+      "local_id": "L7",
+      "title": "Fixing a Broken ELBO",
+      "authors": [
+        "Alexander Alemi",
+        "Ben Poole",
+        "Ian Fischer",
+        "Joshua Dillon",
+        "Rif A. Saurous",
+        "Kevin Murphy"
+      ],
+      "version": "Published ICML 2018 proceedings paper, PMLR volume80",
+      "publication_year": 2018,
+      "venue": "Proceedings of the35th International Conference on Machine Learning",
+      "volume": 80,
+      "pages": "159-168",
+      "metadata_url": "https://proceedings.mlr.press/v80/alemi18a.html",
+      "full_text_url": "https://proceedings.mlr.press/v80/alemi18a/alemi18a.pdf",
+      "doi_status": "No DOI is listed on the reviewed PMLR landing page; none invented.",
+      "actually_read": [
+        "Publisher author/year/volume/page metadata",
+        "Abstract and Section1",
+        "Section2 definitions, Eqs1-6 and discussion of the infinite versus finite model family (PDF pages2-3)"
+      ],
+      "supported_claims": [
+        "High marginal likelihood or ELBO need not yield a useful latent representation.",
+        "Eq2 gives H-D <= I_e(X;Z) <= R; Eq5 defines rate as the data-averaged KL from stochastic encoder e(z|x) to marginal approximation m(z).",
+        "Eq6 identifies e with q, d with the decoder and m with the prior for VAEs. Equal-ELBO solutions with different latent use are discussed in the infinite-model-family limit."
+      ],
+      "limits": [
+        "Rate is an upper bound, not generally exact mutual information.",
+        "Neither rate nor marginal likelihood directly establishes information useful for a specified physical target.",
+        "The ideal equal-ELBO argument should not be reported as a proof of behaviour in our finite trained networks."
+      ]
+    },
+    {
+      "local_id": "L2",
+      "title": "Variational Lossy Autoencoder",
+      "authors": [
+        "Xi Chen",
+        "Diederik P. Kingma",
+        "Tim Salimans",
+        "Yan Duan",
+        "Prafulla Dhariwal",
+        "John Schulman",
+        "Ilya Sutskever",
+        "Pieter Abbeel"
+      ],
+      "version": "arXiv:1611.02731v2",
+      "version_date": "2017-03-04",
+      "first_preprint_date": "2016-11-08",
+      "publication_year": 2017,
+      "venue": "ICLR2017, confirmed by PDF header and arXiv comments",
+      "metadata_url": "https://arxiv.org/abs/1611.02731",
+      "full_text_url": "https://arxiv.org/pdf/1611.02731v2",
+      "arxiv_doi": "10.48550/arXiv.1611.02731",
+      "actually_read": [
+        "Abstract metadata and PDF title/header",
+        "Section2.2, PDF pages2-4: bits-back coding and information preference",
+        "Section3.1, PDF pages4-5: limited receptive fields and final optimization qualification"
+      ],
+      "supported_claims": [
+        "Decoder receptive-field restrictions can influence which dependencies must be represented through the latent channel.",
+        "The bits-back discussion considers sufficiently expressive decoders and posterior-approximation costs.",
+        "Section3.1 explicitly limits information preference to an asymptotic view in which the variational lower bound is optimized well."
+      ],
+      "limits": [
+        "Do not state that every finite-budget full-context VAE must ignore its latent.",
+        "Image-local texture assumptions do not establish which spin observables are irrelevant.",
+        "This is a design motivation, not evidence that our fixed warmup length or context values are optimal."
+      ]
+    }
+  ],
+  "retrieval_notes": [
+    {
+      "url": "https://arxiv.org/html/1611.02731v2",
+      "outcome": "HTML endpoint returned only a PDF wrapper without the body text.",
+      "fallback": "Read https://arxiv.org/pdf/1611.02731v2 successfully; no content-absence inference made."
+    },
+    {
+      "source": "Chen v2 PDF",
+      "outcome": "Literal find for fully returned no match; direct reading located the optimized-well qualification at the end of Section3.1.",
+      "interpretation": "A literal-search miss was not treated as absence of the condition."
+    },
+    {
+      "source": "Chen v2 PDF request near line580",
+      "outcome": "Landed in references, not a new methodological section.",
+      "interpretation": "No claim in this record depends on that incidental output."
+    }
+  ],
+  "suggested_two_paragraph_structure": [
+    "Paragraph1: Chen motivates decoder/latent information allocation with the optimization qualification; Alemi motivates evaluating fit separately from representation and interpreting rate as a bound.",
+    "Paragraph2: Zhang supplies the direct context-control precedent and opposite probe trends; retain CIFAR10 as the counterexample to any universal monotonic-loss claim, then identify the project as a controlled adaptation to quantum snapshots."
+  ],
+  "reading_boundary": "Relevant sections were read, not the complete papers line by line. Primary sources were opened remotely; no new local full-text copies, author data, code or weights were downloaded. No author experiments were reproduced.",
+  "execution_counts": {
+    "primary_papers_checked": 3,
+    "new_experiments": 0,
+    "model_evaluations": 0,
+    "tests": 0
+  },
+  "files_modified_by_this_subtask": [
+    "work/stage8d-section2-20261107/context-sources.json"
+  ]
+}

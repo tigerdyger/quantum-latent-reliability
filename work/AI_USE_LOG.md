@@ -250,3 +250,163 @@
 - 本轮核验 35 份当前源码散列、35 份原封存快照、六份修复前源码、15 份修复证据文件、11 份实验制品散列及全部封存模型／映射／数据／环境输入。对照原审查的 928 份受保护文件，仅有修复已声明的十个源码／说明文件变化。沿用修复轮实际通过的 306 项测试、5 项历史回归及 11 个损坏副本检查；本轮未重跑测试或实验。
 - 数据、权重、完整逐点结果、拟合映射、环境、课程原件和提交包继续留本地。本次提交及远程同步结果以 Git 历史和远程分支读回为准；阶段八未启动，未提交作业。
 - 暂存后的默认 Git 空白检查将两份原 CSV 的 CRLF 行尾报作空白；保留原文件字节和散列，使用单次命令的 `cr-at-eol` 规则复查通过，未修改仓库配置或科学结果。
+
+## 2026-11-02 阶段 8A 报告规划
+
+- LI Shaokang 明确要求小步推进，授权先做 8A，并使用已有论文报告 skills；本轮产出为中文主线、章节与页数预算、三图两表方案、R1–R5 主张—证据对应及后续单节写作顺序，见 [STAGE8A.md](STAGE8A.md)。该方案待用户审阅，未起草整篇报告。
+- Codex 使用 nature-writing 的研究型论证与主文取舍模块、scientific-critical-thinking 的证据审查，以及 anti-defensive-writing、shuorenhua 审读实际成稿；citation-management 用于核心引用的入口和版本核对。按 SC4001 课程要求组织，不套用期刊投稿流程或额外输出模板。
+- 两路独立代理只读核对原摘要数值、统计单位、基线、反例和报告结构。审读发现 warmup 图的 KL 被统称为开发留出评价，已改为逐面板注明训练混合分布与开发留出点；同时改用 R1–R5 避免与物理 C1/C2 混淆，主线明确平均标准化 RMSE。用户尚未审阅本轮文字，不记为其亲自撰写或已认可结论措辞。
+- 本轮读取本地 handout 前两页并核对原 SHA-256；文本提取器报告 PDF 对象偏移警告，正文仍成功提取，原件未修改。定向访问 Kingma & Welling、Zhang、Alemi、cpVAE、Møller 五篇原始入口，核对元数据和摘要；既有相关章节阅读记录继续按原范围引用，本轮未进行全文精读或大规模检索。cpVAE 与 Møller 的已发表条目信息记录在方案中，完整 BibTeX 和具体引用段落留到对应小节起草时检查。
+- 本轮只读核对保存结果，未重跑训练、最终评价或测试；历史 306 项测试和 5 项回归不计为本轮结果。未调用 Antigravity、Gemini 或其他外部 AI 服务。仅新增规划文件、入口、进度和 AI 记录及该文件白名单；未暂存、commit/push、打包或提交作业。
+- 规划检查核对 22 处本地链接均可解析、页数合计为 9.5、五条主张编号唯一；原配置、冻结协议、seal、阶段 5–7 摘要和阶段七修复验收共七份文件散列保持不变。Git 空白检查通过；这些检查对应文档和保存证据，不计作模型测试。
+
+## 2026-11-07 阶段 8B：图 2 与首个结果小节
+
+- LI Shaokang 审阅通过 8A，并选择直接审阅英文正文、附简短中文说明。本轮按既定顺序制作图 2 和第 4.1 节，见 [STAGE8B.md](STAGE8B.md)；新图文待用户审阅。
+- Codex 编写绘图脚本、英文正文与图注。使用 scientific-visualization 检查数据表达，nature-figure 组织 Python 多面板导出与渲染核查，nature-writing 组织结果段落，academic-humanizer、anti-defensive-writing 和 shuorenhua 审读相应语言。沿用独立绘图环境，没有变更冻结实验环境。
+- 两路独立代理分别核对数据／绘图行为和英文论断。55 个逐种子数值与阶段七 CSV／摘要完全一致，20 个 KL 与阶段五一致；独立重算 11 组均值和样本 SD，差值为零。十种临时损坏输入均被拒绝。正文保留 seed 2026110104 的反转，并限定五矩 ridge 读出和各面板评价群体。
+- 实际查看 PNG 与 PDF 渲染。首版 N/A 与网格线相交，run-02 调整位置及种子间距后，面板对齐、PDF 字号与碰撞检查通过。源码检查最初未识别循环导出，改为显式保存；最终 18 项通过、3 项与 TIFF／预览分辨率／期刊默认宽度有关的提示已按课程用途核对。初始检查和首版图件保留。
+- 源码、数据与图文核验入口为 [verification.json](stage8b-figure2-20261107/verification.json)。本轮只读取保存结果，未运行训练、最终评价或完整模型测试；七份配置与结果文件的散列保持不变。未调用 Antigravity 或外部写作服务，未暂存、commit/push 或提交。报告片段和图件留在本地忽略目录，绘图脚本与紧凑核验记录采用逐文件白名单。
+
+## 2026-11-07 阶段 8B：表 2 与第 4.2 节
+
+- LI Shaokang 审阅图 2 和第 4.1 节后表示“我觉得没问题”。Codex 依 8A 的顺序继续制作表 2 及对应英文第 4.2 节；本轮新表文待用户审阅，已通过的图文保持原样。
+- Codex 编写标准库表格导出脚本及英文小节。nature-writing 用于结果段落和证据取舍；statistical-analysis 用于核对重复单位与描述统计，未增加假设检验；academic-humanizer、anti-defensive-writing 和 shuorenhua 用于相应语言的实际成稿审读。两路独立代理分别核对数据／实现和英文／科学表述。
+- 表 2 从保存的阶段七结果提取 96 条数值，形成 18 个五种子均值／样本 SD 和六个共享单值，共 24 个单元格。正文保留短前缀 C2 的 3/5 种子方向，以及 PCA／随机编码器随目标变化的排序；直接统计比较限定为 200 epoch、256 shots 的全部 75 个 VAE 目标误差。
+- 首次导出时，新脚本误将随机基线类型写为 `random_encoder`，与原 CSV 的 `random_baseline` 不符，核对步骤拒绝执行且未写出结果。修正类型名后导出成功，原始结果未变。表格数值、复现和本轮文件检查见 [verification.json](stage8b-table2-20261107/verification.json)。
+- 本轮未训练、重拟合、生成数据或重跑最终评价，未运行完整模型测试；未安装依赖或改变实验环境。新报告片段及表格继续留在本地忽略目录，脚本与紧凑核验记录逐文件加入白名单；未调用外部写作服务、暂存、commit/push 或提交作业。
+
+## 2026-11-07 阶段 8B：第 4.3 节
+
+- LI Shaokang 审阅表 2 和第 4.2 节后表示“我觉得没问题”。Codex 按 8A 的结果顺序起草参数量、种子与训练预算小节；新稿待用户审阅，已通过的两节与图表保持原样。
+- Codex 与两路独立代理分别核对保存结果、编写证据检查脚本和起草／审读英文。使用 nature-writing 组织本节，scientific-critical-thinking 核对参数量控制与结论范围，沿用 statistical-analysis 的配对和样本 SD 口径，并按 academic-humanizer、anti-defensive-writing、shuorenhua 审读实际成稿。
+- 本轮运行标准库核查脚本，检查 16 组既有 full−factorized 对照、80 个配对差及对应 CSV 值、120 个唯一源指标值；配对差、均值和样本 SD 的重算最大差均为零。证据包含两个预算、两组容量比较、平均标准化 RMSE 和三个原尺度目标，见 [evidence.json](stage8b-section43-20261107/evidence.json)。
+- 正文保留参数量匹配后的平均差异、400 epoch 的 C2 三种子反转，并通过第 4.1 节衔接 seed 2026110104。说明参数量匹配仍改变宽度与连接方式、两个面板共用 full 运行、400 epoch 属于同次训练的后续预算；未推断充分收敛或单独的上下文因果效应。
+- 本轮整理保存证据，没有训练、重拟合、生成数据、追加假设检验或运行完整模型测试。原配置、结果及已通过图文的散列核查见 [verification.json](stage8b-section43-20261107/verification.json)。新报告片段留在本地忽略目录，核查脚本和紧凑记录逐文件加入白名单；未调用外部写作服务、暂存、commit/push 或提交作业。
+
+## 2026-11-07 阶段 8B：图 3 与第 4.4 节
+
+- LI Shaokang 对第 4.3 节表示“我觉得可以”。Codex 按 8A 顺序制作 warmup 对照图 3 和英文第 4.4 节，新图文待用户审阅；已通过的第 4.1–4.3 节、图 2 和表 2 保持原样。
+- Codex 编写 Python 绘图脚本，复用原阶段六配对取数及图 2 的几何／输出辅助函数；采用 scientific-visualization 和 nature-figure 核查数据表达、排版与导出，沿用 nature-writing、scientific-critical-thinking、statistical-analysis 组织论证与统计口径，并按 academic-humanizer、anti-defensive-writing、shuorenhua 审读实际成稿。
+- 两路独立代理核对实际图文及数据。54 个配对差、108 个 warmup／constant 源值与原摘要及 CSV 完全一致，18 组均值／SD 的重算差为零；三个种子、两种预算及三个指标全部保留。临时重绘核对全部点与 SD 范围，四种会影响图件的损坏输入均被拒绝；未使用的原聚合 mean 单独损坏不改变输出，检查范围记在 [data-review.json](stage8b-figure3-20261107/data-review.json)。
+- 实际查看 PNG 与 PDF 渲染。面板对齐、字体和遮挡检查通过，PDF 文字为 Arial 10pt；源码检查 18 项通过，3 项 TIFF／预览 DPI／期刊默认宽度提示按课程用途核对。正文保留 short 在 400 epoch 的均值变差与两个种子改善，以及 warmup full 的目标级反转和非单调排序；区分训练混合分布、开发留出点和最终点。
+- 原结果、协议与已通过图文的散列检查及复现命令见 [verification.json](stage8b-figure3-20261107/verification.json)。本轮未训练、重拟合、生成数据、运行最终评价或完整模型测试，未修改环境。新图文留在本地忽略目录，脚本与紧凑凭据逐文件加入白名单；未调用外部写作／图像服务、暂存、commit/push 或提交作业。
+
+## 2026-11-07 阶段 8C：第 3.1 节
+
+- LI Shaokang 对图 3 和第 4.4 节表示“我觉得可以”，结果部分 4.1–4.4 已逐节审阅。Codex 继续起草物理系统与数据小节，见 [STAGE8C.md](STAGE8C.md)；新稿待用户审阅。
+- Codex 使用 nature-writing 的方法章节指导起草英文，按 academic-humanizer、anti-defensive-writing 与 shuorenhua 审读实际成稿。两路独立代理分别核对物理／数据来源与英文科学表述；未发现必改问题。正文交代 Pauli 与能量约定、联合测量、三个 targets、四角训练锚点、独立 bank 和最终点隔离。
+- Codex 编写并运行只读来源核查脚本，核对保存数据、35／7／7 划分、最终网格中心和数值诊断；从已存精确概率按正文公式重算 85 点的三个 targets，与保存值最大绝对差为零。检查的是既有证据，未重新求基态、采样、训练、运行模型评价或完整模型测试。来源、命令及文件散列见 [核验记录](stage8c-section31-20261107/verification.json)。
+- 新报告片段保存在本地忽略目录，来源核查脚本和紧凑记录逐文件加入白名单；本轮未调用外部写作服务、暂存、commit/push 或提交。已通过的结果图文和冻结实验资料保持原样。
+
+## 2026-11-07 阶段 8C：第 3.2 节与表 1
+
+- LI Shaokang 对第 3.1 节表示“我觉得没问题”。Codex 继续起草第 3.2 节并制作六配置表 1，见 [STAGE8C.md](STAGE8C.md)；新小节和表格待用户审阅。
+- Codex 使用 nature-writing 组织方法段落，citation-management 核对两篇原始方法来源，并按 academic-humanizer、anti-defensive-writing 与 shuorenhua 审读实际英文与中文成稿。三路独立代理分别核对模型／表格、原始文献与英文结构。原文阅读限于记录的 Kingma–Welling 和 Zhang 等人章节，版本与支持的论断已列明。
+- 表 1 从冻结协议导出。六配置的解析计数、模型实例化计数和冻结记录一致；临时目录重建的 Markdown／CSV 与原制品逐字节一致。英文审阅发现前缀集合 `C_k(i)` 容易与第 3.1 节物理关联函数混淆，已统一改为 `𝒫ₖ(i)`。未改变模型、损失、数据或实验结果。
+- 本轮核查证据见 [model-review.json](stage8c-section32-20261107/model-review.json)及[文件核验](stage8c-section32-20261107/verification.json)。只实例化模型计数并导出表格，没有训练、采样、模型评价或完整测试套件重跑。新报告片段和表格继续保存在本地忽略目录；脚本与紧凑记录逐文件加入白名单。未调用外部写作服务、暂存、commit/push 或提交作业。
+
+## 2026-11-07 阶段 8C：第 3.3 节
+
+- LI Shaokang 对第 3.2 节与表 1 表示“我觉得可以”。Codex 起草训练协议小节，见 [STAGE8C.md](STAGE8C.md)；新稿待用户审阅。
+- Codex 继续使用 nature-writing 组织方法说明，按 academic-humanizer、anti-defensive-writing 和 shuorenhua 审读实际成稿；按 citation-management 核对 Adam 的官方元数据和摘要，用于方法归属。两路独立代理核对保存训练记录及英文逻辑。正文说明训练 seed 同时改变初始化与后续随机流，并明确最终使用的 60 个核心 checkpoint 来自 200／400 epoch。
+- 本轮读取 39 份训练合同、39 份历史、39 份摘要和 78 份执行记录，核对共 15,600 条 epoch 记录及九组 warmup/core 配对；记录与冻结协议一致。相同初始权重由相同配置、seed 和确定性初始化代码支持，本轮没有重新加载权重或比较初始化张量。证据见 [training-review.json](stage8c-section33-20261107/training-review.json)和[文件核验](stage8c-section33-20261107/verification.json)。
+- 本轮只整理文字与来源，没有训练、模型评价、数据生成或完整测试套件重跑。新报告片段保存在本地忽略目录，紧凑核查记录逐文件加入白名单；已通过的报告片段及实验资料保持原样。未调用外部写作服务、暂存、commit/push 或提交作业。
+
+## 2026-11-07 阶段 8C：第 3.4 节
+
+- LI Shaokang 对第 3.3 节表示“我觉得可以”。Codex 起草评价方法小节，见 [STAGE8C.md](STAGE8C.md)；新稿待用户审阅。
+- Codex 按 nature-writing 组织三类评价，使用 academic-humanizer、anti-defensive-writing 和 shuorenhua 审读实际正文及中文记录。两路独立代理核对评价来源与英文科学表述。修订明确了 warmup 复用前三个随机编码器基线、每次 MC 重新抽样、VAE 映射的拟合单位，以及 MC 波动和 128-shot 敏感性检查的区别；指标记号与结果部分统一为 ΔNLL。
+- 依据冻结协议、停止规则勘误 E01、评价／探针实现与保存结果核对方法。分布拟合保持 35 个训练点的混合分布范围，最终读出和扰动使用 36 个新参数点；证据见 [evaluation-review.json](stage8c-section34-20261107/evaluation-review.json)和[文件核验](stage8c-section34-20261107/verification.json)。本轮没有新增文献论断或检索。
+- 本轮只核对既有文件、整理正文，没有训练、数据生成、模型评价或完整测试套件重跑。英文片段保存在本地忽略目录，紧凑凭据逐文件加入白名单；未调用外部写作服务、暂存、commit/push 或提交作业。
+
+## 2026-11-07 阶段 8C：图 1
+
+- LI Shaokang 对第 3.4 节表示“我觉得可以”。Codex 按 8A 已通过的图表方案制作图 1 和英文图注，见 [STAGE8C.md](STAGE8C.md)；图文待用户审阅。
+- Codex 使用 nature-figure 的矢量示意图流程，结合 scientific-visualization 核对来源和视觉表达；以现有 Python 绘图环境导出 PDF、SVG、PNG，沿用 Arial 10pt。图示读取冻结协议和 seal，展示模型输入掩码与评价流程，未生成实验样本或数值结果。图注及中文记录按 academic-humanizer、anti-defensive-writing 与 shuorenhua 审读。
+- 两路独立代理核对实际图像、图注和科学含义。修订明确了完整 bank 与用于拟合的 35 点子集、VAE 的 latent 抽样，以及 warmup 只有读出／扰动分支使用开发留出点。首版缺字、SVG 审查工具的缺失导入与字号兼容问题保留在[核验记录](stage8c-figure1-20261107/verification.json)；未修改全局 skill 或冻结环境。
+- 本轮未训练、重拟合探针、生成数据、重跑模型评价或完整模型测试。报告图件留在本地忽略目录，绘图脚本及紧凑凭据逐文件加入白名单；未调用外部图像／写作服务、暂存、commit/push 或提交作业。
+
+## 2026-11-07 阶段 8D：第 2 节已有技术
+
+- LI Shaokang 对图 1 表示“我觉得可以”。Codex 起草第 2 节已有技术，见 [STAGE8D.md](STAGE8D.md)；新稿待用户审阅。
+- Codex 使用 nature-writing 组织相关工作，literature-review 与 citation-management 核对归档选文的原始来源，按 academic-humanizer、anti-defensive-writing 和 shuorenhua 审读实际正文及中文记录。六篇文献的元数据、所用版本和实际核读章节分别保存；两篇量子工作采用本轮读到的正式期刊版本。Chen 的 HTML 端点只返回包装页，改读 v2 PDF 后取得正文；此次访问情况与旧检索记录分开保存。
+- 两路代理核对上下文／表征与量子先例，另一路核对英文主线和项目方法。审阅发现末段容易将无 latent AR 也读成参数匹配成员，已明确匹配针对三个 VAE，AR 为单独参照。正文保留 Chen 的优化前提，以及 Zhang 的 dataset／probe 差异；本项目贡献写为受控可靠性分析。
+- [文件核验](stage8d-section2-20261107/verification.json)保存引文对应与既有制品散列检查。本轮只整理文稿、查阅公开来源和核对文件，没有训练、生成数据、重跑模型评价或完整测试。英文稿留在本地忽略目录，紧凑来源记录逐文件加入白名单；未向外部写作服务上传项目内容，未暂存、commit/push 或提交作业。
+
+## 2026-11-08 阶段 8D：第 1 节引言
+
+- LI Shaokang 对第 2 节表示“我觉得可以”。Codex 起草引言，见 [STAGE8D.md](STAGE8D.md)；新稿待用户审阅。
+- Codex 按 nature-writing 的引言结构，从量子快照的物理任务收束到上下文与三类评价的问题；使用 scientific-critical-thinking 核对结论范围，并按 academic-humanizer、anti-defensive-writing 和 shuorenhua 审读实际英文与中文成稿。三个引文沿用上一单元已核对的原始来源与版本，本轮没有新增检索。
+- 两路独立审阅分别核对已存结果与英文逻辑。修订明确同宽度主比较、VAE 读出这一基线比较对象，以及核心五种子与开发 warmup 的区别；可靠性通过独立评价及其稳定性考察，未将三类指标必须一致设为判据。结果预告保留平均读出差异及种子、目标反例。
+- 本轮只读取已有记录并整理文字，未训练、生成数据、运行模型评价或完整测试。已审阅图文、原实验资料和文献记录的散列检查见[本节核验](stage8d-section1-20261108/verification.json)。英文稿继续保存在本地忽略目录；未调用外部写作服务、暂存、commit/push 或提交作业。
+
+## 2026-11-08 阶段 8D：第 5 节讨论
+
+- LI Shaokang 对引言表示“我觉得可以”。Codex 起草讨论，见 [STAGE8D.md](STAGE8D.md)；新稿待用户审阅。
+- Codex 使用 nature-writing 的讨论与论证模块、scientific-critical-thinking 的证据检查，并按 academic-humanizer、anti-defensive-writing 和 shuorenhua 审读实际英文及中文记录。正文解释三类指标、指定读出的信息可访问性、直接统计基线、容量与训练条件；保留一个更丰富读出的后续检验问题。
+- 两路代理只读核对既有结果与英文逻辑；另一代理按既有 L8 定向核读 He 等人的版本化原文，记录实际章节、元数据和 OpenReview 访问失败。Chen、Alemi、Zhang 沿用已核记录。审阅后将优化差异改为待解释事项，把充分优化条件放在首次引用 Chen 的位置，并明确 rate 的上界含义。没有把本项目 warmup 写成 He 方法复现或推断滞后的证据。
+- 本轮没有训练、生成数据、运行模型评价、重拟合读出或重跑完整测试。已审阅稿件、图表、冻结资料及来源散列检查见[本节核验](stage8d-section5-20261108/verification.json)。英文稿留在本地忽略目录；未调用外部写作服务、暂存、commit/push 或提交作业。
+
+## 2026-11-08 阶段 8D：第 6 节结论
+
+- LI Shaokang 对讨论表示“我觉得可以”。Codex 起草单段结论，见 [STAGE8D.md](STAGE8D.md)；新稿待用户审阅。
+- Codex 使用 nature-writing 的结论模块，以已审阅的方法和结果收束主线，并按 academic-humanizer、anti-defensive-writing 和 shuorenhua 审读实际成稿。独立代理核对比较范围和证据力度，未发现必改问题；术语进一步明确为 mean standardized RMSE 与有效参数计数匹配。正文保留开发 warmup 和最终点评价的用途区别。
+- 本轮只整理文字并核验文件，没有新增文献检索、训练、数据生成、模型评价或完整测试。既有图文及冻结资料的散列检查见[本节核验](stage8d-section6-20261108/verification.json)。英文稿保存在本地忽略目录；未调用外部写作服务、暂存、commit/push 或提交作业。
+
+## 2026-11-08 阶段 8D：AI Use Statement
+
+- LI Shaokang 对结论表示“我觉得行”。Codex 依据本日志和本地 handout 第 1–2 页起草英文 AI Use Statement，见 [STAGE8D.md](STAGE8D.md)；声明待用户审阅，下一单元为摘要。
+- Codex 使用 nature-writing 的事实声明规则，并按 academic-humanizer、anti-defensive-writing 和 shuorenhua 审读英文与中文成稿。声明覆盖 AI 的文献、设计、代码、实验、分析与写作工作；将自动验证归于 Codex 执行，将选题、范围、方案决策和图文审阅归于用户。
+- 一路代理核对历史工具使用与贡献记录，另一路审阅声明。采用补充文献检索／阅读用途、明确正式实验范围的建议。Antigravity 模型名仅按 2026-10-31 保存的界面标签填写；该次辅助代码审查与 Codex 执行的测试分别归属，未推定 Codex 历史底层模型版本。
+- 本轮核对课程原件、既有记录和文件散列，没有训练、生成数据、模型评价或测试套件重跑；历史通过记录保持原日期。英文稿留在本地忽略目录，[核验凭据](stage8d-ai-statement-20261108/verification.json)逐文件加入白名单；未调用 Antigravity 或外部写作服务，未暂存、commit/push 或提交作业。
+- 随后按用户“没必要写这么详细”的要求，将声明压缩为一个短段，保留工具、用途、核验方式与个人贡献；版本和验证细节留在本日志。Codex 及审阅代理核对了短版的事实和责任归属。
+- 再按用户要求改为两句话，概括工具用途、方案审阅和输出核验；具体使用范围保留在既有记录中。
+- 按用户要求，声明仅保留 AI 工具与用途，删除个人贡献及核验描述；相关事实继续保存在本日志。
+
+## 2026-11-08 阶段 8D：摘要
+
+- LI Shaokang 确认精简后的 AI Use Statement。Codex 起草英文摘要，见 [STAGE8D.md](STAGE8D.md)；摘要待用户审阅。
+- Codex 沿用 nature-writing 的英文科研报告规则，加载摘要模块，并按 academic-humanizer、anti-defensive-writing 与 shuorenhua 审读实际成稿。摘要依据已审阅的方法、结果和讨论，选取一个主比较及容量、基线证据，不新增文献论断。
+- 一路代理核对证据与比较范围，另一路审阅英文与条件。Codex 直接读取阶段七汇总，核对五种子平均读出误差的三位小数；采用补明每点 256 条快照的建议，保留同宽度、200 epochs、域内新点及种子／目标反例。
+- 本轮只整理文字并核验既有文件，没有训练、生成数据、运行模型评价或重跑模型测试。摘要留在本地忽略目录，[核验凭据](stage8d-abstract-20261108/verification.json)逐文件加入白名单；未调用外部写作服务、暂存、commit/push 或提交作业。
+
+## 2026-11-08 阶段 8E：全文一致性
+
+- LI Shaokang 对摘要表示“我觉得可以”。Codex 核对 14 个正文片段、三图两表及既有实验和来源凭据，见 [STAGE8E.md](STAGE8E.md)。
+- 使用 peer-review 的作者自审检查，三路代理分别核对方法、数值和主线／引文；Codex 另查看三张实际图像并核对图表数据。文字修正按 anti-defensive-writing、academic-humanizer 与 shuorenhua 审读。
+- 将表 2 的初始化表述改为种子，同步生成器并导出 `run-02`；数值 CSV 与原版逐字节相同。补图 1 引用和六项缩写展开。旧表格及修改前片段保留本地，AI 声明按用户确认的短句保留；课程声明信息缺项记入交付核对。
+- 审查中修正了 S6 核查脚本对 `core_matched` 与 `core` 的连接口径，记录在结果核验中；未改实验结果。本轮只复算保存数值与导出表格，没有运行模型、重跑测试或新增文献检索，未调用外部写作服务、暂存、commit/push 或提交作业。
+- 在说明 handout 对核验方式和个人贡献的要求后，LI Shaokang 明确要求恢复两三句话版本。Codex 将 AI 声明恢复为三句，并与审阅代理核对三项内容和责任归属；相应交付缺项已补齐。此前的精简过程保留为历史记录。
+- LI Shaokang 补充本人贡献为该方向调研、推动计划实施及审阅结果和报告。Codex 据此调整声明的个人贡献句，并与审阅代理核对英译，保留本人对提交内容负责的表述。
+
+## 2026-11-08 阶段 8F：参考文献与软件引用
+
+- LI Shaokang 同意继续整理正式参考文献和软件引用。Codex 按 citation-management 提取、交叉核对元数据，生成九篇论文及四项软件的参考文献表和 BibTeX；在第 3.3 节末补软件用途段落，见 [STAGE8F.md](STAGE8F.md)。
+- 两路代理分别核对论文出处／引文映射和实际软件用途／官方推荐引用，并复核成稿。Codex 按 anti-defensive-writing、shuorenhua 与 academic-humanizer 的事实保留规则审读新增文字；没有改写原有科学论断。
+- 本轮只核对元数据与已有代码，未精读新增全文、运行模型测试或追加实验。保存访问失败、书目检查的七项已解释提示和引文计数修正；正文现有 20 处引文对应 13 条书目，详见[核验记录](stage8f-references-20261108/verification.json)。未暂存、commit/push 或提交作业。
+
+## 2026-11-08 阶段 8G：整篇 PDF 初稿
+
+- LI Shaokang 审阅通过参考文献与软件引用。Codex 使用 latex-compile、pdf 及既有写作规则，将已确认片段、三图两表和 BibTeX 组装成 A4 单栏报告，见 [STAGE8G.md](STAGE8G.md)。AI 声明按用户要求完整放在封面，正文为 9 页。
+- 两路代理分别核对本地 handout／PDF 内容完整性和组装器；发现并修正了缺少章节时可能静默生成的防漏缺口。Codex 修正数学字体定位、表头越界、粗体映射、分页和链接字体，查看全篇渲染并核对字体嵌入。原有章节、公式、图表数据和科学结论未改。
+- 临时目录重建的 TeX、参考文献和三张图逐字节相同；缺节与拒绝覆盖检查通过。编译失败及修正保存在[核验记录](stage8g-pdf-20261108/verification.json)。本轮未运行模型测试、训练或新实验，未改实验环境，未暂存、commit/push、打包或提交。
+
+## 2026-11-08 阶段 8H：交付环境与候选清单
+
+- LI Shaokang 认可整篇 PDF 初稿。Codex 重建固定依赖环境，复制源码及测试夹具到新目录，实际运行 306 项测试、5 项历史回归、开发数据重建和六配置各一轮短流程，见 [STAGE8H.md](STAGE8H.md)。报告及正式实验制品保持原样。
+- Codex 与审阅代理检查文件依赖和新路径复现链，补充集中复现说明与真实测试凭据生成入口。新入口另实际运行两组测试并通过阶段七凭据接口；审阅发现依赖缺失时导入过早、无法保存失败凭据，修复后用禁用 site-packages 的真实子进程确认失败保留，并重跑新入口通过；已有目录拒绝、模拟进程失败和模拟源码漂移检查分别记录。
+- Codex 按 anti-defensive-writing 与 shuorenhua 审读新增说明，列出带散列的候选提交清单。原始日志、新环境与短运行制品留在本地忽略目录；本轮没有完整训练、生成最终 bank、运行最终评价、调用外部写作服务、打包、暂存、commit/push 或提交。
+
+## 2026-11-08 阶段 8I：本地 ZIP 与解包核验
+
+- LI Shaokang 同意按候选清单制作本地 ZIP 并解包检查。Codex 编写显式清单打包脚本，逐项核对源散列，生成 167 文件的 ZIP；原报告、实验源码、冻结配置和结果保持原样，见 [STAGE8I.md](STAGE8I.md)。
+- Codex 和独立审阅代理分别核对包内集合、路径、大小、散列、CRC、报告／AI 声明及复现依赖。Codex 使用阶段 8H 的固定环境，从解包后的源码实际运行 306 项测试和 5 项历史回归，均通过；没有重跑正式训练或最终评价。
+- Codex 按 anti-defensive-writing 与 shuorenhua 审读交接说明，列出绝对路径、Git 状态、验证证据、AI 声明和仍需课程主窗口核对的事项。附带文献归档的两处非运行必需历史链接记录为备注，原归档保留。
+- ZIP 和解包文件只保存在本地忽略目录；本轮未调用外部写作服务、暂存、commit/push、上传或提交作业。
+
+## 2026-11-08 阶段 8：授权发布
+
+- LI Shaokang 提供课程公告、AI 说明、FAQ 及 500 MB 提交上限，并明确授权推送尚未提交的成果。Codex 核对当前 ZIP 为 2,142,134 字节，更新项目要求和交接说明。
+- 本轮发布范围为阶段 8 的代码、文档和紧凑验证记录。Codex 与独立审阅代理核对逐文件白名单、既有测试凭据及源码散列；没有重新训练、评价或编译报告，原报告与 ZIP 散列保持不变。
+- 报告、提交包、数据、权重、环境和解包副本继续保留本地；本轮授权仅用于私有 Git 代码与文档发布，作业仍由用户提交。

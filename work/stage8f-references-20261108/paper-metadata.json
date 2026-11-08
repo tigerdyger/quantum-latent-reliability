@@ -1,0 +1,252 @@
+{
+  "Kingma2014": {
+    "url": "https://arxiv.org/abs/1312.6114v11",
+    "status": "success",
+    "metadata": {
+      "citation_title": [
+        "Auto-Encoding Variational Bayes"
+      ],
+      "citation_author": [
+        "Kingma, Diederik P",
+        "Welling, Max"
+      ],
+      "citation_date": [
+        "2013/12/20"
+      ],
+      "citation_online_date": [
+        "2022/12/10"
+      ],
+      "citation_pdf_url": [
+        "https://arxiv.org/pdf/1312.6114"
+      ],
+      "citation_arxiv_id": [
+        "1312.6114"
+      ]
+    },
+    "official_bibtex": []
+  },
+  "Kingma2015": {
+    "url": "https://arxiv.org/abs/1412.6980v9",
+    "status": "success",
+    "metadata": {
+      "citation_title": [
+        "Adam: A Method for Stochastic Optimization"
+      ],
+      "citation_author": [
+        "Kingma, Diederik P.",
+        "Ba, Jimmy"
+      ],
+      "citation_date": [
+        "2014/12/22"
+      ],
+      "citation_online_date": [
+        "2017/01/30"
+      ],
+      "citation_pdf_url": [
+        "https://arxiv.org/pdf/1412.6980"
+      ],
+      "citation_arxiv_id": [
+        "1412.6980"
+      ]
+    },
+    "official_bibtex": []
+  },
+  "Chen2017": {
+    "url": "https://arxiv.org/abs/1611.02731v2",
+    "status": "success",
+    "metadata": {
+      "citation_title": [
+        "Variational Lossy Autoencoder"
+      ],
+      "citation_author": [
+        "Chen, Xi",
+        "Kingma, Diederik P.",
+        "Salimans, Tim",
+        "Duan, Yan",
+        "Dhariwal, Prafulla",
+        "Schulman, John",
+        "Sutskever, Ilya",
+        "Abbeel, Pieter"
+      ],
+      "citation_date": [
+        "2016/11/08"
+      ],
+      "citation_online_date": [
+        "2017/03/04"
+      ],
+      "citation_pdf_url": [
+        "https://arxiv.org/pdf/1611.02731"
+      ],
+      "citation_arxiv_id": [
+        "1611.02731"
+      ]
+    },
+    "official_bibtex": []
+  },
+  "Gulrajani2017": {
+    "url": "https://arxiv.org/abs/1611.05013v1",
+    "status": "success",
+    "metadata": {
+      "citation_title": [
+        "PixelVAE: A Latent Variable Model for Natural Images"
+      ],
+      "citation_author": [
+        "Gulrajani, Ishaan",
+        "Kumar, Kundan",
+        "Ahmed, Faruk",
+        "Taiga, Adrien Ali",
+        "Visin, Francesco",
+        "Vazquez, David",
+        "Courville, Aaron"
+      ],
+      "citation_date": [
+        "2016/11/15"
+      ],
+      "citation_online_date": [
+        "2016/11/15"
+      ],
+      "citation_pdf_url": [
+        "https://arxiv.org/pdf/1611.05013"
+      ],
+      "citation_arxiv_id": [
+        "1611.05013"
+      ]
+    },
+    "official_bibtex": []
+  },
+  "Zhang2022": {
+    "url": "https://arxiv.org/abs/2205.14539v1",
+    "status": "success",
+    "metadata": {
+      "citation_title": [
+        "Improving VAE-based Representation Learning"
+      ],
+      "citation_author": [
+        "Zhang, Mingtian",
+        "Xiao, Tim Z.",
+        "Paige, Brooks",
+        "Barber, David"
+      ],
+      "citation_date": [
+        "2022/05/28"
+      ],
+      "citation_online_date": [
+        "2022/05/28"
+      ],
+      "citation_pdf_url": [
+        "https://arxiv.org/pdf/2205.14539"
+      ],
+      "citation_arxiv_id": [
+        "2205.14539"
+      ]
+    },
+    "official_bibtex": []
+  },
+  "He2019": {
+    "url": "https://arxiv.org/abs/1901.05534v2",
+    "status": "success",
+    "metadata": {
+      "citation_title": [
+        "Lagging Inference Networks and Posterior Collapse in Variational Autoencoders"
+      ],
+      "citation_author": [
+        "He, Junxian",
+        "Spokoyny, Daniel",
+        "Neubig, Graham",
+        "Berg-Kirkpatrick, Taylor"
+      ],
+      "citation_date": [
+        "2019/01/16"
+      ],
+      "citation_online_date": [
+        "2019/01/28"
+      ],
+      "citation_pdf_url": [
+        "https://arxiv.org/pdf/1901.05534"
+      ],
+      "citation_arxiv_id": [
+        "1901.05534"
+      ]
+    },
+    "official_bibtex": []
+  },
+  "Alemi2018": {
+    "url": "https://proceedings.mlr.press/v80/alemi18a.html",
+    "status": "success",
+    "metadata": {
+      "citation_publisher": [
+        "PMLR"
+      ],
+      "citation_title": [
+        "Fixing a Broken ELBO"
+      ],
+      "citation_language": [
+        "en"
+      ],
+      "citation_abstract_html_url": [
+        "https://proceedings.mlr.press/v80/alemi18a.html"
+      ],
+      "citation_pdf_url": [
+        "http://proceedings.mlr.press/v80/alemi18a/alemi18a.pdf"
+      ],
+      "citation_firstpage": [
+        "159"
+      ],
+      "citation_lastpage": [
+        "168"
+      ],
+      "citation_author": [
+        "Alexander Alemi",
+        "Ben Poole",
+        "Ian Fischer",
+        "Joshua Dillon",
+        "Rif A. Saurous",
+        "Kevin Murphy"
+      ],
+      "citation_publication_date": [
+        "2018/07/03"
+      ],
+      "citation_inbook_title": [
+        "International Conference on Machine Learning"
+      ],
+      "citation_conference_title": [
+        "International Conference on Machine Learning"
+      ],
+      "citation_issn": [
+        "2640-3498"
+      ]
+    },
+    "official_bibtex": [
+      "@InProceedings{pmlr-v80-alemi18a,\n  title = \t {Fixing a Broken {ELBO}},\n  author =       {Alemi, Alexander and Poole, Ben and Fischer, Ian and Dillon, Joshua and Saurous, Rif A. and Murphy, Kevin},\n  booktitle = \t {Proceedings of the 35th International Conference on Machine Learning},\n  pages = \t {159--168},\n  year = \t {2018},\n  editor = \t {Dy, Jennifer and Krause, Andreas},\n  volume = \t {80},\n  series = \t {Proceedings of Machine Learning Research},\n  month = \t {10--15 Jul},\n  publisher =    {PMLR},\n  pdf = \t {http://proceedings.mlr.press/v80/alemi18a/alemi18a.pdf},\n  url = \t {https://proceedings.mlr.press/v80/alemi18a.html},\n  abstract = \t {Recent work in unsupervised representation learning has focused on learning deep directed latentvariable models. Fitting these models by maximizing the marginal likelihood or evidence is typically intractable, thus a common approximation is to maximize the evidence lower bound (ELBO) instead. However, maximum likelihood training (whether exact or approximate) does not necessarily result in a good latent representation, as we demonstrate both theoretically and empirically. In particular, we derive variational lower and upper bounds on the mutual information between the input and the latent variable, and use these bounds to derive a rate-distortion curve that characterizes the tradeoff between compression and reconstruction accuracy. Using this framework, we demonstrate that there is a family of models with identical ELBO, but different quantitative and qualitative characteristics. Our framework also suggests a simple new method to ensure that latent variable models with powerful stochastic decoders do not ignore their latent code.}\n}\n"
+    ]
+  },
+  "Harris2020": {
+    "url": "https://numpy.org/citing-numpy/",
+    "status": "success",
+    "metadata": {},
+    "official_bibtex": [
+      "@Article{         harris2020array,\n title         = {Array programming with {NumPy}},\n author        = {Charles R. Harris and K. Jarrod Millman and St{\\'{e}}fan J.\n                 van der Walt and Ralf Gommers and Pauli Virtanen and David\n                 Cournapeau and Eric Wieser and Julian Taylor and Sebastian\n                 Berg and Nathaniel J. Smith and Robert Kern and Matti Picus\n                 and Stephan Hoyer and Marten H. van Kerkwijk and Matthew\n                 Brett and Allan Haldane and Jaime Fern{\\'{a}}ndez del\n                 R{\\'{i}}o and Mark Wiebe and Pearu Peterson and Pierre\n                 G{\\'{e}}rard-Marchant and Kevin Sheppard and Tyler Reddy and\n                 Warren Weckesser and Hameer Abbasi and Christoph Gohlke and\n                 Travis E. Oliphant},\n year          = {2020},\n month         = sep,\n journal       = {Nature},\n volume        = {585},\n number        = {7825},\n pages         = {357--362},\n doi           = {10.1038/s41586-020-2649-2},\n publisher     = {Springer Science and Business Media {LLC}},\n url           = {https://doi.org/10.1038/s41586-020-2649-2}\n}"
+    ]
+  },
+  "Virtanen2020": {
+    "url": "https://scipy.org/citing-scipy/",
+    "status": "success",
+    "metadata": {},
+    "official_bibtex": [
+      "@ARTICLE{2020SciPy-NMeth,\n  author  = {Virtanen, Pauli and Gommers, Ralf and Oliphant, Travis E. and\n            Haberland, Matt and Reddy, Tyler and Cournapeau, David and\n            Burovski, Evgeni and Peterson, Pearu and Weckesser, Warren and\n            Bright, Jonathan and {van der Walt}, St{\\'e}fan J. and\n            Brett, Matthew and Wilson, Joshua and Millman, K. Jarrod and\n            Mayorov, Nikolay and Nelson, Andrew R. J. and Jones, Eric and\n            Kern, Robert and Larson, Eric and Carey, C J and\n            Polat, {\\.I}lhan and Feng, Yu and Moore, Eric W. and\n            {VanderPlas}, Jake and Laxalde, Denis and Perktold, Josef and\n            Cimrman, Robert and Henriksen, Ian and Quintero, E. A. and\n            Harris, Charles R. and Archibald, Anne M. and\n            Ribeiro, Ant{\\^o}nio H. and Pedregosa, Fabian and\n            {van Mulbregt}, Paul and {SciPy 1.0 Contributors}},\n  title   = {{{SciPy} 1.0: Fundamental Algorithms for Scientific\n            Computing in Python}},\n  journal = {Nature Methods},\n  year    = {2020},\n  volume  = {17},\n  pages   = {261--272},\n  adsurl  = {https://rdcu.be/b08Wh},\n  doi     = {10.1038/s41592-019-0686-2},\n}\n"
+    ]
+  },
+  "Hunter2007": {
+    "url": "https://matplotlib.org/stable/project/citing.html",
+    "status": "success",
+    "metadata": {},
+    "official_bibtex": [
+      "@Article{Hunter:2007,\n  Author    = {Hunter, J. D.},\n  Title     = {Matplotlib: A 2D graphics environment},\n  Journal   = {Computing in Science \\& Engineering},\n  Volume    = {9},\n  Number    = {3},\n  Pages     = {90--95},\n  abstract  = {Matplotlib is a 2D graphics package used for Python for\n  application development, interactive scripting, and publication-quality\n  image generation across user interfaces and operating systems.},\n  publisher = {IEEE COMPUTER SOC},\n  doi       = {10.1109/MCSE.2007.55},\n  year      = 2007\n}\n"
+    ]
+  },
+  "Ansel2024": {
+    "url": "https://raw.githubusercontent.com/pytorch/pytorch/main/CITATION.cff",
+    "status": "success",
+    "official_cff": "cff-version: 1.2.0\nmessage: If you use this software, please cite it as below.\ntitle: PyTorch\nauthors:\n  - family-names: PyTorch Team\nurl: https://pytorch.org\npreferred-citation:\n  type: conference-paper\n  title: \"PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode Transformation and Graph Compilation\"\n  authors:\n    - family-names: Ansel\n      given-names: Jason\n    - family-names: Yang\n      given-names: Edward\n    - family-names: He\n      given-names: Horace\n    - family-names: Gimelshein\n      given-names: Natalia\n    - family-names: Jain\n      given-names: Animesh\n    - family-names: Voznesensky\n      given-names: Michael\n    - family-names: Bao\n      given-names: Bin\n    - family-names: Bell\n      given-names: Peter\n    - family-names: Berard\n      given-names: David\n    - family-names: Burovski\n      given-names: Evgeni\n    - family-names: Chauhan\n      given-names: Geeta\n    - family-names: Chourdia\n      given-names: Anjali\n    - family-names: Constable\n      given-names: Will\n    - family-names: Desmaison\n      given-names: Alban\n    - family-names: DeVito\n      given-names: Zachary\n    - family-names: Ellison\n      given-names: Elias\n    - family-names: Feng\n      given-names: Will\n    - family-names: Gong\n      given-names: Jiong\n    - family-names: Gschwind\n      given-names: Michael\n    - family-names: Hirsh\n      given-names: Brian\n    - family-names: Huang\n      given-names: Sherlock\n    - family-names: Kalambarkar\n      given-names: Kshiteej\n    - family-names: Kirsch\n      given-names: Laurent\n    - family-names: Lazos\n      given-names: Michael\n    - family-names: Lezcano\n      given-names: Mario\n    - family-names: Liang\n      given-names: Yanbo\n    - family-names: Liang\n      given-names: Jason\n    - family-names: Lu\n      given-names: Yinghai\n    - family-names: Luk\n      given-names: CK\n    - family-names: Maher\n      given-names: Bert\n    - family-names: Pan\n      given-names: Yunjie\n    - family-names: Puhrsch\n      given-names: Christian\n    - family-names: Reso\n      given-names: Matthias\n    - family-names: Saroufim\n      given-names: Mark\n    - family-names: Siraichi\n      given-names: Marcos Yukio\n    - family-names: Suk\n      given-names: Helen\n    - family-names: Suo\n      given-names: Michael\n    - family-names: Tillet\n      given-names: Phil\n    - family-names: Wang\n      given-names: Eikan\n    - family-names: Wang\n      given-names: Xiaodong\n    - family-names: Wen\n      given-names: William\n    - family-names: Zhang\n      given-names: Shunting\n    - family-names: Zhao\n      given-names: Xu\n    - family-names: Zhou\n      given-names: Keren\n    - family-names: Zou\n      given-names: Richard\n    - family-names: Mathews\n      given-names: Ajit\n    - family-names: Chanan\n      given-names: Gregory\n    - family-names: Wu\n      given-names: Peng\n    - family-names: Chintala\n      given-names: Soumith\n  collection-title: \"29th ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 2 (ASPLOS '24)\"\n  collection-type: proceedings\n  month: 4\n  year: 2024\n  publisher:\n    name: ACM\n  doi: \"10.1145/3620665.3640366\"\n  url: \"https://docs.pytorch.org/assets/pytorch2-2.pdf\"\n"
+  }
+}

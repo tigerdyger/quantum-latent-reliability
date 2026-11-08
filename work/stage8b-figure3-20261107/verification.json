@@ -1,0 +1,148 @@
+{
+  "purpose": "stage8b_figure3_and_section44_verification",
+  "checked_at_utc": "2026-11-07T13:19:33.719895+00:00",
+  "status": "passed",
+  "scope": "Figure 3 and English Results Section 4.4 only; draft awaiting user review.",
+  "git_head": "f873de239a3e70d3c9d0cee9c6f46e3636a67af7",
+  "checks": {
+    "data": {
+      "paired_differences": 54,
+      "original_warmup_constant_values": 108,
+      "mean_sd_groups": 18,
+      "max_recalculation_difference": 0.0,
+      "details": "work/stage8b-figure3-20261107/data-review.json"
+    },
+    "alignment": {
+      "verdict": "PASS",
+      "maximum_geometry_deviations_pt": {
+        "bottom": 0.0,
+        "top": 0.0,
+        "width": 2.842170943040401e-14,
+        "height": 0.0,
+        "gutter": 0.0
+      }
+    },
+    "collisions": {
+      "fail": 0,
+      "warn": 0,
+      "contained_fill_overlays": 0,
+      "contained_image_overlays": 0
+    },
+    "pdf": {
+      "size_mm": [
+        170.00000237358938,
+        116.00000389946831
+      ],
+      "fonts": [
+        "EPMACK+Arial-BoldMT",
+        "CECFXM+Arial-BoldMT",
+        "EQBLDW+ArialMT",
+        "EASPMU+ArialMT"
+      ],
+      "text_sizes_pt": [
+        10.0
+      ],
+      "raster_images": 0
+    },
+    "png": {
+      "dimensions_px": [
+        2007,
+        1370
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    "svg_editable_text": true,
+    "source_preflight": {
+      "PASS": 18,
+      "WARN": 3,
+      "FAIL": 0
+    },
+    "reviewed_source_advisories": {
+      "EXPORT-RASTER": "Vector PDF is the report asset; no course TIFF requirement.",
+      "RASTER-DPI": "300 dpi PNG preview accompanies vector PDF.",
+      "FINAL-WIDTH": "170 mm chosen for A4 single-column report; recheck placement at whole-report typesetting."
+    },
+    "rendered_visual_review": {
+      "reviewer": "Codex",
+      "artifacts": [
+        "report/figures/figure3/run-01/figure3.png",
+        "work/stage8b-figure3-20261107/pdf-preview-run-01.png"
+      ],
+      "panel_a": "All six model/budget groups and three seeds visible; near-zero changes kept on the shared linear scale; source CSV retains exact values.",
+      "panel_b": "All paired values and SD visible; full/400 includes a near-zero improvement; short/400 retains the larger positive difference.",
+      "panel_c": "Signed change in permutation response shown with its zero reference; all seed values and SD within axes.",
+      "layout": "Model/epoch labels, scope headers, panel labels, units and legend legible; no visible clipping or text overlap.",
+      "redundant_encoding": "Model rows identify models without colour; marker shapes identify seeds; vertical offsets do not change values.",
+      "colour_vision_simulation_performed": false
+    },
+    "manuscript": "Actual English text and caption independently reviewed; three-seed pairing, development scopes, schedule, target reversals and non-monotonic ordering checked.",
+    "style": "Actual English and Chinese drafts reviewed under applicable academic-humanizer, anti-defensive-writing and shuorenhua guidance.",
+    "protected_sha256": {
+      "configs/stage4-draft.json": "aab8f16b3679515f8a1bf285ba6cbdb2b7ff6dfadacfe337368cce8372b9267e",
+      "work/stage4-frozen-v1.0/protocol-v1.0.json": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806",
+      "work/stage7-frozen-20261101/seal.json": "92d28e2f4500957c29a7eb573c6eab19fa9065adfa239dddcf9ff8cf510fa1b3",
+      "work/stage5-main-20261031/summary/summary.json": "027649d4b64773f0914dc2eb905fdf53f7d7a339810dc5546cc53aaded4ef8b0",
+      "work/stage6-main-20261101/summary/summary.json": "1a0a678472065902ad645f850a854b481ebc6bfa53914c469cb01ec0c522a3f1",
+      "work/stage7-final-20261101/summary/summary.json": "14715d8383902c8d512c08b43ba2339b78b77f88297d872a03e8b6801efe0bd8",
+      "work/stage7-fix-20261101/verification.json": "a15b1e10d031ea627e5a25337038170da86324f92fcc45cef11aa57298a7dd05",
+      "report/sections/04-1-three-evaluations.md": "af4c8fe7394a8a753ae1888f3d7bba7894984931f333b386b16230a0e7ee66b5",
+      "report/figures/figure2/run-02/manifest.json": "a7e3045911dd4b0417d81c45abde36504c332d37ffe39cfda49f01fffa7ebd48",
+      "report/sections/04-2-physical-targets-and-baselines.md": "61779f15767ddd1189e34512480ee4c04b7d749641cd4471d911d4c1a683d8f2",
+      "report/tables/table2/run-01/table2.md": "59a8e75e06526761812fdbca9e302fb9b7066b7ba417889e377919e9b0bac74f",
+      "report/tables/table2/run-01/manifest.json": "71243667c02e218abb7fb3bcc3dee8ad4d7e950054324e64247bd26476287b17",
+      "report/sections/04-3-capacity-seeds-and-budget.md": "33d9870ebc469876de997bcd2f6f6d7bcb3ca2eff51ee0ee049344630af34364"
+    },
+    "previous_figure2_table2_artifacts": "All hashes match original manifests.",
+    "git_diff_check": "passed",
+    "new_file_whitespace_check": "passed",
+    "local_ignored_assets": [
+      "report/sections/04-4-kl-warmup-sensitivity.md",
+      "report/figures/figure3/run-01/figure3.pdf",
+      "report/figures/figure3/run-01/seed-data.csv"
+    ],
+    "allowlisted_files": [
+      "tools/plot_report_figure3.py",
+      "work/stage8b-figure3-20261107/verification.json",
+      "work/stage8b-figure3-20261107/data-review.json"
+    ],
+    "markdown_links": {
+      "checked": 33,
+      "missing": 0
+    }
+  },
+  "commands": {
+    "render": "work/.stage5-plot-venv/bin/python tools/plot_report_figure3.py --output report/figures/figure3/run-01 --alignment-auditor /Users/shaokang/.agents/skills/nature-figure/scripts/audit_panel_alignment.py",
+    "source_preflight": ".venv/bin/python /Users/shaokang/.agents/skills/nature-figure/scripts/validate_figure.py tools/plot_report_figure3.py --json",
+    "pdf_text": ".venv/bin/python /Users/shaokang/.agents/skills/nature-figure/scripts/audit_pdf_text.py report/figures/figure3/run-01/figure3.pdf --min-pt 5 --json",
+    "collision": "/Users/shaokang/.agents/runtimes/paper-tools/bin/python /Users/shaokang/.agents/skills/nature-figure/scripts/audit_figure_collisions.py report/figures/figure3/run-01/figure3.pdf --json-out work/stage8b-figure3-20261107/collision-run-01.json --overlay-pdf work/stage8b-figure3-20261107/collision-run-01.pdf"
+  },
+  "file_sha256": {
+    "report/sections/04-4-kl-warmup-sensitivity.md": "2ae0051e749e03561730d077dd10ddb9ccef59d2cbc289c6d4a1dce79939dabb",
+    "tools/plot_report_figure3.py": "265a1bc60bb64490f8fb78d4c33b4008196f69816565b54bc53cb575b7b93598",
+    "work/STAGE8B.md": "dce7c16a4cfda95cfa6d80495d6a4b731f74c8440da3dc719e15842321b66547",
+    "work/PROJECT_PLAN.md": "e5df89f408b7177d3d2d7e01508e31f7118aafc68a3da74e0851384d225bce8e",
+    "work/AI_USE_LOG.md": "58389c577a1a69124ca1a732293d3d0cde78418b42fe13136d74ee0e21805138",
+    "README.md": "32ca763e7cfe109b0db8a8880f693ad5014221b9b0b6ec097016f43003c8842a",
+    ".gitignore": "49ff995c038ae93fea33fa3a6c1b9cf226d26ec2df935e40ce5c944d850295dd"
+  },
+  "qa_sha256": {
+    "work/stage8b-figure3-20261107/data-review.json": "81253792a60ee3b56cde7e1fa050d7cef60d82771977bf02530eafeed1fca1ec",
+    "work/stage8b-figure3-20261107/source-preflight.json": "6968e3bc83a8c4efb7dc0206a7421a22c911a49dcabe12ed5969319c165802ad",
+    "work/stage8b-figure3-20261107/pdf-text-run-01.json": "133fc917c91ec5708f16a4f24dc95ab70a8badc6363838e286708a3024bd6e39",
+    "work/stage8b-figure3-20261107/collision-run-01.json": "eb6da6acec07ebb0977d931192fdefde66e3ce73e012c6b3d8e5e8ac8152f2b2",
+    "work/stage8b-figure3-20261107/pdf-preview-run-01.png": "5e3a973c9ba58a305d2ef4ceaf9410c054a0a4ac71c90a6187c5e86294adc5b2"
+  },
+  "figure_manifest_sha256": "4f17c07042baefcf907ce5faf0731a932b5399d9139665248e8dfba30254dfb0",
+  "experiments_run": false,
+  "full_model_test_suite_run": false,
+  "new_statistical_tests": false,
+  "push_performed": false,
+  "remaining": "User review of this unit and later report-level layout; other report sections are outside this unit."
+}

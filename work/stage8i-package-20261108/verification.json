@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "created_at_utc": "2026-11-08T12:47:27.851402+00:00",
+  "purpose": "stage8i_local_zip_and_extracted_source_verification",
+  "archive": "/Users/shaokang/workplace/quantum-latent-reliability/submission/SC4001_Group183_20261108/SC4001_Group183.zip",
+  "archive_bytes": 2142134,
+  "archive_sha256": "c1086314f8ae38c33233447ccbddd05c6b867c563adc8bebdda333049fa8ecfa",
+  "file_count": 167,
+  "all_source_zip_extracted_hashes_match": true,
+  "crc_check": "passed",
+  "extracted_current_tests": 306,
+  "extracted_pilot_regressions": 5,
+  "test_receipt": "extracted-pretest/pretest.json",
+  "test_environment": "Existing independent stage8h venv, Python 3.12.13, same Apple Silicon macOS",
+  "report_unchanged": true,
+  "report_main_pages": 9,
+  "report_total_pages": 12,
+  "pdf_layout_evidence": "stage8g-pdf-20261108/verification.json (same PDF bytes; no new rendering this turn)",
+  "protected_preexisting_files": 522,
+  "approved_document_updates": [
+    ".gitignore",
+    "README.md",
+    "work/AI_USE_LOG.md",
+    "work/PROJECT_PLAN.md",
+    "work/STAGE8H.md"
+  ],
+  "other_preexisting_files_unchanged": 517,
+  "independent_archive_review": "passed",
+  "git_diff_check": "passed",
+  "staged_files": 0,
+  "pushed": false,
+  "uploaded": false,
+  "submitted": false,
+  "formal_training_rerun": false,
+  "final_test_evaluation_rerun": false,
+  "nonblocking_notes": [
+    "Two SFM archival README links refer to historical documents outside the package; runtime and primary reproduction instructions are complete."
+  ],
+  "remaining": [
+    "Latest official course requirements and submission settings to be checked in the main course chat.",
+    "Solo-group peer review procedure remains unspecified in materials already provided.",
+    "User submission."
+  ]
+}

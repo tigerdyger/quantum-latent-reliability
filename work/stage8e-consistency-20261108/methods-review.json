@@ -1,0 +1,249 @@
+{
+  "schema": "stage8e_methods_consistency_review_v1",
+  "created_at_utc": "2026-11-08T11:00:56.486567+00:00",
+  "scope": "Read-only cross-section methods consistency review; only this receipt created. No models, tests, new experiments, external searches, checkpoint loading or data-array loading.",
+  "verdict": "No required methods correction found within the checked scope.",
+  "sources": [
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/report/sections/00-abstract.md",
+      "sha256": "05e8b042573e21c374217efccaded4d4b64a0a9b1c5c94c2fc5ec071b2dd131e"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/report/sections/01-introduction.md",
+      "sha256": "acc330f51ebb9297ed5ccf99b15ff860b827a24c9e5cad94a74ba50f13490a6b"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/report/sections/03-1-physical-system-and-data.md",
+      "sha256": "7bf2494f05e8754a93ea842461c7b82dcd6fc5f17702c89876579b377945b687"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/report/sections/03-2-models-and-context-controls.md",
+      "sha256": "4b5e4338c5b5ff107735ecf2cfb7d92365c514ae4e95d493edcc54512dd95e5e"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/report/sections/03-3-training-protocol.md",
+      "sha256": "2cbf0320d1dc6c5c9a244fe2b575a1627d49a84fe56a2275422a7e64d5480e7a"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/report/sections/03-4-evaluation-methods.md",
+      "sha256": "0836be78c8f4292e2e1d6d107fd9c08034a566754d0a7f7eff2b83ab2fb439d3"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/report/sections/05-discussion.md",
+      "sha256": "4cd5a431cfceeec67834ffc0d5b2d10e1ffef16e9290b70b99c9343311905e9e"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/report/sections/06-conclusion.md",
+      "sha256": "90644162814bdf106c9c68af6268ec73462500bb8e2733b8a4cb5dc89318289e"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/report/tables/table1/run-01/table1.md",
+      "sha256": "80e7e090b4835da3aada6c976e96b007e504d0b3cb254c60d11c7658a6c1eb65"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage4-frozen-v1.0/protocol-v1.0.json",
+      "sha256": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage4d-audit-20261031/stop-rule-erratum.json",
+      "sha256": "09ddef57abeaf9c7ea583df85491e46cf98ff1b97dc3232835598b7c871f68a7"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage7-frozen-20261101/seal.json",
+      "sha256": "92d28e2f4500957c29a7eb573c6eab19fa9065adfa239dddcf9ff8cf510fa1b3"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/quantum_latent/physics.py",
+      "sha256": "26ae8e2dc4a6d0af5592ef64e873dff4355319467c65bf8a2631c4857dc69236"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/quantum_latent/data.py",
+      "sha256": "b4e90ce68a5bc074b090ebaa35090eb9e8ca2dcc38649c2c02c88c1b3fc2a289"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/quantum_latent/models.py",
+      "sha256": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/quantum_latent/training.py",
+      "sha256": "68290004cc356f46eae3b994681ffada87b00a5f6f0bcf947121794fbbb2fa00"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/quantum_latent/experiment.py",
+      "sha256": "c2665a6d61c22c453bec4b15e971c3184b156cd9869e476c4baaddc146a02fae"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/quantum_latent/probes.py",
+      "sha256": "5f3338a0aabcc3778a6ccc82eab391dbf4d5360364b6a6eb76693857c1fb21dc"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/quantum_latent/evaluation.py",
+      "sha256": "4ade282b5ecc8b1f5b99993cd21938541769cba289a1d2b50d7b9ac93956c57d"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/quantum_latent/final_data.py",
+      "sha256": "f60e52077d5dcff1fd63e5ee06aa92c9251e0d8fc3c0aff6dd426529ec64f9b2"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/tools/check_stage4c.py",
+      "sha256": "12711ece33f5d8a9986deee25bc0c46ae89e22988efac8dc869d6d1c57ad93e0"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/tools/check_stage4d.py",
+      "sha256": "f6cc85fb2ffedd115394514064acdc16649ffea289c2f7e0b82eb2798da052e7"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/tools/run_stage5.py",
+      "sha256": "6dafe4bcff5e96cdcd347ee47d3505e5b27f2677f26a760e0c1148ec792fb2d9"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/tools/run_stage6.py",
+      "sha256": "5c30b05675c9cda064e56e79e2ac2241caf0023c7c086c7694047337edd7c862"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/tools/run_stage7.py",
+      "sha256": "0a8111ef33c6a9af9037473ec4eae905c82c66d1606b4f358bec3f61f9c339bf"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/tools/summarize_stage5.py",
+      "sha256": "c8edc173e44861032a97cdae1d03c0b683d584c380515bfbd1ddb85b09bdaae8"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/tools/summarize_stage7.py",
+      "sha256": "506da127384db72782295983451483cdaceafb1b5a3ceef0fd5ddd7f28739973"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage7-frozen-20261101/source/tools/run_stage7.py",
+      "sha256": "202781327ca17a98badb56f27b1cf0c1bf5d7eca13e32e2a67f33a6dbe9b4e0e"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/data/development-stage4c-20261031/manifest.json",
+      "sha256": "5460a5bf01e104d4b97be7897f68fd028b8bc21a128cf2c4b229c64a4560863b"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/data/final-stage7-20261101/manifest.json",
+      "sha256": "9f685773e0b4403eafa3c9b19d2591ccbfefcc1073afff2ba2d9235299fe25d5"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/data/final-stage7-20261101/generation.json",
+      "sha256": "d4575ad73f6fecb2973248de582b9cb37f69c290c5583ae8ee7a0eccc35886b5"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage5-main-20261031/run-01/results.json",
+      "sha256": "7a830e3f34e4b51d5c78dc950c90200876413f2b05f9d52230a589c927accc77"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage6-main-20261101/run-01/results.json",
+      "sha256": "e34b9e01569f7bb806fab8741119efd10cfbbc7c1bbffe9cb497f339a9f502ac"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage7-final-20261101/run-01/results.json",
+      "sha256": "1914aded2fd09438c3a1647b3d3466525744bc5ecd661a98ed520cb394a5d86f"
+    }
+  ],
+  "checks": [
+    {
+      "topic": "Hamiltonian and observables",
+      "locations": "03-1:6-23; physics.py:50-70,92-124",
+      "finding": "+J1 ZZ +J2 ZZi+2 +h X; J1=-1, Pauli units, periodic indices, s=1-2x; C1/C2 and mean-of-squared-magnetization match.",
+      "status": "consistent"
+    },
+    {
+      "topic": "Ground-state numerical acceptance",
+      "locations": "03-1:12; development manifest progress; final generation points",
+      "finding": "49 development and36 final accepted; stored minimum gap0.005884973029557372, maximum residual2.245740825720811e-14, maximum norm error1.9984014443252818e-15. No new eigensolves.",
+      "status": "consistent"
+    },
+    {
+      "topic": "Point split and independent banks",
+      "locations": "03-1:25; protocol data.development; training.py:11-31",
+      "finding": "Four corner anchors plus31 random train points;7 validation and7 holdout. Both banks49x256x8 with distinct split/training-bank/readout-bank seeds; only35 points enter generative fitting.",
+      "status": "consistent"
+    },
+    {
+      "topic": "Final freeze and population",
+      "locations": "03-1:27; seal; final generation/manifest",
+      "finding": "36 registered cell centres,256 shots each; generation timestamp follows seal and embeds its matching SHA256. New in-domain interpolation, not out-of-domain or new conditional generator evaluation.",
+      "status": "consistent"
+    },
+    {
+      "topic": "Samples-only optimization",
+      "locations": "03-1:25; models.py:98-174; training.py:11-31; run_stage5.py:134-152; experiment.py:220-265",
+      "finding": "Training/validation tensors contain snapshots only; physical labels are used for separate ridge fitting/scoring, not the generative loss or fixed checkpoint selection.",
+      "status": "consistent"
+    },
+    {
+      "topic": "Encoder, context and loss",
+      "locations": "03-2:3-24; models.py:52-69,98-197",
+      "finding": "2D diagonal Gaussian,32/32 tanh encoder,logvar[-8,6]; site MLPs and k0/2/7 masks, no wraparound; one reparameterized draw per snapshot shared across sites; analytic KL; teacher-forced training versus sequential prior generation.",
+      "status": "consistent"
+    },
+    {
+      "topic": "Capacity semantics",
+      "locations": "03-2:24; Table1:3-12; models.py:199-218; protocol.models",
+      "finding": "Six unique configs; effective counts exclude permanently masked weights. Matched VAE totals3404/3419/3404; full-prefix runs shared between panels; AR separate and has no representation readout.",
+      "status": "consistent"
+    },
+    {
+      "topic": "Training schedule and seed units",
+      "locations": "03-3:3-7; experiment.py:42-48,189-217,287-345; saved core/warmup histories",
+      "finding": "All30 core and9 warmup records have400 epochs,8960 snapshots/35 batches per epoch,validation every10 epochs,verified resume flag. Core beta1; warmup min(1,e/10),first3 seeds,development only. Independent streams are initialization,batch,posterior,evaluation.",
+      "status": "consistent"
+    },
+    {
+      "topic": "Distribution scope and GH stopping",
+      "locations": "03-4:3; E01; evaluation.py:65-139,154-202,206-262; run_stage7.py:259-262",
+      "finding": "All60 final saved distribution objects equal their core counterparts; every recorded order retains target_point_count35.50 VAE histories terminate with two passing adjacent comparisons;10 AR entries exact. No quadrature rerun or rigorous-error-bound claim.",
+      "status": "consistent"
+    },
+    {
+      "topic": "Five moments and ridge",
+      "locations": "03-4:5-12; probes.py:70-119,129-195,220-262; check_stage4c.py:35-48",
+      "finding": "Posterior means only;five first/second moments;35-point training scalers use population SD and1e-8 floor;one alpha across3targets from7-point validation MSE,largest exact tie;MSE+alpha norm objective and unpenalized intercept;no train+validation refit.",
+      "status": "consistent"
+    },
+    {
+      "topic": "Shared baselines and shot subset",
+      "locations": "03-4:14; run_stage5.py:107-131; run_stage7.py:234-291; saved baseline inventories",
+      "finding": "One PCA/direct result;five paired random encoders,first3 reused for warmup. PCA fitted on8960 generative training shots.128shot check uses prefix subset and retains256shot maps.",
+      "status": "consistent"
+    },
+    {
+      "topic": "Latent shuffle and statistics",
+      "locations": "03-4:16-18; evaluation.py:265-392; summarize_stage5.py:58,267-295; summarize_stage7.py:234,299",
+      "finding": "Complete posterior z is redrawn eachMC repeat,held across sites;observed recipient prefix fixed;pooled split donors or within-point control,bijective nonself cyclic permutation;20 repeats. All60 final entries say36 points x256shots x20MC. Point weighting and paired seed SD are separate;rate not exact MI.",
+      "status": "consistent"
+    },
+    {
+      "topic": "Other sections preserve method meaning",
+      "locations": "00:3;01:5-9;05:3-11;06:3",
+      "finding": "Abstract/introduction/discussion/conclusion retain training-mixture fit scope,five-moment ridge,final-point interpolation,effective-count capacity qualifier and finite-budget/conditional-on-data interpretation. No targets-as-model-input,proven collapse mechanism or complete quantum-state reconstruction claim.",
+      "status": "consistent"
+    },
+    {
+      "topic": "Sealed versus current implementation",
+      "locations": "stage7 seal source_sha256; current source bytes; sealed source AST",
+      "finding": "Nine core physics/data/model/training/evaluation/probe/runner files checked match seal SHA256. Current stage7 frozen_readout,evaluate_checkpoint,evaluate_baseline ASTs exactly match sealed counterparts despite subsequent verification/atomic-write repairs.",
+      "status": "consistent"
+    }
+  ],
+  "metadata_checks": {
+    "core_runs": 30,
+    "warmup_runs": 9,
+    "final_checkpoints": 60,
+    "final_VAE_checkpoints": 50,
+    "final_AR_checkpoints": 10,
+    "recorded_inconsistencies": [],
+    "new_model_evaluations": 0,
+    "new_tests": 0,
+    "new_experiments": 0
+  },
+  "boundaries": [
+    "This is source/protocol and saved-record consistency review, not fresh numerical validation.",
+    "Reported performance values and scientific citation accuracy are not independently reaudited here; other sections were checked for changes in method meaning.",
+    "Sample-bank arrays and checkpoint tensors were not loaded. Metadata acceptance records do not substitute for the earlier numerical audits."
+  ],
+  "files_created_by_this_subtask": [
+    "work/stage8e-consistency-20261108/methods-review.json"
+  ]
+}

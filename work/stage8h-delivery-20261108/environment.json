@@ -1,0 +1,36 @@
+{
+  "python": "3.12.13",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "prefix": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/venv",
+  "base_prefix": "/Users/shaokang/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none",
+  "sys_path": [
+    "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/code-copy",
+    "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/code-copy",
+    "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/code-copy",
+    "",
+    "/Users/shaokang/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python312.zip",
+    "/Users/shaokang/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12",
+    "/Users/shaokang/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/lib-dynload",
+    "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/venv/lib/python3.12/site-packages"
+  ],
+  "packages": {
+    "filelock": "4.2.4",
+    "setuptools": "84.2.1",
+    "networkx": "3.7",
+    "numpy": "2.5.2",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "fsspec": "2026.9.0",
+    "torch": "2.13.0",
+    "scipy": "1.18.0",
+    "Jinja2": "3.1.6",
+    "typing_extensions": "4.16.0",
+    "MarkupSafe": "3.0.4"
+  },
+  "module_locations": {
+    "numpy": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/venv/lib/python3.12/site-packages/numpy/__init__.py",
+    "scipy": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/venv/lib/python3.12/site-packages/scipy/__init__.py",
+    "torch": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/venv/lib/python3.12/site-packages/torch/__init__.py"
+  },
+  "pyvenv_cfg": "home = /Users/shaokang/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/bin\nimplementation = CPython\nuv = 0.11.19\nversion_info = 3.12.13\ninclude-system-site-packages = false\n"
+}

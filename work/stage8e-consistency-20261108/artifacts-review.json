@@ -1,0 +1,45 @@
+{
+  "purpose": "stage8e_report_artifacts_consistency",
+  "status": "passed",
+  "date_local": "2026-11-08",
+  "plot_group_checks": [
+    {
+      "file": "report/figures/figure2/run-02/group-summary.csv",
+      "numeric_rows_compared": 11,
+      "not_applicable_rows_checked": 1,
+      "status": "passed"
+    },
+    {
+      "file": "report/figures/figure3/run-01/group-summary.csv",
+      "numeric_rows_compared": 18,
+      "not_applicable_rows_checked": 0,
+      "status": "passed"
+    }
+  ],
+  "manifest_checks": [
+    "report/figures/figure2/run-02/manifest.json",
+    "report/figures/figure3/run-01/manifest.json",
+    "report/tables/table1/run-01/manifest.json",
+    "report/tables/table2/run-02/manifest.json"
+  ],
+  "table2_revision": {
+    "old": "report/tables/table2/run-01",
+    "current": "report/tables/table2/run-02",
+    "source_values": 96,
+    "display_cells": 24,
+    "csv_byte_equality": true,
+    "only_markdown_change": "five initializations -> five seeds",
+    "embedded_table_equals_current_artifact": true
+  },
+  "visual_review": {
+    "inspected": [
+      "report/figures/figure1/run-04/figure1.png",
+      "report/figures/figure2/run-02/figure2.png",
+      "report/figures/figure3/run-01/figure3.png"
+    ],
+    "observation": "Panel labels, populations, input masks, zero/N/A AR controls, point markers and mean/SD descriptions agree with current text and captions. Existing PNGs inspected; final page layout not yet rendered."
+  },
+  "experiments_run": false,
+  "figure_regeneration": false,
+  "table2_command": "/Users/shaokang/.agents/runtimes/paper-tools/bin/python tools/build_report_table2.py --output report/tables/table2/run-02"
+}

@@ -1,0 +1,85 @@
+{
+  "purpose": "stage8b_table2_and_section_4_2_verification",
+  "checked_at_utc": "2026-11-07T12:57:03.896010+00:00",
+  "status": "passed",
+  "scope": "Table 2 and English Results 4.2 only; pending user review.",
+  "git_head": "f873de239a3e70d3c9d0cee9c6f46e3636a67af7",
+  "data_checks": {
+    "source_values": 96,
+    "table_cells": 24,
+    "five_seed_mean_sd_cells": 18,
+    "shared_single_values": 6,
+    "details": "work/stage8b-table2-20261107/data-review.json",
+    "temporary_reexport_artifacts_byte_identical": [
+      "table2.md",
+      "source-data.csv",
+      "group-summary.csv",
+      "manifest.json"
+    ]
+  },
+  "text_checks": {
+    "embedded_table_verbatim": true,
+    "independent_actual_draft_review": "passed",
+    "style_review": "Actual English and Chinese prose reviewed under the applicable academic-humanizer, anti-defensive-writing and shuorenhua rules.",
+    "scope": "200 epochs for VAEs, 256 shots, 36 final points; no fitted final readouts.",
+    "target_ordering": "Short C2 is lower in 3/5 same-width paired seeds; the text retains this variation.",
+    "baseline_interpretation": "Random weights versus fitted ridge distinguished; PCA/direct shared values have no across-seed SD."
+  },
+  "protected_sha256": {
+    "configs/stage4-draft.json": "aab8f16b3679515f8a1bf285ba6cbdb2b7ff6dfadacfe337368cce8372b9267e",
+    "work/stage4-frozen-v1.0/protocol-v1.0.json": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806",
+    "work/stage7-frozen-20261101/seal.json": "92d28e2f4500957c29a7eb573c6eab19fa9065adfa239dddcf9ff8cf510fa1b3",
+    "work/stage5-main-20261031/summary/summary.json": "027649d4b64773f0914dc2eb905fdf53f7d7a339810dc5546cc53aaded4ef8b0",
+    "work/stage6-main-20261101/summary/summary.json": "1a0a678472065902ad645f850a854b481ebc6bfa53914c469cb01ec0c522a3f1",
+    "work/stage7-final-20261101/summary/summary.json": "14715d8383902c8d512c08b43ba2339b78b77f88297d872a03e8b6801efe0bd8",
+    "work/stage7-fix-20261101/verification.json": "a15b1e10d031ea627e5a25337038170da86324f92fcc45cef11aa57298a7dd05",
+    "report/sections/04-1-three-evaluations.md": "af4c8fe7394a8a753ae1888f3d7bba7894984931f333b386b16230a0e7ee66b5",
+    "report/figures/figure2/run-02/manifest.json": "a7e3045911dd4b0417d81c45abde36504c332d37ffe39cfda49f01fffa7ebd48"
+  },
+  "approved_figure2_artifact_hashes": "all match the original manifest",
+  "commands": {
+    "export": ".venv/bin/python tools/build_report_table2.py --output report/tables/table2/run-01",
+    "portable_reproduction": ".venv/bin/python tools/build_report_table2.py --summary work/stage7-final-20261101/summary/summary.json --metrics work/stage7-final-20261101/summary/metrics.csv --output report/tables/table2/reproduction"
+  },
+  "initial_failure": {
+    "stage": "Cross-check against saved metrics before output directory creation.",
+    "error": "ValueError: expected one record with kind=random_encoder, found 0",
+    "cause": "The new exporter initially used the entity name as the random baseline kind.",
+    "fix": "Use the original CSV kind random_baseline.",
+    "output_written_on_failed_attempt": false,
+    "original_metrics_changed": false
+  },
+  "file_sha256": {
+    "tools/build_report_table2.py": "e903d68f4742159cd278f0ba02ed7b6c84afc6c4b10e8e8f6f97376a2a80dda0",
+    "work/STAGE8B.md": "62a2e9fc7ba6f1862fbb5fc1a99e7becf0fe756518645d3579aad47839907f8f",
+    "work/AI_USE_LOG.md": "61494c9b88c7131fb2ffc1dcfe369407b010d2912c3191203461686621f5bde4",
+    "work/PROJECT_PLAN.md": "3446fb355290cbd30ce30be5eb86137042922cd36b103221053777a750906cbd",
+    "README.md": "8873e1e8fc2335f6be3a459dcd835e3df66dd9fdbc636c491563f6f473bc0f56",
+    ".gitignore": "91d0e0495ca35e7874d3e47fcdbfe8905e83b11ce72c30f61548ebc922b2c9c2",
+    "report/sections/04-2-physical-targets-and-baselines.md": "61779f15767ddd1189e34512480ee4c04b7d749641cd4471d911d4c1a683d8f2",
+    "report/tables/table2/run-01/table2.md": "59a8e75e06526761812fdbca9e302fb9b7066b7ba417889e377919e9b0bac74f"
+  },
+  "independent_review_sha256": "1df45249b0127c85f37dc01a1deecd3bb1ad8ea52ed0a81c5b13e11746686e3d",
+  "table_manifest_sha256": "71243667c02e218abb7fb3bcc3dee8ad4d7e950054324e64247bd26476287b17",
+  "git_diff_check": "passed",
+  "new_source_and_manuscript_whitespace_check": "passed",
+  "local_ignored_artifacts": [
+    "report/sections/04-2-physical-targets-and-baselines.md",
+    "report/tables/table2/run-01/table2.md",
+    "report/tables/table2/run-01/source-data.csv"
+  ],
+  "explicitly_allowlisted_files": [
+    "tools/build_report_table2.py",
+    "work/stage8b-table2-20261107/data-review.json",
+    "work/stage8b-table2-20261107/verification.json"
+  ],
+  "experiments_run": false,
+  "full_model_test_suite_run": false,
+  "new_dependencies_installed": false,
+  "push_performed": false,
+  "remaining": "User review of this table and section; table width and page breaks will be checked during whole-report typesetting.",
+  "local_markdown_links": {
+    "checked": 19,
+    "missing": 0
+  }
+}

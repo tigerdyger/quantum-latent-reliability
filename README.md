@@ -15,6 +15,15 @@
 - [阶段 5](work/STAGE5.md)：五种子核心实验、两组容量比较、训练曲线与三轴评价。
 - [阶段 6](work/STAGE6.md)：三个配对种子的 KL warmup、预算及指标稳健性，包含读出改善与排序反例。
 - [阶段 7](work/STAGE7.md)：冻结后的 36 个新参数点、60 个 checkpoint 最终评价、逐种子比较与复现证据。
+- [阶段 8A](work/STAGE8A.md)：课程报告主线、页数预算、图表方案与主张—证据对应。
+- [阶段 8B](work/STAGE8B.md)：图 2／3、表 2、英文结果小节 4.1–4.4，以及数据来源与复现。
+- [阶段 8C](work/STAGE8C.md)：方法小节 3.1–3.4、流程图 1、模型配置表 1、来源核查与方法引文。
+- [阶段 8D](work/STAGE8D.md)：摘要、第 1 节引言、第 2 节已有技术、第 5 节讨论、第 6 节结论、AI 使用声明，以及论证与文献依据。
+- [阶段 8E](work/STAGE8E.md)：全文一致性核对、种子术语与引用修正、图表和来源检查。
+- [阶段 8F](work/STAGE8F.md)：正式参考文献、软件引用、出版信息与正文引文对应。
+- [阶段 8G](work/STAGE8G.md)：整篇 PDF 初稿、组装脚本、字体／页数与内容完整性检查。
+- [阶段 8H](work/STAGE8H.md)：独立交付环境、移位运行、候选 ZIP 清单与[集中复现说明](REPRODUCING.md)。
+- [阶段 8I](work/STAGE8I.md)：本地 ZIP、解包测试与[课程主窗口交接说明](work/FINAL_HANDOFF.md)。
 - [进入 4D 前审查](work/PRE4D_AUDIT.md)：问题修复、验证证据和复现命令。
 - [定向查重](work/targeted-literature-20261026/FINDINGS.md)：直接重叠的工作、可参考项目和收窄后的贡献定位。
 - [开题说明](work/PROJECT_BRIEF.md)：已有工作、研究问题、试跑结果与局限。

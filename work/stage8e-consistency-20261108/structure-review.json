@@ -1,0 +1,269 @@
+{
+  "schema": "stage8e_structure_consistency_review_v1",
+  "checked_at_utc": "2026-11-08T11:01:09.106489+00:00",
+  "scope": "只读通读14个报告片段，核对论证、术语、章节与图表指代、结论范围及9个引文与已有来源凭据的对应。没有改正文或重新访问原文。",
+  "status": "no_scientific_blocker; minor_terminology_clarification_and_assembly_items",
+  "section_count": 14,
+  "reviewed_sections": [
+    {
+      "path": "report/sections/00-abstract.md",
+      "sha256": "05e8b042573e21c374217efccaded4d4b64a0a9b1c5c94c2fc5ec071b2dd131e"
+    },
+    {
+      "path": "report/sections/01-introduction.md",
+      "sha256": "acc330f51ebb9297ed5ccf99b15ff860b827a24c9e5cad94a74ba50f13490a6b"
+    },
+    {
+      "path": "report/sections/02-existing-techniques.md",
+      "sha256": "81f48af8881dba00a23395d108c08172c3ce69953440908628b5980191d4bac6"
+    },
+    {
+      "path": "report/sections/03-1-physical-system-and-data.md",
+      "sha256": "7bf2494f05e8754a93ea842461c7b82dcd6fc5f17702c89876579b377945b687"
+    },
+    {
+      "path": "report/sections/03-2-models-and-context-controls.md",
+      "sha256": "4b5e4338c5b5ff107735ecf2cfb7d92365c514ae4e95d493edcc54512dd95e5e"
+    },
+    {
+      "path": "report/sections/03-3-training-protocol.md",
+      "sha256": "2cbf0320d1dc6c5c9a244fe2b575a1627d49a84fe56a2275422a7e64d5480e7a"
+    },
+    {
+      "path": "report/sections/03-4-evaluation-methods.md",
+      "sha256": "0836be78c8f4292e2e1d6d107fd9c08034a566754d0a7f7eff2b83ab2fb439d3"
+    },
+    {
+      "path": "report/sections/04-1-three-evaluations.md",
+      "sha256": "af4c8fe7394a8a753ae1888f3d7bba7894984931f333b386b16230a0e7ee66b5"
+    },
+    {
+      "path": "report/sections/04-2-physical-targets-and-baselines.md",
+      "sha256": "61779f15767ddd1189e34512480ee4c04b7d749641cd4471d911d4c1a683d8f2"
+    },
+    {
+      "path": "report/sections/04-3-capacity-seeds-and-budget.md",
+      "sha256": "33d9870ebc469876de997bcd2f6f6d7bcb3ca2eff51ee0ee049344630af34364"
+    },
+    {
+      "path": "report/sections/04-4-kl-warmup-sensitivity.md",
+      "sha256": "2ae0051e749e03561730d077dd10ddb9ccef59d2cbc289c6d4a1dce79939dabb"
+    },
+    {
+      "path": "report/sections/05-discussion.md",
+      "sha256": "4cd5a431cfceeec67834ffc0d5b2d10e1ffef16e9290b70b99c9343311905e9e"
+    },
+    {
+      "path": "report/sections/06-conclusion.md",
+      "sha256": "90644162814bdf106c9c68af6268ec73462500bb8e2733b8a4cb5dc89318289e"
+    },
+    {
+      "path": "report/sections/07-ai-use-statement.md",
+      "sha256": "8cd0fa73c6b56c0c5c366a5e28f685e0bc2c79135e18619a7b8d0165ad3a9ad0"
+    }
+  ],
+  "reviewed_supporting_files": [
+    {
+      "path": "work/STAGE8C.md",
+      "sha256": "f2f350f0410bf73e44ecfef64dd048664a3a4e25e29e432d35063fd19f4bcd23"
+    },
+    {
+      "path": "work/STAGE8D.md",
+      "sha256": "ee3add448dddc2599cea94c5831cd9704ee5753ad5e1a0c871c5809be0d90d0b"
+    },
+    {
+      "path": "work/stage8c-section32-20261107/verification.json",
+      "sha256": "fec78b08ae08751dfcd761a64c627213ae7aef2216594b8e0095b305b01c11a3"
+    },
+    {
+      "path": "work/stage8c-section33-20261107/verification.json",
+      "sha256": "4a09e899d148f68f601d3abd1c2952a1abca3e97456863662ddc361de1a69c85"
+    },
+    {
+      "path": "work/stage8d-section2-20261107/pixelvae-source.json",
+      "sha256": "9a1d0a0b41145a206a854f868d9b00a831ec39f2fca4de21c0439b348824777e"
+    },
+    {
+      "path": "work/stage8d-section2-20261107/context-sources.json",
+      "sha256": "98309257f9c11c4f886a2f59b5d935541111459092bdd83e41894793a112f9ed"
+    },
+    {
+      "path": "work/stage8d-section2-20261107/quantum-sources.json",
+      "sha256": "052e3e6d102208c017a47e5da7495e57ba3950bf522c3ccc94d99a2ef0b6eaa0"
+    },
+    {
+      "path": "work/stage8d-section5-20261108/optimization-source.json",
+      "sha256": "592a455ed824c24087c146988dea36a0d9b3dbaf5f0dd3fa6ea27ea47ae48f41"
+    },
+    {
+      "path": "report/figures/figure1/run-04/caption.md",
+      "sha256": "0e963a93e23db56989b89fea3a5ae8f2cc20ccec3749d147f2cfcf38ffef5909"
+    },
+    {
+      "path": "report/tables/table1/run-01/table1.md",
+      "sha256": "80e7e090b4835da3aada6c976e96b007e504d0b3cb254c60d11c7658a6c1eb65"
+    }
+  ],
+  "cross_section_findings": [
+    {
+      "id": "S1",
+      "class": "recommended_terminology_clarification",
+      "path": "report/sections/04-2-physical-targets-and-baselines.md",
+      "line": 22,
+      "text": "Table 2将重复单位称为five initializations；3.3已明确VAE seed也改变batch顺序、posterior draws和随机验证。",
+      "evidence": [
+        {
+          "path": "report/sections/03-3-training-protocol.md",
+          "line": 3
+        },
+        {
+          "path": "work/stage8c-section33-20261107/verification.json",
+          "field": "checks.training_seed_interpretation"
+        }
+      ],
+      "minimal_change": "将over five initializations改为over five seeds，并同步表2独立制品的相同表注。",
+      "impact": "消除方差来源的歧义；不改变数据、五次重复或现有统计结论。"
+    },
+    {
+      "id": "S2",
+      "class": "recommended_first_use_expansions",
+      "locations": [
+        {
+          "path": "report/sections/01-introduction.md",
+          "line": 7,
+          "term": "KL"
+        },
+        {
+          "path": "report/sections/03-2-models-and-context-controls.md",
+          "line": 13,
+          "term": "MLP"
+        },
+        {
+          "path": "report/sections/03-4-evaluation-methods.md",
+          "line": 14,
+          "term": "PCA"
+        }
+      ],
+      "text": "三项缩写首次出现时没有展开；可分别加Kullback–Leibler、multilayer perceptron和principal component analysis。RMSE/NLL也可在方法首次使用处显式与已有全称关联。",
+      "impact": "可读性问题，非科学含义冲突；无需同义润色其他正常表述。"
+    }
+  ],
+  "scientific_consistency_passes": [
+    "三类评价范围一致：分布拟合为35训练点的无条件精确混合，最终读出与latent扰动为36个域内新点；warmup的读出与扰动为7个开发holdout点。",
+    "五核心seed与三warmup seed、200主预算与400同运行续训、样本SD与固定测量bank的统计解释一致。",
+    "VAE共享编码器结构而非训练后权重；参数匹配仅针对VAE，AR是单独参照，full运行在两个容量面板复用。",
+    "C1/C2与m2定义、bit到spin及网络输入的两种符号变换、无环绕prefix均无跨节矛盾。",
+    "摘要、引言、讨论、结论保留平均读出差异及目标/seed/warmup反例，没有显著性、普遍单调性、已证明collapse或物理因果宣称。",
+    "直接统计优势限定于指定目标、主预算和同一测量快照；PCA及random encoder没有被写成普遍更优。",
+    "Chen充分优化条件、Alemi rate上界、Zhang的dataset/probe依赖、He训练动态的非机制证据及两项量子先例均与已存来源凭据一致。"
+  ],
+  "citation_check": {
+    "unique_urls": [
+      "https://arxiv.org/abs/1312.6114v11",
+      "https://arxiv.org/abs/1412.6980v9",
+      "https://arxiv.org/abs/1611.02731v2",
+      "https://arxiv.org/abs/1611.05013v1",
+      "https://arxiv.org/abs/1901.05534v2",
+      "https://arxiv.org/abs/2205.14539v1",
+      "https://doi.org/10.1103/cwb8-y25k",
+      "https://doi.org/10.1103/r7pj-gl7r",
+      "https://proceedings.mlr.press/v80/alemi18a.html"
+    ],
+    "unique_source_count": 9,
+    "basis": "核对已有来源JSON与STAGE8C/8D记录；本轮未重新阅读外网全文、未重新核查出版状态。",
+    "mapping": [
+      {
+        "source": "Kingma and Welling, AEVB v11",
+        "receipt": "work/stage8c-section32-20261107/verification.json",
+        "claim": "Gaussian VAE、重参数化和概率目标的方法归属；本项目MLP细节另由实现支持。"
+      },
+      {
+        "source": "Kingma and Ba, Adam v9",
+        "receipt": "work/stage8c-section33-20261107/verification.json",
+        "claim": "仅优化器方法归属；超参数来自项目协议。"
+      },
+      {
+        "source": "PixelVAE v1",
+        "receipt": "work/stage8d-section2-20261107/pixelvae-source.json",
+        "claim": "条件PixelCNN与latent结合及深度对likelihood bound和损失分项的影响。"
+      },
+      {
+        "source": "Chen v2; Zhang v1; Alemi PMLR2018",
+        "receipt": "work/stage8d-section2-20261107/context-sources.json",
+        "claim": "信息分工的优化条件、probe依赖和ELBO/表征用途的区别；未将有限RF当成长程相关为零。"
+      },
+      {
+        "source": "de Schoulepnikoff PRA2025; Møller PRResearch2026",
+        "receipt": "work/stage8d-section2-20261107/quantum-sources.json",
+        "claim": "量子spin/phase数据上的直接先例；未声称本项目复现了原论文目标、架构或结论。"
+      },
+      {
+        "source": "He v2",
+        "receipt": "work/stage8d-section5-20261108/optimization-source.json",
+        "claim": "训练动态与latent使用；本项目warmup没有被等同于其aggressive inference方法。"
+      }
+    ]
+  },
+  "local_section_links": [
+    {
+      "path": "report/sections/04-1-three-evaluations.md",
+      "line": 7,
+      "target": "../figures/figure2/run-02/figure2.png",
+      "exists": true
+    },
+    {
+      "path": "report/sections/04-4-kl-warmup-sensitivity.md",
+      "line": 7,
+      "target": "../figures/figure3/run-01/figure3.png",
+      "exists": true
+    }
+  ],
+  "assembly_and_delivery_items": [
+    {
+      "id": "A1",
+      "class": "typesetting_pending",
+      "locations": [
+        {
+          "path": "report/sections/03-1-physical-system-and-data.md",
+          "line": 1
+        },
+        {
+          "path": "report/sections/04-1-three-evaluations.md",
+          "line": 1
+        }
+      ],
+      "text": "方法小节用###，结果小节用##；14片段中还没有Section3/4总标题。整篇组装时统一层级和编号，不属于科学内容错误。"
+    },
+    {
+      "id": "A2",
+      "class": "figure_table_integration_pending",
+      "text": "Figure2/3与Table2已在片段内出现；Figure1与Table1为独立制品，整篇需纳入。当前正文没有Figure1的行文指代，可在方法开头补一处。Table1已在3.2引用且制品存在。",
+      "paths": [
+        "report/figures/figure1/run-04/figure1.pdf",
+        "report/figures/figure1/run-04/caption.md",
+        "report/tables/table1/run-01/table1.md"
+      ]
+    },
+    {
+      "id": "A3",
+      "class": "bibliography_pending",
+      "text": "9项论文引文目前为行内来源链接，正式排版时需要完整参考文献列表及统一格式。按课程要求另核对实际复用软件的引用位置。"
+    },
+    {
+      "id": "A4",
+      "class": "course_delivery_check_only",
+      "path": "report/sections/07-ai-use-statement.md",
+      "line": 3,
+      "text": "保留用户明确批准的工具用途短句。PROJECT_PLAN课程核对表另列检查方式与个人决策贡献；这些事实已存AI_USE_LOG，交付核对时确认报告中合适的呈现位置，本次不恢复或扩写AI声明。"
+    }
+  ],
+  "execution": {
+    "report_files_modified": false,
+    "experiments_run": 0,
+    "model_evaluations_run": 0,
+    "tests_run": 0,
+    "new_web_queries": 0,
+    "only_written_file": "work/stage8e-consistency-20261108/structure-review.json"
+  },
+  "read_command_note": "首次rg因目标审阅目录尚不存在而停止；改用--no-ignore列出被Git忽略的14个报告片段后完成读取。未把该读取失败计为内容缺失。"
+}

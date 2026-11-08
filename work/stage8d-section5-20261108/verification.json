@@ -1,0 +1,175 @@
+{
+  "purpose": "stage8d_section5_verification",
+  "status": "passed",
+  "review_date_local": "2026-11-08",
+  "timezone": "Asia/Singapore",
+  "date_source": "User and client session date",
+  "git_head": "f873de239a3e70d3c9d0cee9c6f46e3636a67af7",
+  "scope": "English Section 5 Discussion. Introduction approved in this turn; Discussion awaits author review.",
+  "checks": {
+    "word_count_with_heading": 514,
+    "body_paragraphs": 5,
+    "page_budget": 1.0,
+    "page_budget_status": "Word-length target only; complete report typesetting remains pending.",
+    "citation_urls": [
+      "https://arxiv.org/abs/1611.02731v2",
+      "https://proceedings.mlr.press/v80/alemi18a.html",
+      "https://arxiv.org/abs/2205.14539v1",
+      "https://arxiv.org/abs/1901.05534v2"
+    ],
+    "citation_basis": {
+      "reused_prior_primary_reading": [
+        "Chen v2 Sections 2.2/3.1",
+        "Alemi published Sections 1-2 and rate bounds",
+        "Zhang v1 Sections 5.1-5.3"
+      ],
+      "new_targeted_primary_reading": "He v2; exact sections and retrieval outcomes recorded in optimization-source.json"
+    },
+    "independent_reviews": {
+      "scientific_evidence": "Approved methods/results and stored S6/S7 summaries reviewed; revised optimization-difference assertion to an unresolved interpretation and moved Chen optimization condition to first citation.",
+      "argument_and_language": "Five paragraph functions reviewed; evidence, interpretation, readout scope, baseline use and measurement populations consistent.",
+      "literature": "He metadata and relevant original arXiv passages checked; supports training-dynamics motivation, not a claim of inference lag or replication of their algorithm here.",
+      "root_final_read": "Read final English and Chinese text; retained evidence-bearing limitations, removed compensatory value claim after negative baseline result, clarified upper-bound meaning and finite-budget scope."
+    },
+    "paragraph_evidence": [
+      {
+        "paragraph": 1,
+        "role": "Anchor and interpret distinct evaluations",
+        "sources": [
+          "report/sections/04-1-three-evaluations.md",
+          "report/sections/03-4-evaluation-methods.md",
+          "work/stage8d-section2-20261107/context-sources.json"
+        ],
+        "inference": "Information preference is a compatible interpretation with an optimization condition; shuffle is code sensitivity, rate is an MI upper bound."
+      },
+      {
+        "paragraph": 2,
+        "role": "Explain readout accessibility and alternative explanations",
+        "sources": [
+          "report/sections/03-4-evaluation-methods.md",
+          "report/sections/04-2-physical-targets-and-baselines.md",
+          "work/stage8d-section2-20261107/context-sources.json"
+        ],
+        "inference": "Feature loss or probe inaccessibility are possibilities, not experimentally separated mechanisms. Richer probes are a proposed independent validation only."
+      },
+      {
+        "paragraph": 3,
+        "role": "Interpret the direct-statistics baseline",
+        "sources": [
+          "report/sections/03-1-physical-system-and-data.md",
+          "report/sections/04-2-physical-targets-and-baselines.md"
+        ],
+        "scope": "Known Z-basis targets, same 256-shot bank, main 200-epoch final VAE readouts."
+      },
+      {
+        "paragraph": 4,
+        "role": "Qualify context interpretation with capacity and training",
+        "sources": [
+          "report/sections/04-3-capacity-seeds-and-budget.md",
+          "report/sections/04-4-kl-warmup-sensitivity.md",
+          "work/stage8d-section5-20261108/optimization-source.json"
+        ],
+        "scope": "VAE parameter-count matching retains width/connectivity differences; warmup uses seven development holdout points and three paired seeds; finite budgets."
+      },
+      {
+        "paragraph": 5,
+        "role": "State physical and statistical applicability",
+        "sources": [
+          "report/sections/03-1-physical-system-and-data.md",
+          "report/sections/03-4-evaluation-methods.md"
+        ],
+        "scope": "N8, Z basis, fixed ordering, 35 training-mixture points, 36 final in-domain points, fixed data banks."
+      }
+    ],
+    "protected_sha256": {
+      "configs/stage4-draft.json": "aab8f16b3679515f8a1bf285ba6cbdb2b7ff6dfadacfe337368cce8372b9267e",
+      "work/stage4-frozen-v1.0/protocol-v1.0.json": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806",
+      "work/stage7-frozen-20261101/seal.json": "92d28e2f4500957c29a7eb573c6eab19fa9065adfa239dddcf9ff8cf510fa1b3",
+      "work/stage5-main-20261031/summary/summary.json": "027649d4b64773f0914dc2eb905fdf53f7d7a339810dc5546cc53aaded4ef8b0",
+      "work/stage6-main-20261101/summary/summary.json": "1a0a678472065902ad645f850a854b481ebc6bfa53914c469cb01ec0c522a3f1",
+      "work/stage7-final-20261101/summary/summary.json": "14715d8383902c8d512c08b43ba2339b78b77f88297d872a03e8b6801efe0bd8",
+      "work/stage7-fix-20261101/verification.json": "a15b1e10d031ea627e5a25337038170da86324f92fcc45cef11aa57298a7dd05",
+      "report/sections/04-1-three-evaluations.md": "af4c8fe7394a8a753ae1888f3d7bba7894984931f333b386b16230a0e7ee66b5",
+      "report/figures/figure2/run-02/manifest.json": "a7e3045911dd4b0417d81c45abde36504c332d37ffe39cfda49f01fffa7ebd48",
+      "report/sections/04-2-physical-targets-and-baselines.md": "61779f15767ddd1189e34512480ee4c04b7d749641cd4471d911d4c1a683d8f2",
+      "report/tables/table2/run-01/table2.md": "59a8e75e06526761812fdbca9e302fb9b7066b7ba417889e377919e9b0bac74f",
+      "report/tables/table2/run-01/manifest.json": "71243667c02e218abb7fb3bcc3dee8ad4d7e950054324e64247bd26476287b17",
+      "report/sections/04-3-capacity-seeds-and-budget.md": "33d9870ebc469876de997bcd2f6f6d7bcb3ca2eff51ee0ee049344630af34364",
+      "report/sections/04-4-kl-warmup-sensitivity.md": "2ae0051e749e03561730d077dd10ddb9ccef59d2cbc289c6d4a1dce79939dabb",
+      "report/figures/figure3/run-01/manifest.json": "4f17c07042baefcf907ce5faf0731a932b5399d9139665248e8dfba30254dfb0",
+      "report/sections/03-1-physical-system-and-data.md": "7bf2494f05e8754a93ea842461c7b82dcd6fc5f17702c89876579b377945b687",
+      "report/sections/03-2-models-and-context-controls.md": "4b5e4338c5b5ff107735ecf2cfb7d92365c514ae4e95d493edcc54512dd95e5e",
+      "report/tables/table1/run-01/table1.md": "80e7e090b4835da3aada6c976e96b007e504d0b3cb254c60d11c7658a6c1eb65",
+      "report/tables/table1/run-01/manifest.json": "adb480b305a21e652feae7462876214087ff629952eec1c207af736b387bb91e",
+      "report/sections/03-3-training-protocol.md": "2cbf0320d1dc6c5c9a244fe2b575a1627d49a84fe56a2275422a7e64d5480e7a",
+      "report/sections/03-4-evaluation-methods.md": "0836be78c8f4292e2e1d6d107fd9c08034a566754d0a7f7eff2b83ab2fb439d3",
+      "report/figures/figure1/run-04/manifest.json": "6b470158dc3fccd666da937c008ab27ce035ffff14898d3efab8655dc0df07e1",
+      "report/figures/figure1/run-04/caption.md": "0e963a93e23db56989b89fea3a5ae8f2cc20ccec3749d147f2cfcf38ffef5909",
+      "report/sections/02-existing-techniques.md": "81f48af8881dba00a23395d108c08172c3ce69953440908628b5980191d4bac6",
+      "work/stage8d-section2-20261107/pixelvae-source.json": "9a1d0a0b41145a206a854f868d9b00a831ec39f2fca4de21c0439b348824777e",
+      "work/stage8d-section2-20261107/context-sources.json": "98309257f9c11c4f886a2f59b5d935541111459092bdd83e41894793a112f9ed",
+      "work/stage8d-section2-20261107/quantum-sources.json": "052e3e6d102208c017a47e5da7495e57ba3950bf522c3ccc94d99a2ef0b6eaa0",
+      "report/sections/01-introduction.md": "acc330f51ebb9297ed5ccf99b15ff860b827a24c9e5cad94a74ba50f13490a6b"
+    },
+    "protected_files_checked": 28,
+    "prior_manifest_artifact_sha256": {
+      "report/figures/figure2/run-02/alignment.json": "023bd2f24cc6c1d844e06e88b7e8e22c7bc454e3d614110b4321760f6e3a3bfb",
+      "report/figures/figure2/run-02/figure2.pdf": "c5e411c971a5a5dabbb06e96c85dd5a836c52f009c3877d7d6287ea6903e2214",
+      "report/figures/figure2/run-02/figure2.png": "475eee0eabb2ec8d54fae4115648bdf734fa7cc1cd3c1063ba3689fb6e164375",
+      "report/figures/figure2/run-02/figure2.svg": "291d5dfc5bda9aed8ebed607fd33f294a00e66033fa91f2cc2109215b5724e1c",
+      "report/figures/figure2/run-02/group-summary.csv": "4d00e5050783d508206add2bb246c7cfba14928a62208bd90e896e2aac0d8bdc",
+      "report/figures/figure2/run-02/plot-geometry.json": "83bb846b5a1ce77daa13063f6f1a26a258710c6cad8091d30685348307f570d2",
+      "report/figures/figure2/run-02/seed-data.csv": "b2af229b13a0522f700da42b9a1438c44eec896738463b06053ed431f5429669",
+      "report/tables/table2/run-01/group-summary.csv": "021adba0ec52c3972d44e3428f89f24bdc9337c86ae53ba3def528910ec17977",
+      "report/tables/table2/run-01/source-data.csv": "2f9e4aadf72a207b2e9ba06c65bdb287e54d96691d06c236362bd7837d3267f8",
+      "report/tables/table2/run-01/table2.md": "59a8e75e06526761812fdbca9e302fb9b7066b7ba417889e377919e9b0bac74f",
+      "report/figures/figure3/run-01/alignment.json": "bf69b75db823745872a9d20d8e8d36d0765d6617499cf1cba67f8c15319474d1",
+      "report/figures/figure3/run-01/figure3.pdf": "4a694311f8c6c0d830230ee35a464539acdfd0abc38d5c023acf45accb29b5a6",
+      "report/figures/figure3/run-01/figure3.png": "a70e7f6dfaffc9c4f2fc7ff62407350fb77dda360142a596031b28efffad2ed7",
+      "report/figures/figure3/run-01/figure3.svg": "434499d7fa2a6522eb0bf8be1b9d44754f13558e4549e7d66c61ba4d4766da05",
+      "report/figures/figure3/run-01/group-summary.csv": "b441e38d7bdff5cb1d7237ba733749f156e98548e0da60b0f2e1509451754107",
+      "report/figures/figure3/run-01/plot-geometry.json": "fb7cc48978d0631f3bc702e97d255d617daeb87b11037f6f277c67b812f51f8e",
+      "report/figures/figure3/run-01/seed-data.csv": "cbbdc95bd9c1fd826c189a19f0136e31609affd42b765e43321f555c86eb658d",
+      "report/tables/table1/run-01/table1.md": "80e7e090b4835da3aada6c976e96b007e504d0b3cb254c60d11c7658a6c1eb65",
+      "report/tables/table1/run-01/source-configurations.csv": "3497b1993f13415d264aacaefcdb9a7a6d02c620fd4e31959a06c3a0372c6fcd",
+      "report/figures/figure1/run-04/alignment.json": "67f277d0f21717f33efc8541ee9bb26683e7acc909d3d6c530ab0141aede2c0d",
+      "report/figures/figure1/run-04/caption.md": "0e963a93e23db56989b89fea3a5ae8f2cc20ccec3749d147f2cfcf38ffef5909",
+      "report/figures/figure1/run-04/collision-audit.json": "baae97218f371d2eb00af1c58132bcbfc8de4a199cb62404f724fc9c0677c084",
+      "report/figures/figure1/run-04/figure1.pdf": "3b5762ddb137093d6e6ef59c186c1aebc4ba78019327ac77b1a62603e536e038",
+      "report/figures/figure1/run-04/figure1.png": "dc7e62dda43054420149e11c731672458d38937eb496badd0877d9293aa981c0",
+      "report/figures/figure1/run-04/figure1.svg": "81b359fd9db804d8e117ad54ffd680633d7b4236ad244b5469d5fb575194e6b8",
+      "report/figures/figure1/run-04/geometry.json": "587c987938ede7acb697a7014f6b8e38e56a667afb0ebf5042b9ed00b6975261",
+      "report/figures/figure1/run-04/pdf-preview.png": "10d55b41c82acb0c28402f74bd0ec80564ec288d954eb08a49c0c71701117053",
+      "report/figures/figure1/run-04/source-audit.txt": "90ae5f2ef122957ab6e18199a0b3d59033074b4b0bf1c8d719f3f19421cce48f",
+      "report/figures/figure1/run-04/source-design.json": "828ba64e98b0118ab978851bd733191e5ac2b3402a5d5644173dfba6edf0c01b",
+      "report/figures/figure1/run-04/svg-audit.json": "9fca8c11b5337417145974f6089dee1985e703dccba52185b163516dd9177451",
+      "report/figures/figure1/run-04/text-audit.json": "e16964a4ea98dae012a7e4d1af75bcd10bda59001d0cb60c4eed1466334aba4f"
+    },
+    "prior_manifest_artifacts_checked": 31,
+    "literature_record_input_hashes_checked": 2,
+    "git_diff_check": "passed",
+    "whitespace_check": "passed",
+    "experiment_source_diff": "empty",
+    "report_section_ignored": true,
+    "staged_files": 0,
+    "local_markdown_link_targets_checked": 39,
+    "local_link_scope": "Discussion, STAGE8D and README target existence; URL fragments not checked."
+  },
+  "file_sha256": {
+    "report/sections/05-discussion.md": "4cd5a431cfceeec67834ffc0d5b2d10e1ffef16e9290b70b99c9343311905e9e",
+    "work/STAGE8D.md": "cca8498b01794e4550b453794921ef3655d2f752d91330deb80a6e7ee1ef7dd1",
+    "work/PROJECT_PLAN.md": "c7fe77669895946268bc5527cc9ab102a478c22d8a96075369a0866f3b9a6aae",
+    "README.md": "62a8cb10a85c78845b15b4478a5ef3e312586c0e3aecbd4a455b07fc168db6cc",
+    "work/AI_USE_LOG.md": "2279b19a2c72e3ee15b289bf26a4bf23fde37ed5ddd4b5e4666532dd68a2aec4",
+    ".gitignore": "098f3bb87a194cd2147b2e76daf4e639bc0d11df60ad3734a124f92c6f3564a5",
+    "work/stage8d-section5-20261108/optimization-source.json": "592a455ed824c24087c146988dea36a0d9b3dbaf5f0dd3fa6ea27ea47ae48f41"
+  },
+  "prior_verification_sha256": {
+    "work/stage8d-section1-20261108/verification.json": "b4a295ff39a2dda851c686f775b555bf724cf8dbe486715061dbf0ccf11ffd03"
+  },
+  "experiments_run": false,
+  "full_model_tests_run": false,
+  "environment_changed": false,
+  "push_performed": false,
+  "remaining": "User review of Discussion; next bounded unit is Section 6 Conclusion."
+}

@@ -1,0 +1,53 @@
+{
+  "purpose": "stage8h_local_delivery_verification",
+  "status": "passed",
+  "created_at_utc": "2026-11-08T12:26:06.812785+00:00",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.13",
+  "environment_package_count": 12,
+  "environment_install": "new venv from hash-locked local cache",
+  "relocated_source_file_count": 149,
+  "current_suite_count": 306,
+  "pilot_regression_count": 5,
+  "current_suite_exit_code": 0,
+  "pilot_regression_exit_code": 0,
+  "current_receipt": "portable-pretest-v2/pretest.json",
+  "data_files_byte_identical": 3,
+  "development_points": 49,
+  "short_model_configurations": 6,
+  "epochs_per_short_configuration": 1,
+  "final_test_used": false,
+  "formal_experiments_rerun": false,
+  "candidate_package_file_count": 167,
+  "candidate_package_uncompressed_bytes": 12360915,
+  "candidate_all_sources_exist_and_hash_match": true,
+  "candidate_excludes_model_weights_and_measurement_arrays": true,
+  "report_pdf_sha256_unchanged": "1e8549d3c3e282f80a019bef18cfb6a92b545573ae36da2616d310466ec03929",
+  "preexisting_files_checked": 503,
+  "allowed_documentation_changes": [
+    ".gitignore",
+    "README.md",
+    "work/AI_USE_LOG.md",
+    "work/PROJECT_PLAN.md"
+  ],
+  "other_preexisting_files_unchanged": 499,
+  "relocated_sources_match_current": true,
+  "new_document_links_checked": 12,
+  "git_diff_check": "passed",
+  "staged_files": 0,
+  "zip_created": false,
+  "pushed": false,
+  "submitted": false,
+  "review_repairs": [
+    "Move experiment import after receipt creation so missing dependencies produce a failure receipt.",
+    "Use ../report-source/main.tex from packaged code directory."
+  ],
+  "remaining": [
+    "Create local ZIP from reviewed manifest and validate extracted contents.",
+    "Recheck latest official instructions in the course chat before user submission."
+  ],
+  "scope_limits": [
+    "Same Apple Silicon macOS platform; no cross-platform validation.",
+    "Full-budget reruns and plotting-environment rebuild were not performed in this delivery check."
+  ]
+}

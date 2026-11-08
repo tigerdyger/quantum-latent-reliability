@@ -1,0 +1,137 @@
+{
+  "schema": "stage8c_figure1_semantic_review_v1",
+  "created_at_utc": "2026-11-07T15:01:00.769880+00:00",
+  "status": "passed_within_reviewed_scope",
+  "reviewed_run": "/Users/shaokang/workplace/quantum-latent-reliability/report/figures/figure1/run-04",
+  "scope": "Scientific meaning of Figure1 schematic, its caption and source-design contract. Read-only except this receipt; no experiments, data generation, model evaluation, training, tests, commit or push.",
+  "source_sha256": {
+    "/Users/shaokang/workplace/quantum-latent-reliability/work/STAGE8A.md": "f489a7d7801538dbb0be77748e162f77812a4453e48e2606aae920c9f60412fd",
+    "/Users/shaokang/workplace/quantum-latent-reliability/work/stage4-frozen-v1.0/protocol-v1.0.json": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806",
+    "/Users/shaokang/workplace/quantum-latent-reliability/work/stage7-frozen-20261101/seal.json": "92d28e2f4500957c29a7eb573c6eab19fa9065adfa239dddcf9ff8cf510fa1b3",
+    "/Users/shaokang/workplace/quantum-latent-reliability/quantum_latent/models.py": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a",
+    "/Users/shaokang/workplace/quantum-latent-reliability/quantum_latent/evaluation.py": "4ade282b5ecc8b1f5b99993cd21938541769cba289a1d2b50d7b9ac93956c57d",
+    "/Users/shaokang/workplace/quantum-latent-reliability/quantum_latent/probes.py": "5f3338a0aabcc3778a6ccc82eab391dbf4d5360364b6a6eb76693857c1fb21dc",
+    "/Users/shaokang/workplace/quantum-latent-reliability/report/sections/03-1-physical-system-and-data.md": "7bf2494f05e8754a93ea842461c7b82dcd6fc5f17702c89876579b377945b687",
+    "/Users/shaokang/workplace/quantum-latent-reliability/report/sections/03-2-models-and-context-controls.md": "4b5e4338c5b5ff107735ecf2cfb7d92365c514ae4e95d493edcc54512dd95e5e",
+    "/Users/shaokang/workplace/quantum-latent-reliability/report/sections/03-3-training-protocol.md": "2cbf0320d1dc6c5c9a244fe2b575a1627d49a84fe56a2275422a7e64d5480e7a",
+    "/Users/shaokang/workplace/quantum-latent-reliability/report/sections/03-4-evaluation-methods.md": "0836be78c8f4292e2e1d6d107fd9c08034a566754d0a7f7eff2b83ab2fb439d3",
+    "/Users/shaokang/workplace/quantum-latent-reliability/tools/plot_report_figure1.py": "797b5778e29fe8bd7665bc57ad493524b5c8113f49d50a1854009bfb16effa17",
+    "/Users/shaokang/workplace/quantum-latent-reliability/report/figures/figure1/run-04/figure1.png": "dc7e62dda43054420149e11c731672458d38937eb496badd0877d9293aa981c0",
+    "/Users/shaokang/workplace/quantum-latent-reliability/report/figures/figure1/run-04/figure1.pdf": "3b5762ddb137093d6e6ef59c186c1aebc4ba78019327ac77b1a62603e536e038",
+    "/Users/shaokang/workplace/quantum-latent-reliability/report/figures/figure1/run-04/figure1.svg": "81b359fd9db804d8e117ad54ffd680633d7b4236ad244b5469d5fb575194e6b8",
+    "/Users/shaokang/workplace/quantum-latent-reliability/report/figures/figure1/run-04/caption.md": "0e963a93e23db56989b89fea3a5ae8f2cc20ccec3749d147f2cfcf38ffef5909",
+    "/Users/shaokang/workplace/quantum-latent-reliability/report/figures/figure1/run-04/source-design.json": "828ba64e98b0118ab978851bd733191e5ac2b3402a5d5644173dfba6edf0c01b",
+    "/Users/shaokang/workplace/quantum-latent-reliability/report/figures/figure1/run-04/manifest.json": "eed01b005f2635a4b1d3c404e9ba7e92ea21cb10805dbe64272d8a2442d7eb3a"
+  },
+  "checks": [
+    {
+      "name": "artifact and source provenance",
+      "passed": true,
+      "basis": "Checked manifest artifact hashes, frozen protocol/seal source hashes and current plotting script hash; no rendering rerun."
+    },
+    {
+      "name": "point-level data partition and snapshot count",
+      "passed": true,
+      "basis": "Figure panel a, source-design.json and protocol data fields agree."
+    },
+    {
+      "name": "separate generative and readout banks",
+      "passed": true,
+      "basis": "Panel a visually separates the two banks; caption limits generative fitting to the training-bank snapshots at training points."
+    },
+    {
+      "name": "35 fitting points not mislabeled as full bank size",
+      "passed": true,
+      "basis": "Actual run-04 PNG inspected: the two model-fitting lines distinguish the35-point fitting subset from the full49-point development bank."
+    },
+    {
+      "name": "targets excluded from generative optimization",
+      "passed": true,
+      "basis": "Caption panel a; models.py inputs are snapshots only, while probes.py separately uses training/validation target rows. No figure arrow feeds targets to generative fitting."
+    },
+    {
+      "name": "freeze precedes final bank",
+      "passed": true,
+      "basis": "Actual panel a has a one-way freeze-to-final procedural arrow and no final-to-fitting feedback; caption explicitly freezes weights/maps/analysis before final generation. This arrow denotes chronology, not model-generated final snapshots."
+    },
+    {
+      "name": "mask factorized_w32",
+      "passed": true,
+      "basis": "Independently compared allowed indices with models.py mask rule (distance>0 and distance<=context), frozen context and latent dimensions; then inspected actual marker fills."
+    },
+    {
+      "name": "mask short_w32",
+      "passed": true,
+      "basis": "Independently compared allowed indices with models.py mask rule (distance>0 and distance<=context), frozen context and latent dimensions; then inspected actual marker fills."
+    },
+    {
+      "name": "mask full_w32",
+      "passed": true,
+      "basis": "Independently compared allowed indices with models.py mask rule (distance>0 and distance<=context), frozen context and latent dimensions; then inspected actual marker fills."
+    },
+    {
+      "name": "mask ar_w32",
+      "passed": true,
+      "basis": "Independently compared allowed indices with models.py mask rule (distance>0 and distance<=context), frozen context and latent dimensions; then inspected actual marker fills."
+    },
+    {
+      "name": "marker and encoder semantics",
+      "passed": true,
+      "basis": "Panel b legend distinguishes inputs, masked sites and predicted site7; AR latent is a dash. Caption specifies separate encoders, posterior draws for VAE training, prior draws for VAE unconditional generation, and no prefix wraparound."
+    },
+    {
+      "name": "distribution scope stays training mixture",
+      "passed": true,
+      "basis": "Panel c distribution card explicitly compares Q(x) to exact mixture of35 training points, applies to all four classes, and has no final36 distribution target."
+    },
+    {
+      "name": "physical readout is specified posterior-mean moment ridge",
+      "passed": true,
+      "basis": "Actual card has posterior-mean moments, frozen ridge toC1/C2/m2, RMSE on36 final points and AR:not applicable. Probes use moments of posterior means, not sampled z or posterior variance."
+    },
+    {
+      "name": "latent dependence retains observed recipient prefix",
+      "passed": true,
+      "basis": "Actual card retains observed prefix, permutes latent vectors and reports deltaNLL on36 final points; AR:zero response. This matches evaluation.py without implying physical causality or representation accuracy."
+    },
+    {
+      "name": "warmup scope does not change distribution target",
+      "passed": true,
+      "basis": "Final caption explicitly restricts the7-point warmup statement to readout/dependence; training-mixture distribution scope remains unchanged."
+    }
+  ],
+  "checks_passed": 15,
+  "unresolved_semantic_findings": [],
+  "rendered_inspection": {
+    "actually_viewed": [
+      "report/figures/figure1/run-02/figure1.png",
+      "report/figures/figure1/run-04/figure1.png"
+    ],
+    "run02_to_run04_pixel_difference": {
+      "method": "Pillow RGB ImageChops.difference.getbbox, no image modification",
+      "both_dimensions_pixels": [
+        2007,
+        1807
+      ],
+      "changed_pixel_bbox": [
+        680,
+        202,
+        1187,
+        294
+      ],
+      "interpretation": "Only the model-fitting label region changed; all other pixels match the fully inspectedrun02 image."
+    },
+    "pdf_svg_scope": "Hashes are pinned here. PDF font/layout and SVG export QA are handled by the parent; this semantic review does not claim an independent PDF/SVG render inspection."
+  },
+  "resolved_clarifications": [
+    "Training-bank35x256 relabeled as model fitting35x256 with training-bank samples only, avoiding confusion with bank-wide point count.",
+    "Posterior/prior latent-draw sentence explicitly limited toVAEs.",
+    "Seven-point warmup statement explicitly limited to readout and dependence."
+  ],
+  "schematic_limits": "Schematic summarises model classes and final evaluation. It does not display all widths, seeds, GH thresholds, probe alphas or baseline procedures; those remain in Table1 and Sections3.1–3.4. Marker fills encode permitted inputs, not data, probabilities or learned dependence.",
+  "execution_counts": {
+    "experiments_run": 0,
+    "model_forwards_run": 0,
+    "tests_run": 0
+  }
+}

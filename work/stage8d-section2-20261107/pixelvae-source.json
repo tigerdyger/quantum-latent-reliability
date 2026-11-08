@@ -1,0 +1,44 @@
+{
+  "schema": "stage8d_section2_pixelvae_source_v1",
+  "checked_at_utc": "2026-11-07T15:37:16.396908+00:00",
+  "title": "PixelVAE: A Latent Variable Model for Natural Images",
+  "authors": [
+    "Ishaan Gulrajani",
+    "Kundan Kumar",
+    "Faruk Ahmed",
+    "Adrien Ali Taiga",
+    "Francesco Visin",
+    "David Vazquez",
+    "Aaron Courville"
+  ],
+  "version": "arXiv:1611.05013v1",
+  "version_date": "2016-11-15",
+  "arxiv_doi": "10.48550/arXiv.1611.05013",
+  "metadata_url": "https://arxiv.org/abs/1611.05013v1",
+  "full_text_url": "https://arxiv.org/pdf/1611.05013",
+  "publication_record_boundary": "Used the inspected 2016 preprint version. Its PDF header says under review at ICLR 2017; conference acceptance was not independently verified in this unit.",
+  "actually_read": [
+    {
+      "location": "Section 3, PDF page 3",
+      "focus": "Encoder, latent-conditioned PixelCNN and autoregressive factorization."
+    },
+    {
+      "location": "Section 4.1.1, PDF page 5",
+      "focus": "PixelVAE versus PixelCNN as decoder depth changes."
+    },
+    {
+      "location": "Section 4.1.2 and Figure 4 caption, PDF page 6",
+      "focus": "Reconstruction and KL components across decoder depths."
+    }
+  ],
+  "supported_claim": "PixelVAE combines latent variables with a conditional PixelCNN decoder and examines how decoder depth affects likelihood bounds, reconstruction and KL.",
+  "reading_boundary": "Metadata and selected text/caption were read via public web access. No full-paper close reading, plot-value measurement or author-code reproduction.",
+  "interpretation_limits": [
+    "Changing layer depth also changes capacity.",
+    "The KL term is not used as exact mutual information in this report."
+  ],
+  "local_starting_evidence": "work/stage4-literature-20261029/EVIDENCE.md",
+  "local_pdf_downloaded": false,
+  "retrieval_failures": [],
+  "local_entry": "L3"
+}

@@ -1,0 +1,14 @@
+{
+  "real_receipt_accepted_by_stage7": true,
+  "tested_counts": {
+    "current_suite": 306,
+    "pilot_regression": 5
+  },
+  "existing_output_refused_and_unchanged": true,
+  "injected_subprocess_failure_retained": true,
+  "injected_source_drift_rejected": true,
+  "missing_dependency_failure_retained": true,
+  "failure_and_drift_cases_use_mocked_subprocess_not_experiment_results": true,
+  "current_receipt": "portable-pretest-v2/pretest.json",
+  "pretest_sha256": "6467040e2debf7eea4bbfe54cde80e9ad01190ec4a6b87aac148f9c15d459675"
+}

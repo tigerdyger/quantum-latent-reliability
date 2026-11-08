@@ -1,0 +1,36 @@
+[
+  {
+    "name": "development_data",
+    "argv": [
+      "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/venv/bin/python",
+      "tools/build_stage4_data.py",
+      "--protocol",
+      "work/stage5-validation-20261031/development-generation-protocol.json",
+      "--output",
+      "data/development-reproduction"
+    ],
+    "cwd": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/code-copy",
+    "exit_code": 0,
+    "seconds": 0.286441709,
+    "log": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/development_data.log"
+  },
+  {
+    "name": "four_model_smoke",
+    "argv": [
+      "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/venv/bin/python",
+      "tools/check_stage4c.py",
+      "--protocol",
+      "configs/stage4-draft.json",
+      "--data",
+      "data/development-reproduction",
+      "--output",
+      "work/delivery-smoke",
+      "--epochs",
+      "1"
+    ],
+    "cwd": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/code-copy",
+    "exit_code": 0,
+    "seconds": 18.574180333,
+    "log": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/four_model_smoke.log"
+  }
+]

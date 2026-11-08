@@ -1,0 +1,184 @@
+{
+  "purpose": "independent_stage8c_section32_model_and_table1_review",
+  "reviewed_at_utc": "2026-11-07T14:16:01.262079+00:00",
+  "status": "passed",
+  "scope": "Section 3.2 architecture, loss, generation, and Table 1 analytical export counts",
+  "source_sha256": {
+    "report/sections/03-2-models-and-context-controls.md": "a63a4259c8777d7bf627b3786925e219c22ceb7bd9ee90f069f4652c7a07fe3f",
+    "work/stage4-frozen-v1.0/protocol-v1.0.json": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806",
+    "tools/build_report_table1.py": "5d2af265cb8981bee6642eafee887c29be7e24b8ab1616a07e37eff09bd39367",
+    "report/tables/table1/run-01/table1.md": "80e7e090b4835da3aada6c976e96b007e504d0b3cb254c60d11c7658a6c1eb65",
+    "report/tables/table1/run-01/source-configurations.csv": "3497b1993f13415d264aacaefcdb9a7a6d02c620fd4e31959a06c3a0372c6fcd"
+  },
+  "current_sources_match_frozen": {
+    "quantum_latent/models.py": {
+      "sha256": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a",
+      "byte_equal_to_frozen_v1_0": true
+    },
+    "quantum_latent/experiment.py": {
+      "sha256": "c2665a6d61c22c453bec4b15e971c3184b156cd9869e476c4baaddc146a02fae",
+      "byte_equal_to_frozen_v1_0": true
+    }
+  },
+  "actual_commands": [
+    {
+      "command": ".venv/bin/python -",
+      "purpose": "read-only Python audit orchestrator: CSV/frozen/model count assertions and temporary exporter subprocess"
+    },
+    {
+      "command": "/Users/shaokang/workplace/quantum-latent-reliability/.venv/bin/python tools/build_report_table1.py --protocol work/stage4-frozen-v1.0/protocol-v1.0.json --output /var/folders/sv/bnckqn15571csyhhwh6yrg300000gn/T/qlr-table1-review-w36ue5e3/table1",
+      "exit_code": 0,
+      "stdout": "{\"output\": \"/var/folders/sv/bnckqn15571csyhhwh6yrg300000gn/T/qlr-table1-review-w36ue5e3/table1\", \"rows\": 6, \"count_check\": \"passed\"}"
+    }
+  ],
+  "table_checks": {
+    "rows": 6,
+    "configurations": [
+      {
+        "model_id": "factorized_w32",
+        "counts": {
+          "allocated": 4556,
+          "effective": 2508,
+          "encoder_allocated": 1476,
+          "encoder_effective": 1476,
+          "decoder_allocated": 3080,
+          "decoder_effective": 1032
+        },
+        "prefix_edges": 0,
+        "csv_matches_frozen_configuration_and_model": true,
+        "panel": "W"
+      },
+      {
+        "model_id": "short_w32",
+        "counts": {
+          "allocated": 4556,
+          "effective": 2924,
+          "encoder_allocated": 1476,
+          "encoder_effective": 1476,
+          "decoder_allocated": 3080,
+          "decoder_effective": 1448
+        },
+        "prefix_edges": 13,
+        "csv_matches_frozen_configuration_and_model": true,
+        "panel": "W"
+      },
+      {
+        "model_id": "full_w32",
+        "counts": {
+          "allocated": 4556,
+          "effective": 3404,
+          "encoder_allocated": 1476,
+          "encoder_effective": 1476,
+          "decoder_allocated": 3080,
+          "decoder_effective": 1928
+        },
+        "prefix_edges": 28,
+        "csv_matches_frozen_configuration_and_model": true,
+        "panel": "W, M"
+      },
+      {
+        "model_id": "ar_w32",
+        "counts": {
+          "allocated": 2568,
+          "effective": 1416,
+          "encoder_allocated": 0,
+          "encoder_effective": 0,
+          "decoder_allocated": 2568,
+          "decoder_effective": 1416
+        },
+        "prefix_edges": 28,
+        "csv_matches_frozen_configuration_and_model": true,
+        "panel": "W"
+      },
+      {
+        "model_id": "factorized_w60",
+        "counts": {
+          "allocated": 7244,
+          "effective": 3404,
+          "encoder_allocated": 1476,
+          "encoder_effective": 1476,
+          "decoder_allocated": 5768,
+          "decoder_effective": 1928
+        },
+        "prefix_edges": 0,
+        "csv_matches_frozen_configuration_and_model": true,
+        "panel": "M"
+      },
+      {
+        "model_id": "short_w43",
+        "counts": {
+          "allocated": 5612,
+          "effective": 3419,
+          "encoder_allocated": 1476,
+          "encoder_effective": 1476,
+          "decoder_allocated": 4136,
+          "decoder_effective": 1943
+        },
+        "prefix_edges": 13,
+        "csv_matches_frozen_configuration_and_model": true,
+        "panel": "M"
+      }
+    ],
+    "existing_manifest_hashes_valid": true,
+    "temporary_export_byte_equal": {
+      "table1.md": true,
+      "source-configurations.csv": true
+    },
+    "temporary_output_removed": true,
+    "ar_csv_encoder_width_note": "CSV records 0 because AR has no encoder; frozen generic encoder_width=32 is unused when latent_dim=0."
+  },
+  "manual_source_and_text_checks": [
+    {
+      "topic": "encoder",
+      "fact": "8 -> 32 tanh -> 32 tanh -> 4; outputs 2D mean and 2D log-variance; only log-variance clipped to [-8,6]",
+      "matches_text": true
+    },
+    {
+      "topic": "binary_input",
+      "fact": "network input t=2x-1; physical spin s=1-2x, so t=-s; draft calls it centred binary input",
+      "matches_text": true
+    },
+    {
+      "topic": "decoder",
+      "fact": "Each site has separate one-hidden-layer tanh MLP; sigmoid of logits gives Bernoulli probability; fixed k=0/2/7 prefix masks, site order 0..7, no wraparound",
+      "matches_text": true
+    },
+    {
+      "topic": "loss_and_sampling",
+      "fact": "One reparameterized posterior sample per snapshot shared across eight sites; observed training prefixes; analytic diagonal Gaussian KL; core beta=1; terms summed over sites/latent dimensions then batch mean",
+      "matches_text": true
+    },
+    {
+      "topic": "generation",
+      "fact": "Unconditional generation samples one prior latent and holds it fixed during ancestral bit sampling",
+      "matches_text": true
+    },
+    {
+      "topic": "ar",
+      "fact": "Independently trained full-prefix model with no encoder or latent inputs, zero KL and exact autoregressive NLL",
+      "matches_text": true
+    },
+    {
+      "topic": "counts",
+      "fact": "Encoder=(8+1)e+(e+1)e+(e+1)2d when d>0; decoder allocated=8(8+d+2)w+8; decoder effective=[sum_i min(i,k)+8(d+2)]w+8",
+      "matches_export_formula": true
+    },
+    {
+      "topic": "comparison_panels",
+      "fact": "Same-width W plus approximately effective-count-matched M; full_w32 runs reused; masks remove structural input weights only, with connectivity differences preserved",
+      "matches_text": true
+    }
+  ],
+  "review_inference": "No actionable model-description or Table 1 export discrepancy found in this bounded review.",
+  "actionable_findings": [],
+  "boundaries": {
+    "training_run": false,
+    "new_physical_or_final_data_generated": false,
+    "tests_rerun": false,
+    "literature_claims_checked_here": false,
+    "files_written": [
+      "work/stage8c-section32-20261107/model-review.json"
+    ],
+    "source_or_approved_report_modified": false
+  }
+}

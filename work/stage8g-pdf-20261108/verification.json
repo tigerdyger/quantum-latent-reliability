@@ -1,0 +1,246 @@
+{
+  "purpose": "stage8g_assembled_pdf_verification",
+  "status": "passed; user review pending",
+  "checked_at_utc": "2026-11-08T11:45:15.589260+00:00",
+  "git_head": "f873de239a3e70d3c9d0cee9c6f46e3636a67af7",
+  "output": "report/SC4001_Group183_Report_Draft.pdf",
+  "output_sha256": "1e8549d3c3e282f80a019bef18cfb6a92b545573ae36da2616d310466ec03929",
+  "current_build": "report/assembly/run-05",
+  "page_counts": {
+    "total": 12,
+    "cover": 1,
+    "contents": 1,
+    "main_including_abstract": 9,
+    "references": 1,
+    "appendix": 0
+  },
+  "format": {
+    "paper": "A4",
+    "columns": 1,
+    "margins_mm": 20,
+    "body_font": "Arial",
+    "body_size_tex_pt": 10,
+    "dominant_body_size_pdf_pt": 9.9626,
+    "math_font": "Latin Modern Math",
+    "fonts_embedded": true,
+    "font_inventory": {
+      "DWNTRA+ArialMT": {
+        "format": "ttf",
+        "embedded_bytes": 45442
+      },
+      "VGPCXC+Arial-BoldMT": {
+        "format": "ttf",
+        "embedded_bytes": 31234
+      },
+      "UACRXE+LatinModernMath-Regular-Identity-H": {
+        "format": "cid",
+        "embedded_bytes": 13504
+      },
+      "CQDATE+Arial-BoldMT": {
+        "format": "ttf",
+        "embedded_bytes": 22136
+      },
+      "DBJVUV+ArialMT": {
+        "format": "ttf",
+        "embedded_bytes": 38768
+      },
+      "BGOSXL+ArialMT": {
+        "format": "ttf",
+        "embedded_bytes": 12604
+      },
+      "EYIZPP+Arial-BoldMT": {
+        "format": "ttf",
+        "embedded_bytes": 14892
+      },
+      "BSFUHP+ArialMT": {
+        "format": "ttf",
+        "embedded_bytes": 32064
+      },
+      "FAQCXQ+ArialMT": {
+        "format": "ttf",
+        "embedded_bytes": 12348
+      },
+      "EPMACK+Arial-BoldMT": {
+        "format": "ttf",
+        "embedded_bytes": 18612
+      },
+      "CECFXM+Arial-BoldMT": {
+        "format": "ttf",
+        "embedded_bytes": 13744
+      },
+      "EQBLDW+ArialMT": {
+        "format": "ttf",
+        "embedded_bytes": 31696
+      },
+      "EASPMU+ArialMT": {
+        "format": "ttf",
+        "embedded_bytes": 12424
+      },
+      "OJFNKL+Arial-ItalicMT": {
+        "format": "ttf",
+        "embedded_bytes": 21710
+      }
+    },
+    "all_text_bounding_boxes_inside_page": true,
+    "bibliography_urls_font": "Arial"
+  },
+  "source_protection": {
+    "checked_files": 70,
+    "all_preflight_hashes_unchanged": true,
+    "scientific_model_data_code_diff": "empty",
+    "source_sections_count": 15,
+    "science_prose_changes": 0
+  },
+  "content_checks": {
+    "figures": 3,
+    "tables": 2,
+    "body_citations": 20,
+    "bibliography_entries": 13,
+    "figure_pdf_bytes_unchanged": true,
+    "references_bib_bytes_unchanged": true,
+    "AI_statement": "Full approved statement on cover once",
+    "added_hierarchy": [
+      "3 Methods",
+      "4 Experiments and results"
+    ],
+    "table_data_rows": 14,
+    "section_and_caption_insertion": "Figure1 and Table1 inserted; existing Figure2/Figure3/Table2 each included once"
+  },
+  "independent_reviews": {
+    "pdf_content_agent": {
+      "reviewed_build": "run-04",
+      "comparable_prose_passages": 81,
+      "matched_passages": 81,
+      "display_equations_unchanged": 5,
+      "table_data_rows_matched": 14,
+      "citation_sequence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        3,
+        1,
+        2,
+        7,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        5,
+        3,
+        6,
+        13
+      ],
+      "reference_titles_matched": 13,
+      "findings": "No omission, duplication or numerical transcription issue; visual formula check on PDF pages4,6,7."
+    },
+    "assembly_agent": {
+      "reviewed_builds": [
+        "run-02",
+        "run-04"
+      ],
+      "prose_and_caption_blocks": 57,
+      "table_cells_including_headers": 85,
+      "display_equations": 5,
+      "inline_equations": 40,
+      "required_fix": "Missing-source guard added; actual figure/table counts recorded.",
+      "guard_checks": [
+        "Missing04-2 fails before output creation",
+        "Existing output directory rejected without modification"
+      ],
+      "source_files_modified_by_agent": false
+    },
+    "final_delta": {
+      "change": "URL/DOI font changed from monospace to the surrounding Arial font.",
+      "nonreference_pages_pixel_identical_to_reviewed_run04": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "reference_page_normalized_text_identical": true,
+      "final_reference_page_visually_checked": true
+    }
+  },
+  "visual_review": {
+    "renderer": "Bundled Poppler pdftoppm",
+    "command": "pdftoppm -scale-to 1600 -png report/assembly/run-05/main.pdf report/assembly/run-05/preview/page",
+    "pages_rendered": 12,
+    "root_review": "All-page contact sheet, detailed cover, equations, all figures, both tables, discussion/conclusion and final reference page; formula page additionally inspected by reviewer.",
+    "observed_clipping_overlap_or_missing_glyphs": false
+  },
+  "compile": {
+    "engine": "XeLaTeX, TeX Live 2026",
+    "bibliography_backend": "Biber 2.21",
+    "latexmk": "4.88",
+    "final_exit_code": 0,
+    "final_log_warnings": [],
+    "unresolved_citations_or_references": false,
+    "raw_logs": "Ignored report/assembly/run-01 through run-05",
+    "compact_results": "work/stage8g-pdf-20261108/compile-results.json"
+  },
+  "corrections_retained": [
+    "run-01: Font name Latin Modern Math was not discoverable; use installed latinmodern-math.otf filename.",
+    "run-02: Context column exceeded width by3.07838pt; widen that column while keeping overall table width. Map boldsymbol to Unicode math symbf to avoid bold font fallback.",
+    "run-03 onward: Insert nonbreaking citation spaces, keep Figure1 before Section3.2, start Discussion after the results figure.",
+    "run-04: Require the exact approved15-section inventory and verify actual3figure/2table counts.",
+    "run-05: Set URL style to surrounding Arial; no scientific content change."
+  ],
+  "reproduction": {
+    "assembly_command": "python3 tools/assemble_report.py --output report/assembly/reproduction",
+    "compile_command": "latexmk -xelatex -cd report/assembly/reproduction/main.tex",
+    "actual_compile_wrapper": "python3 /Users/shaokang/.codex/plugins/cache/openai-bundled/latex/0.2.8/scripts/compile_latex.py /Users/shaokang/workplace/quantum-latent-reliability/report/assembly/run-05/main.tex --compiler texlive --engine xelatex --json",
+    "tex_bin": "/Users/shaokang/.cache/codex-runtimes/codex-texlive/full/bin/universal-darwin",
+    "fresh_temp_directory_assembly": "main.tex, references.bib and three PDFs byte-identical",
+    "independent_second_pdf_compile": false
+  },
+  "handout": {
+    "path": "/Users/shaokang/李少康/学习资料/SC4001:COMP4211/project_handout.pdf",
+    "sha256": "1b6bd92a730ca88ebb3c378e15fac583048e1120b66815427e5a2b12fe412fd0",
+    "reviewed_pages": [
+      1,
+      2
+    ],
+    "AI_on_cover": "User requirement; handout requires statement but does not specify placement",
+    "retrieval_note": "Read locally; pypdf emitted known wrong-object warnings6/8/10/12, text extraction succeeded. No new NTULearn announcement check this unit."
+  },
+  "git_diff_check": "passed",
+  "new_local_links_checked": 6,
+  "staged_files": 0,
+  "report_artifacts_ignored": true,
+  "file_sha256": {
+    ".gitignore": "0d2b0c4170956dc9ba8ed2b3a04e8b26632a3c24a23f30d628151a4f551e7acf",
+    "README.md": "1886b27f378d2cbd10771fb8dc69de362942ce4121ad6e9a1e15aeff760c19c4",
+    "work/PROJECT_PLAN.md": "1c16c387c4798fac86942f312f045ae09aa6a7203f64f5bdf590717e051a6598",
+    "work/AI_USE_LOG.md": "f64bbfd56c95e11084049a82bcf77c218d60390d55d029297f2b12dfb3cff594",
+    "work/STAGE8G.md": "5f338bc748d3eba58258f8fe7dc8212d68895272e51fe542ed621e6e01bb1476",
+    "tools/assemble_report.py": "caa6e00e3a18e251c9c7f09b23f9c30524e6cd0fa13adbf8f63d79ea76b99be1",
+    "report/SC4001_Group183_Report_Draft.pdf": "1e8549d3c3e282f80a019bef18cfb6a92b545573ae36da2616d310466ec03929",
+    "report/assembly/run-05/main.tex": "029dc7e0d01a719e9b7a922d2d8c1b279e0621c8bbf2524a41ee9c27f50b85fb",
+    "report/assembly/run-05/assembly-manifest.json": "bf9e612c6db12817bf2bbec42c9fc57f4e1b3acc6b2892f96b4d62ffa29a466d",
+    "work/stage8g-pdf-20261108/preflight.json": "2a41654ef56ee2660bdc3619d96a7bcf3e581acf827160c3d1dcb3e887fbfd6e",
+    "work/stage8g-pdf-20261108/compile-results.json": "95d1d46a98d4c83c18835441835ae65c074364f8d7508873f99e628259830401"
+  },
+  "experiments_run": false,
+  "model_tests_run": false,
+  "environment_changed": false,
+  "push_performed": false,
+  "zip_created": false,
+  "submission_performed": false,
+  "remaining": [
+    "User review of assembled PDF",
+    "Independent delivery-environment reproduction",
+    "Code/ZIP inventory and final official-requirement check; submission remains with user"
+  ]
+}

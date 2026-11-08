@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/venv/bin/python",
+    "-B",
+    "-S",
+    "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/code-copy/tools/check_delivery_environment.py",
+    "--output",
+    "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/missing-dependency-check"
+  ],
+  "exit_code": 1,
+  "receipt": {
+    "purpose": "delivery_environment_and_reproduction_pretest",
+    "status": "failed",
+    "final_test_used": false,
+    "created_at_utc": "2026-11-08T12:23:37.316593+00:00",
+    "python_executable": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/venv/bin/python",
+    "source_root": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/code-copy",
+    "error_type": "ModuleNotFoundError",
+    "error": "No module named 'numpy'"
+  },
+  "failure_retained": true
+}

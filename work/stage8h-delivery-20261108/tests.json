@@ -1,0 +1,38 @@
+[
+  {
+    "name": "current_suite",
+    "argv": [
+      "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/venv/bin/python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "cwd": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/code-copy",
+    "exit_code": 0,
+    "seconds": 20.190843416,
+    "log": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/current_suite.log",
+    "sha256": "e53a06c108f125aee8f65a4cddb589f6f6ac067a7275d98a61032061abf95d93"
+  },
+  {
+    "name": "pilot_regression",
+    "argv": [
+      "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/venv/bin/python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "work/topic-a-pilot-20261025",
+      "-p",
+      "test_pilot.py",
+      "-v"
+    ],
+    "cwd": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/code-copy",
+    "exit_code": 0,
+    "seconds": 2.792791458,
+    "log": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8h-delivery-20261108/pilot_regression.log",
+    "sha256": "fd334be932796ed7f6e97e3efb5cdbf78561da63cd8dba3f0d6ad19ea51b957b"
+  }
+]

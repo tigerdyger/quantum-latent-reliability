@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "review_date_local": "2026-11-07",
+  "timezone": "Asia/Singapore",
+  "scope": "Two quantum precedents for report Section 2 Existing Techniques; targeted source verification only.",
+  "reading_level": "Selected relevant sections and captions; no full-paper close-reading claim or visual audit of plotted numerical values.",
+  "local_evidence": [
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage4-literature-20261029/EVIDENCE.md",
+      "sha256": "f85275e2a722c4dd80f4be5e85ae9dc976956328c6549d07251a2b182c8ca1d7"
+    },
+    {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/targeted-literature-20261026/FINDINGS.md",
+      "sha256": "71f49f3406da9d848be2c5b231303d1b16d92d7cc24ddb0d6694b0ba492e1f4f"
+    }
+  ],
+  "local_archive_check": "No matching local PDF or extracted full-text file found in the two specified archive directories; prior notes were used as reading pointers.",
+  "access_method": "web.run over public arXiv and APS pages/PDFs; no local document upload, paid API, author data or code execution.",
+  "access_failures_this_review": [],
+  "historical_failures": "EVIDENCE.md records older cpVAE PDF size-limit and screenshot failures. They are historical; both APS PDFs were successfully parsed this review.",
+  "sources": [
+    {
+      "key": "deSchoulepnikoff2025",
+      "metadata": {
+        "title": "Interpretable representation learning of quantum data enabled by probabilistic variational autoencoders",
+        "authors": [
+          "Paulin de Schoulepnikoff",
+          "Gorka Muñoz-Gil",
+          "Hendrik Poulsen Nautrup",
+          "Hans J. Briegel"
+        ],
+        "journal": "Physical Review A",
+        "volume": "112",
+        "article_number": "062423",
+        "year": 2025,
+        "publication_date": "2025-12-10",
+        "doi": "10.1103/cwb8-y25k",
+        "arxiv_id": "2506.11982",
+        "arxiv_first_submission": "2025-06-13",
+        "arxiv_current_version": "v3",
+        "arxiv_current_version_date": "2025-12-17"
+      },
+      "accesses": [
+        {
+          "url": "https://arxiv.org/abs/2506.11982",
+          "status": "success",
+          "use": "Authors, title, version history, journal reference and DOI."
+        },
+        {
+          "url": "https://journals.aps.org/pra/abstract/10.1103/cwb8-y25k",
+          "status": "success",
+          "use": "Publisher authors, title, journal citation, publication date, DOI and abstract."
+        },
+        {
+          "url": "https://arxiv.org/html/2506.11982v3",
+          "status": "success",
+          "use": "Version header, abstract, introduction and beginning of Section II; not a full version comparison."
+        },
+        {
+          "url": "https://journals.aps.org/pra/pdf/10.1103/cwb8-y25k",
+          "status": "success",
+          "pages": 15,
+          "use": "Published article, selected sections below."
+        }
+      ],
+      "version_boundary": "Archived notes cite arXiv v1. This review directly checks the APS published PDF. ArXiv v3 was also opened, but complete text equivalence to the journal article was not tested. The HTML title-date differs from its version header; bibliographic dates above use APS/arXiv metadata.",
+      "read_ranges": [
+        {
+          "version": "APS published PDF",
+          "location": "Section II B, article pp. 062423-3 to 062423-4, Eqs. (2)-(7)",
+          "focus": "Autoregressive probabilistic decoder and TC-decomposed objective."
+        },
+        {
+          "version": "APS published PDF",
+          "location": "Section III A1, article pp. 062423-4 to 062423-5, Eq. (8), Figure 2 caption and reconstruction-analysis paragraphs",
+          "focus": "NNN-TFIM setup, comparator settings and generated correlators."
+        },
+        {
+          "version": "APS published PDF",
+          "location": "Appendix A2, article p. 062423-9, opening architecture paragraphs",
+          "focus": "Masked feedforward autoregressive implementation."
+        },
+        {
+          "version": "APS published PDF",
+          "location": "Appendix B1/B2 selected paragraphs, article pp. 062423-10 to 062423-11",
+          "focus": "TC weights and dVAE comparison settings."
+        },
+        {
+          "version": "APS published PDF",
+          "location": "Appendix C paragraph, p. 062423-11; Figure 8 caption, p. 062423-12",
+          "focus": "Excluded parameter band and generated correlator check."
+        }
+      ],
+      "supported_claims": [
+        {
+          "claim": "cpVAE uses an autoregressive probabilistic decoder for quantum spin snapshots, including the NNN-TFIM.",
+          "locations": [
+            "II B, Eqs. (2)-(5)",
+            "III A1, Eq. (8)"
+          ]
+        },
+        {
+          "claim": "The NNN-TFIM benchmark checks generated next-nearest-neighbor correlations against a deterministic VAE.",
+          "locations": [
+            "III A1",
+            "Figure 2 caption"
+          ]
+        },
+        {
+          "claim": "A separate evaluation excludes all configurations with 0.4 < h < 0.75 from training.",
+          "locations": [
+            "Appendix C",
+            "Figure 8 caption"
+          ]
+        }
+      ],
+      "interpretation_limits": [
+        "The dVAE comparator uses MSE; it is not this project's factorized Bernoulli VAE. Its NNN comparator has latent dimension 1 and no KL regularization.",
+        "The objective uses TC decomposition; its beta is not interchangeable with this project's KL coefficient.",
+        "The parameter exclusion is an internal band. Appendix C says nearest-neighbor, whereas Figure 8 says next-nearest-neighbor; use the caption or omit that label.",
+        "These observations do not establish monotonic effects of context length or universal agreement between fit and latent interpretability."
+      ]
+    },
+    {
+      "key": "Moller2026",
+      "metadata": {
+        "title": "Learning minimal representations of many-body physics from snapshots of a quantum simulator",
+        "authors": [
+          "Frederik Møller",
+          "Gabriel Fernández-Fernández",
+          "Thomas Schweigler",
+          "Paulin de Schoulepnikoff",
+          "Jörg Schmiedmayer",
+          "Gorka Muñoz-Gil"
+        ],
+        "journal": "Physical Review Research",
+        "volume": "8",
+        "article_number": "023094",
+        "year": 2026,
+        "publication_date": "2026-04-29",
+        "doi": "10.1103/r7pj-gl7r",
+        "arxiv_id": "2509.13821",
+        "arxiv_first_submission": "2025-09-17",
+        "arxiv_current_version": "v1",
+        "arxiv_current_version_date": "2025-09-17"
+      },
+      "accesses": [
+        {
+          "url": "https://arxiv.org/abs/2509.13821",
+          "status": "success",
+          "use": "Authors, title, version history, journal reference and DOI."
+        },
+        {
+          "url": "https://journals.aps.org/prresearch/abstract/10.1103/r7pj-gl7r",
+          "status": "success",
+          "use": "Publisher authors, title, journal citation, publication date, DOI and abstract."
+        },
+        {
+          "url": "https://arxiv.org/html/2509.13821v1",
+          "status": "success",
+          "use": "Version header, abstract, experimental-realization paragraphs and start of architecture section."
+        },
+        {
+          "url": "https://journals.aps.org/prresearch/pdf/10.1103/r7pj-gl7r",
+          "status": "success",
+          "pages": 13,
+          "use": "Published article, selected sections below."
+        }
+      ],
+      "version_boundary": "Archived notes cite the 2025 arXiv v1. This review directly checks the 2026 APS PDF; the journal citation should use 2026. Complete preprint-versus-journal equivalence was not tested.",
+      "read_ranges": [
+        {
+          "version": "APS published PDF",
+          "location": "Section II A selected experimental-realization paragraphs, p. 023094-2",
+          "focus": "Relative-phase measurements of tunnel-coupled one-dimensional Bose gases."
+        },
+        {
+          "version": "APS published PDF",
+          "location": "Section II B, pp. 023094-2 to 023094-3, Eqs. (3)-(4)",
+          "focus": "Conditional phase-increment model and autoregressive WaveNet."
+        },
+        {
+          "version": "APS published PDF",
+          "location": "Section III A/B, pp. 023094-3 to 023094-5, Figure 2 caption, Eq. (5)",
+          "focus": "Twenty initializations, latent-conditioned generation, two-point correlations and connected fourth moment."
+        },
+        {
+          "version": "APS published PDF",
+          "location": "Appendix A1 and opening A2, pp. 023094-7 to 023094-8, Table I, Eq. (A1)",
+          "focus": "Trajectory length, receptive field, Gaussian increments and objective."
+        }
+      ],
+      "supported_claims": [
+        {
+          "claim": "An autoregressive VAE learns a representation from relative-phase snapshots of tunnel-coupled one-dimensional Bose gases.",
+          "locations": [
+            "II A/B",
+            "III A"
+          ]
+        },
+        {
+          "claim": "The WaveNet has finite receptive field RF=23 for trajectories of length L=35.",
+          "locations": [
+            "Appendix A1",
+            "Table I"
+          ]
+        },
+        {
+          "claim": "The study uses 20 training initializations and evaluates generated distributions, two-point correlations and a connected fourth moment.",
+          "locations": [
+            "III A/B",
+            "Figure 2(a)-(f)"
+          ]
+        }
+      ],
+      "interpretation_limits": [
+        "Continuous phase trajectories and Gaussian increments differ from binary Z-basis spin snapshots.",
+        "A fixed finite receptive field is direct precedent, but not this project's no/short/full-prefix controlled comparison.",
+        "Fixed-latent generation underestimates the fourth moment; sampling the observed latent-activation distribution improves agreement (III B, pp. 023094-4 to 023094-5).",
+        "The paper's observed latent-control association does not establish a universal guarantee of physical interpretation."
+      ]
+    }
+  ],
+  "recommended_section_role": "Use these as direct quantum-data precedents, then describe this project's controlled comparison from its own protocol and results.",
+  "new_experiments": false,
+  "full_text_equivalence_check": false,
+  "changes_authorized": [
+    "/Users/shaokang/workplace/quantum-latent-reliability/work/stage8d-section2-20261107/quantum-sources.json"
+  ]
+}

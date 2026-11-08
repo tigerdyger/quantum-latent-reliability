@@ -1,0 +1,230 @@
+{
+  "schema": "stage8c_section34_evaluation_review_v1",
+  "created_at_utc": "2026-11-07T14:42:51.014999+00:00",
+  "scope": "Read-only evaluation-methods review for report section3.4; only this review JSON is written. No training, model forward, quadrature, probe fitting, test execution, new final points, commit or push.",
+  "sources": {
+    "protocol": {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage4-frozen-v1.0/protocol-v1.0.json",
+      "sha256": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806"
+    },
+    "erratum": {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage4d-audit-20261031/stop-rule-erratum.json",
+      "sha256": "09ddef57abeaf9c7ea583df85491e46cf98ff1b97dc3232835598b7c871f68a7"
+    },
+    "evaluation": {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/quantum_latent/evaluation.py",
+      "sha256": "4ade282b5ecc8b1f5b99993cd21938541769cba289a1d2b50d7b9ac93956c57d"
+    },
+    "probes": {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/quantum_latent/probes.py",
+      "sha256": "5f3338a0aabcc3778a6ccc82eab391dbf4d5360364b6a6eb76693857c1fb21dc"
+    },
+    "check_stage4c": {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/tools/check_stage4c.py",
+      "sha256": "12711ece33f5d8a9986deee25bc0c46ae89e22988efac8dc869d6d1c57ad93e0"
+    },
+    "check_stage4d": {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/tools/check_stage4d.py",
+      "sha256": "f6cc85fb2ffedd115394514064acdc16649ffea289c2f7e0b82eb2798da052e7"
+    },
+    "run_stage7": {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/tools/run_stage7.py",
+      "sha256": "0a8111ef33c6a9af9037473ec4eae905c82c66d1606b4f358bec3f61f9c339bf"
+    },
+    "summarize_stage6": {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/tools/summarize_stage6.py",
+      "sha256": "2e4a06f62eea621d002166abeb7cf679da32c6e6762df1a316785e7a9e366b39"
+    },
+    "summarize_stage7": {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/tools/summarize_stage7.py",
+      "sha256": "506da127384db72782295983451483cdaceafb1b5a3ceef0fd5ddd7f28739973"
+    },
+    "core_results": {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage5-main-20261031/run-01/results.json",
+      "sha256": "7a830e3f34e4b51d5c78dc950c90200876413f2b05f9d52230a589c927accc77"
+    },
+    "warmup_results": {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage6-main-20261101/run-01/results.json",
+      "sha256": "e34b9e01569f7bb806fab8741119efd10cfbbc7c1bbffe9cb497f339a9f502ac"
+    },
+    "final_results": {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage7-final-20261101/run-01/results.json",
+      "sha256": "1914aded2fd09438c3a1647b3d3466525744bc5ecd661a98ed520cb394a5d86f"
+    },
+    "warmup_summary": {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage6-main-20261101/summary/summary.json",
+      "sha256": "1a0a678472065902ad645f850a854b481ebc6bfa53914c469cb01ec0c522a3f1"
+    },
+    "final_summary": {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/work/stage7-final-20261101/summary/summary.json",
+      "sha256": "14715d8383902c8d512c08b43ba2339b78b77f88297d872a03e8b6801efe0bd8"
+    },
+    "draft": {
+      "path": "/Users/shaokang/workplace/quantum-latent-reliability/report/sections/03-4-evaluation-methods.md",
+      "sha256": "0836be78c8f4292e2e1d6d107fd9c08034a566754d0a7f7eff2b83ab2fb439d3"
+    }
+  },
+  "checks": [
+    {
+      "name": "E01 identifies exact frozen protocol",
+      "passed": true,
+      "detail": "E01 changes stopping-rule prose only; registered orders and tolerances remain unchanged."
+    },
+    {
+      "name": "60 final checkpoint distributions exactly reuse core objects",
+      "passed": true,
+      "detail": "Compared decoded saved JSON objects, not model outputs or a new integration."
+    },
+    {
+      "name": "all final distribution scopes retain training mixture",
+      "passed": true,
+      "detail": "Final36 does not replace training35 as distribution-fit target."
+    },
+    {
+      "name": "every saved integration history retains 35 target points",
+      "passed": true,
+      "detail": "Point count was inspected in every saved order, including AR exact records."
+    },
+    {
+      "name": "50 VAE histories satisfy recorded two-consecutive stopping rule",
+      "passed": true,
+      "detail": "Metadata check only; did not rerun quadrature or establish a rigorous error bound."
+    },
+    {
+      "name": "10 AR histories are exact enumerations",
+      "passed": true,
+      "detail": "AR has no latent prior integral."
+    },
+    {
+      "name": "final latent metadata describes 36 points x256 shots x20 repeats",
+      "passed": true,
+      "detail": "Only stored metadata and repeat counts were inspected; latent dependence was not reevaluated."
+    },
+    {
+      "name": "56 stored ridge maps use35 train7 validation5 features",
+      "passed": true,
+      "detail": "50 trained-VAE maps, one PCA probe, five random-encoder probes; PCA transform is a separate fitted object."
+    },
+    {
+      "name": "stored shared alpha is selected by validation standardized MSE",
+      "passed": true,
+      "detail": "Single alpha across three separately fitted target regressions; largest alpha resolves an exact score tie."
+    },
+    {
+      "name": "all56 applied final probe hashes match saved core maps",
+      "passed": true,
+      "detail": "Hash comparison uses the canonical JSON serialization defined in quantum_latent/protocol.py; no map was fitted or applied."
+    },
+    {
+      "name": "final flags exclude retraining and refitting",
+      "passed": true,
+      "detail": "Also corroborated by read-only source inspection of frozen_readout and evaluate_checkpoint."
+    },
+    {
+      "name": "core and final have5 random encoder instances and2 shared baselines",
+      "passed": true,
+      "detail": "PCA/direct are shared records, not five independent replications."
+    },
+    {
+      "name": "warmup reuses3 random encoders and shared core baselines",
+      "passed": true,
+      "detail": "Warmup random-encoder comparisons reuse the first three core initializations."
+    },
+    {
+      "name": "PCA fitted to training-bank snapshots only",
+      "passed": true,
+      "detail": "Source check: check_stage4c.py calls fit_pca(training_snapshots(arrays)), not the readout bank or final points."
+    },
+    {
+      "name": "summary seed scopes match5 core and3 warmup",
+      "passed": true,
+      "detail": "Seed comparisons are descriptive; MC repeats, point snapshots and nested subsets are not independent training replicates."
+    },
+    {
+      "name": "evaluation source matches frozen implementation",
+      "passed": true,
+      "detail": "work/stage4-frozen-v1.0/source/quantum_latent/evaluation.py"
+    },
+    {
+      "name": "probes source matches frozen implementation",
+      "passed": true,
+      "detail": "work/stage4-frozen-v1.0/source/quantum_latent/probes.py"
+    }
+  ],
+  "checks_passed": 17,
+  "failures": [],
+  "verified_method_facts": [
+    {
+      "topic": "distribution",
+      "source_lines": [
+        "quantum_latent/evaluation.py:65-139",
+        "quantum_latent/evaluation.py:154-262",
+        "tools/check_stage4d.py:171-190",
+        "tools/run_stage7.py:248-264"
+      ],
+      "fact": "Evaluate Q on all256 bitstrings against the equal-weight exact mixture of35 training parameter points. VAE Q integrates standard-normal prior, AR enumerates directly. Stage7 preserves original core distribution objects; final36 readout and dependence use new snapshots."
+    },
+    {
+      "topic": "GH stopping",
+      "source_lines": [
+        "work/stage4-frozen-v1.0/protocol-v1.0.json:646-675",
+        "work/stage4d-audit-20261031/stop-rule-erratum.json",
+        "quantum_latent/evaluation.py:206-262"
+      ],
+      "fact": "Orders40,64,96,128,192,256,384,512; each adjacent comparison tests absolute change in KL(P||Q) and TV between successive Q, both<=1e-4. Stop at first order with2 consecutive passes. Check mass error<=2e-5, without renormalization or probability floor. Numerical stability is empirical."
+    },
+    {
+      "topic": "probe",
+      "source_lines": [
+        "quantum_latent/probes.py:26-27",
+        "quantum_latent/probes.py:70-119",
+        "quantum_latent/probes.py:129-195",
+        "quantum_latent/probes.py:232-262"
+      ],
+      "fact": "One row per point, five raw first/second moments of posterior means. Scalers from35 training rows use ddof0 and floor1e-8. Ridge minimizes per-target mean squared error plus alpha coefficient-norm squared, unpenalized intercept. One shared alpha across3 targets selected on7 validation points; maps remain fitted on training rows only, separately for representation/seed/checkpoint."
+    },
+    {
+      "topic": "latent shuffle",
+      "source_lines": [
+        "quantum_latent/evaluation.py:265-279",
+        "quantum_latent/evaluation.py:282-307",
+        "quantum_latent/evaluation.py:311-392"
+      ],
+      "fact": "Each MC repeat draws one posterior latent vector per snapshot, fixed across sites; whole vectors are bijectively reassigned without self-donors while recipient observed prefixes stay fixed. Pooled donors stay inside one evaluation split but may share physical point; within-point control restricts to the same physical point.20 repeats; signed conditional NLL change sums sites and absolute Bernoulli probability change averages sites. Both then average shots within point and points equally. KL rate is posterior-to-prior, not exact mutual information."
+    },
+    {
+      "topic": "statistics and baselines",
+      "source_lines": [
+        "work/stage4-frozen-v1.0/protocol-v1.0.json:703-734",
+        "work/stage4-frozen-v1.0/protocol-v1.0.json:756-765",
+        "tools/summarize_stage6.py:80-85",
+        "tools/summarize_stage7.py:175-193",
+        "tools/summarize_stage7.py:221-241"
+      ],
+      "fact": "Five core seeds, three paired warmup seeds; mean and sample SDddof1 of seed-level metrics, paired full-minus-factorized contrasts. PCA/direct each shared once; random encoders five core seeds, first three reused for warmup.128 shots are first128 of same256 bank with original maps. Readout RMSE uses equal physical-point weights; auxiliary average standardized RMSE differs from the validation standardized MSE selection objective."
+    }
+  ],
+  "draft_review": {
+    "status": "Final section3.4 draft reread after the parent applied wording revisions; no substantive methodological mismatch found within the checked scope.",
+    "recommendations": [],
+    "potential_misstatements_to_avoid": [
+      "Pooled does not require every donor to come from a different physical point.",
+      "Five posterior-mean moments do not include posterior variance or represent all information in the posterior.",
+      "The ridge map is linear in moment features, not a linear probe of raw latent coordinates.",
+      "TV in convergence is between successive Q distributions, not the difference between two scalar TV(P,Q) scores.",
+      "A passing GH normalization or adjacent-order check is not a rigorous integration error bound.",
+      "Final36 are not the target distribution for mixture-fit scores.",
+      "KL rate is not exact mutual information; shuffle sensitivity is not physical causality.",
+      "MC repeats, continuations and nested128-shot subsets do not increase the number of independent training seeds."
+    ],
+    "resolved_wording": [
+      "Explicit absolute KL change and TV between successive Q approximations.",
+      "Five core random-encoder seeds and first three reused for warmup.",
+      "Each MC repeat draws fresh posterior latent vectors.",
+      "Separate VAE configuration/seed/checkpoint maps; unified delta-NLL name.",
+      "MC variation distinguished from nested measurement-budget sensitivity."
+    ]
+  },
+  "evidence_limits": "This review checks source definitions and stored metadata/identity. It does not independently recompute the numerical model evaluations or claim new tests passed.",
+  "final_draft_checked_at_utc": "2026-11-07T14:43:11.649011+00:00"
+}

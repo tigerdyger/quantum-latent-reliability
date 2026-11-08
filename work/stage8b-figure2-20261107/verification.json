@@ -1,0 +1,155 @@
+{
+  "purpose": "stage8b_figure2_and_first_results_subsection_verification",
+  "checked_at_utc": "2026-11-07T12:33:12.926963+00:00",
+  "status": "passed",
+  "scope": "Figure 2 and English Section 4.1 from saved results; draft awaiting user review.",
+  "candidate": "report/figures/figure2/run-02",
+  "git_head": "f873de239a3e70d3c9d0cee9c6f46e3636a67af7",
+  "checks": {
+    "data": {
+      "seed_values": 55,
+      "numeric_groups": 11,
+      "not_applicable_groups": 1,
+      "stage5_kl_values_exact": 20,
+      "independent_mean_sd_max_difference": 0.0,
+      "rejected_bad_input_cases": 10,
+      "details": "work/stage8b-figure2-20261107/data-review.json"
+    },
+    "alignment": {
+      "verdict": "PASS",
+      "maximum_geometry_deviations_pt": {
+        "bottom": 0.0,
+        "top": 0.0,
+        "width": 1.1368683772161603e-13,
+        "height": 0.0,
+        "gutter": 0.0
+      }
+    },
+    "collisions": {
+      "fail": 0,
+      "warn": 0,
+      "contained_fill_overlays": 1,
+      "contained_image_overlays": 0
+    },
+    "pdf": {
+      "size_mm": [
+        170.00000237358938,
+        92.00000457763672
+      ],
+      "text_sizes_pt": [
+        10.0
+      ],
+      "font_names": [
+        "EYIZPP+Arial-BoldMT",
+        "BSFUHP+ArialMT",
+        "FAQCXQ+ArialMT"
+      ],
+      "raster_images": 0
+    },
+    "png": {
+      "dimensions_px": [
+        2007,
+        1086
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    "svg_editable_text": true,
+    "source_preflight": {
+      "PASS": 18,
+      "WARN": 3,
+      "FAIL": 0
+    },
+    "reviewed_source_advisories": {
+      "EXPORT-RASTER": "Vector PDF is the report asset; TIFF is not required for this course.",
+      "RASTER-DPI": "300 dpi PNG is a review preview; PDF retains vector marks and text.",
+      "FINAL-WIDTH": "170 mm is the chosen A4 single-column figure width. Recheck placement in the full report layout."
+    },
+    "rendered_visual_review": {
+      "reviewer": "Codex",
+      "artifacts": [
+        "report/figures/figure2/run-02/figure2.png",
+        "work/stage8b-figure2-20261107/pdf-preview-run-02.png"
+      ],
+      "panel_a": "All five seed markers and mean/SD visible for all four models; scope explicitly says 35 training points.",
+      "panel_b": "N/A readable away from grid; five seed markers and mean/SD shown for the three VAEs; final-point scope visible.",
+      "panel_c": "AR zero responses separated vertically; positive full-prefix response and other seed ranges visible; units labelled.",
+      "layout": "Titles, model labels, units and legend legible; no visible clipping or text overlap; aligned panels.",
+      "redundant_encodings": "Model rows and text identify models without colour; marker shapes identify seeds.",
+      "palette": "No colour-only scientific distinctions; no colour-vision simulation performed."
+    },
+    "english_review": {
+      "status": "passed",
+      "numeric_rounding_and_pairing": "checked against saved S7 results",
+      "exception_seed": 2026110104,
+      "caption_correction": "Colours distinguish models; shapes identify seeds.",
+      "style": "Actual final text reviewed with academic-humanizer and anti-defensive-writing; scientific scope and numbers retained."
+    },
+    "protected_files_sha256": {
+      "configs/stage4-draft.json": "aab8f16b3679515f8a1bf285ba6cbdb2b7ff6dfadacfe337368cce8372b9267e",
+      "work/stage4-frozen-v1.0/protocol-v1.0.json": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806",
+      "work/stage7-frozen-20261101/seal.json": "92d28e2f4500957c29a7eb573c6eab19fa9065adfa239dddcf9ff8cf510fa1b3",
+      "work/stage5-main-20261031/summary/summary.json": "027649d4b64773f0914dc2eb905fdf53f7d7a339810dc5546cc53aaded4ef8b0",
+      "work/stage6-main-20261101/summary/summary.json": "1a0a678472065902ad645f850a854b481ebc6bfa53914c469cb01ec0c522a3f1",
+      "work/stage7-final-20261101/summary/summary.json": "14715d8383902c8d512c08b43ba2339b78b77f88297d872a03e8b6801efe0bd8",
+      "work/stage7-fix-20261101/verification.json": "a15b1e10d031ea627e5a25337038170da86324f92fcc45cef11aa57298a7dd05"
+    },
+    "git_whitespace_check": "passed",
+    "new_source_and_draft_whitespace_check": "passed",
+    "local_ignored_report_assets": [
+      "report/sections/04-1-three-evaluations.md",
+      "report/figures/figure2/run-02/figure2.pdf",
+      "report/figures/figure2/run-02/figure2.png"
+    ],
+    "explicitly_allowlisted_files": [
+      "tools/plot_report_figure2.py",
+      "work/STAGE8B.md",
+      "work/stage8b-figure2-20261107/verification.json",
+      "work/stage8b-figure2-20261107/data-review.json"
+    ],
+    "local_markdown_links": {
+      "checked": 13,
+      "missing": 0
+    }
+  },
+  "commands": {
+    "render": "work/.stage5-plot-venv/bin/python tools/plot_report_figure2.py --output report/figures/figure2/run-02 --alignment-auditor /Users/shaokang/.agents/skills/nature-figure/scripts/audit_panel_alignment.py",
+    "source_preflight": ".venv/bin/python /Users/shaokang/.agents/skills/nature-figure/scripts/validate_figure.py tools/plot_report_figure2.py --json",
+    "pdf_text": ".venv/bin/python /Users/shaokang/.agents/skills/nature-figure/scripts/audit_pdf_text.py report/figures/figure2/run-02/figure2.pdf --min-pt 5 --json",
+    "pdf_collision": "/Users/shaokang/.agents/runtimes/paper-tools/bin/python /Users/shaokang/.agents/skills/nature-figure/scripts/audit_figure_collisions.py report/figures/figure2/run-02/figure2.pdf --json-out work/stage8b-figure2-20261107/collision-run-02.json --overlay-pdf work/stage8b-figure2-20261107/collision-run-02.pdf"
+  },
+  "preserved_initial_findings": [
+    "Initial static preflight did not recognise loop-based exports; explicit PDF/SVG/PNG calls resolved both findings.",
+    "Run-01 N/A text crossed a gridline; run-02 moved N/A and separated seed markers. Run-01 and its failed collision report retained."
+  ],
+  "file_sha256": {
+    "tools/plot_report_figure2.py": "21599d3c972083c61edec421894bb2d5e88cf47c52b9016b5da331d108d9731d",
+    "report/sections/04-1-three-evaluations.md": "af4c8fe7394a8a753ae1888f3d7bba7894984931f333b386b16230a0e7ee66b5",
+    "work/STAGE8B.md": "a605909094dd31b36c1cfa5c8772888134e02e61f8a7f9d7ae43f9634ddfb112",
+    "work/AI_USE_LOG.md": "79f01bbd994a413496e2325fc5fd91d8c2beb411f1defccb13dd7db4fbb1ab6b",
+    "work/PROJECT_PLAN.md": "be668d9f671c683a6a18901e34df47979be82afa7f56bf1dc5e31aa53ddb39b9",
+    "README.md": "004c60ad77c5909c87fa233f932d83d6e423ff11087ff0e2acfd534acae60ce8",
+    ".gitignore": "8ee9174de8f7a0285d3b7bf2beb7507009571f0a473913feaed2c16fa0c769f2"
+  },
+  "qa_sha256": {
+    "work/stage8b-figure2-20261107/data-review.json": "6b12cdb0d68750460a537c07271697bec564e389c7c1e06600096d0f76538012",
+    "work/stage8b-figure2-20261107/source-preflight-initial.json": "c5b642f993da241ed44433039620d415c93d74a799438c31f94e9183c73d175d",
+    "work/stage8b-figure2-20261107/source-preflight.json": "7781d3ba6746735216ed54e4fa4ea521b2e8b7f918cb869c4dfbc3893d7c5488",
+    "work/stage8b-figure2-20261107/collision-run-01.json": "9e4fd13676412c49383d567a4cec1590a4ec9cd8a88981a8933092f4eff10ef0",
+    "work/stage8b-figure2-20261107/collision-run-02.json": "4a999298486400dfec9cfe0421fcec0a5496234990888d71f0d14732ebdf7c61",
+    "work/stage8b-figure2-20261107/pdf-text-run-02.json": "05a09406a167ce6160e7507b7d4412ab16fe6983d816ac2cd1a11e1cf6bdf278",
+    "work/stage8b-figure2-20261107/pdf-preview-run-02.png": "ba087859473743b98d39f48d0488347955824454b95cdca3f5a0f6f14c0646a7"
+  },
+  "figure_manifest_sha256": "a7e3045911dd4b0417d81c45abde36504c332d37ffe39cfda49f01fffa7ebd48",
+  "experiments_run": false,
+  "full_model_test_suite_run": false,
+  "push_performed": false,
+  "remaining": "User review of this unit and later whole-report layout; other sections and figures are outside this unit."
+}
