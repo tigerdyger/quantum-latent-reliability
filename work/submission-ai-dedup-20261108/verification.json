@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "created_at_utc": "2026-11-08T13:23:49.411050+00:00",
+  "purpose": "remove_redundant_standalone_ai_statement_from_submission_zip",
+  "archive": "/Users/shaokang/workplace/quantum-latent-reliability/submission/SC4001_Group183_20261108_v3/SC4001_Group183.zip",
+  "archive_bytes": 1587030,
+  "archive_sha256": "0afda60377e5d8a2c7a26e7aeaaa864abdf4ad2490c6d7696c7df1c0d9d370e8",
+  "previous_archive": "/Users/shaokang/workplace/quantum-latent-reliability/submission/SC4001_Group183_20261108_v2/SC4001_Group183.zip",
+  "removed_files": [
+    "AI_USE_STATEMENT.md"
+  ],
+  "retained_file_count": 109,
+  "all_retained_files_byte_identical_to_v2": true,
+  "archive_and_extracted_files_match_manifest": true,
+  "crc_check": "passed",
+  "pdf_pages": 12,
+  "pdf_sha256": "1e8549d3c3e282f80a019bef18cfb6a92b545573ae36da2616d310466ec03929",
+  "full_ai_statement_on_cover_verified": true,
+  "statement_source_unchanged": true,
+  "previous_archive_unchanged": true,
+  "tests_rerun": false,
+  "prior_test_evidence": {
+    "path": "work/stage8j-trim-package-20261108/extracted-pretest/pretest.json",
+    "experimental_tests": 288,
+    "pilot_regressions": 5,
+    "reuse_basis": "all retained source, test and fixture bytes identical to v2"
+  },
+  "independent_zip_and_statement_review": "passed",
+  "verification_notes": [
+    "PDF text extraction normalizes the semicolon with Unicode NFC before comparison.",
+    "A documentation replacement guard found more substring matches than expected and stopped before writing; exact-line patches were applied instead."
+  ],
+  "git_diff_check": "passed",
+  "git_head": "e828295cb5220583c8de580b7e4ffbc687dd7631",
+  "committed": false,
+  "pushed": false,
+  "uploaded": false,
+  "submitted": false
+}

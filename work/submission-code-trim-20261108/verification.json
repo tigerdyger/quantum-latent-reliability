@@ -1,0 +1,146 @@
+{
+  "status": "passed",
+  "created_at_utc": "2026-11-08T13:46:31.489066+00:00",
+  "purpose": "remove_unused_submission_code_and_duplicate_historical_exports",
+  "archive": "/Users/shaokang/workplace/quantum-latent-reliability/submission/SC4001_Group183_20261108_v5/SC4001_Group183.zip",
+  "archive_bytes": 1167954,
+  "archive_sha256": "234b9e521ca784570056fe7aad7b0a1ceda48c31551fda4900cec7ce5796484c",
+  "file_count": 97,
+  "removed_count": 7,
+  "all_retained_files_byte_identical_to_v4": true,
+  "all_source_and_extracted_hashes_match": true,
+  "crc_check": "passed",
+  "pdf_sha256": "1e8549d3c3e282f80a019bef18cfb6a92b545573ae36da2616d310466ec03929",
+  "all_removed_sources_preserved": true,
+  "previous_zip_unchanged": true,
+  "dependency_reviews": [
+    "training_test_and_freeze_dependencies",
+    "report_figure_and_summary_dependencies"
+  ],
+  "retention_reasons": {
+    "frozen_source_snapshots": "verify_freeze requires every registered source file and matching hash before training",
+    "stage_helpers": "training/evaluation imports and registered source hashes",
+    "tests_and_pilot": "documented pretest plus pilot regression, required for fresh final sealing",
+    "plot_stage6.py": "Figure 3 imports paired-data loader",
+    "historical_summary_jsons": "per-seed results used by report figures",
+    "stage7_metrics_csv": "Table 2 cross-checks all reported values against it"
+  },
+  "tests_rerun": true,
+  "tests": {
+    "current_suite": 288,
+    "pilot_regression": 5
+  },
+  "pretest": "extracted-pretest/pretest.json",
+  "figure_table_reproduction": {
+    "figure1": {
+      "exit_code": 0,
+      "manifest": "work/submission-code-trim-20261108/figure-table-check/figure1/manifest.json",
+      "manifest_sha256": "b6b87e28b3ac3de831fef279ea651b1222312023742540eca698bfa4797f25ec",
+      "files": {
+        "caption.md": "0e963a93e23db56989b89fea3a5ae8f2cc20ccec3749d147f2cfcf38ffef5909",
+        "figure1.pdf": "86158bb06f929ea62cbff04e6cb20c18dbaffaf2dcbe353b280f2c2d4d0aa63b",
+        "figure1.png": "dc7e62dda43054420149e11c731672458d38937eb496badd0877d9293aa981c0",
+        "figure1.svg": "5dd948a6e3b9b1d1551b309d6d31363072cf1b33c735da90574a72cee5e8a74c",
+        "geometry.json": "587c987938ede7acb697a7014f6b8e38e56a667afb0ebf5042b9ed00b6975261",
+        "manifest.json": "b6b87e28b3ac3de831fef279ea651b1222312023742540eca698bfa4797f25ec",
+        "source-design.json": "828ba64e98b0118ab978851bd733191e5ac2b3402a5d5644173dfba6edf0c01b"
+      },
+      "numeric_or_table_outputs_match_original": {}
+    },
+    "figure2": {
+      "exit_code": 0,
+      "manifest": "work/submission-code-trim-20261108/figure-table-check/figure2/manifest.json",
+      "manifest_sha256": "3a9f61ae73acca79b76b98b30a56b78a42183b2d26fce1da9097bac9efbf23fd",
+      "files": {
+        "figure2.pdf": "28e0997a78ed15ee58db17acb7f62ab389921b842515a433e1f68676d142c18a",
+        "figure2.png": "475eee0eabb2ec8d54fae4115648bdf734fa7cc1cd3c1063ba3689fb6e164375",
+        "figure2.svg": "3e69ab8c3c44c613f3e0ea0211c727182c31f2a93fd53a11091c19abd22fa558",
+        "group-summary.csv": "4d00e5050783d508206add2bb246c7cfba14928a62208bd90e896e2aac0d8bdc",
+        "manifest.json": "3a9f61ae73acca79b76b98b30a56b78a42183b2d26fce1da9097bac9efbf23fd",
+        "plot-geometry.json": "83bb846b5a1ce77daa13063f6f1a26a258710c6cad8091d30685348307f570d2",
+        "seed-data.csv": "b2af229b13a0522f700da42b9a1438c44eec896738463b06053ed431f5429669"
+      },
+      "numeric_or_table_outputs_match_original": {
+        "group-summary.csv": [
+          "report/figures/figure2/run-02/group-summary.csv",
+          "report/figures/figure2/run-01/group-summary.csv"
+        ],
+        "seed-data.csv": [
+          "report/figures/figure2/run-02/seed-data.csv",
+          "report/figures/figure2/run-01/seed-data.csv"
+        ]
+      }
+    },
+    "figure3": {
+      "exit_code": 0,
+      "manifest": "work/submission-code-trim-20261108/figure-table-check/figure3/manifest.json",
+      "manifest_sha256": "75ef910f2748b422fec6109ef2c1fe3ec5421111c2442939de93fd031587f918",
+      "files": {
+        "figure3.pdf": "53406fa4529ed7fea360b2f626a0bc9eb7266a4bf01f0341b476eed7ff8dd4ba",
+        "figure3.png": "a70e7f6dfaffc9c4f2fc7ff62407350fb77dda360142a596031b28efffad2ed7",
+        "figure3.svg": "ed3f8010f83b93e659a364dde7dd433ba479dc254d2d2a4356d041ec65eff073",
+        "group-summary.csv": "b441e38d7bdff5cb1d7237ba733749f156e98548e0da60b0f2e1509451754107",
+        "manifest.json": "75ef910f2748b422fec6109ef2c1fe3ec5421111c2442939de93fd031587f918",
+        "plot-geometry.json": "fb7cc48978d0631f3bc702e97d255d617daeb87b11037f6f277c67b812f51f8e",
+        "seed-data.csv": "cbbdc95bd9c1fd826c189a19f0136e31609affd42b765e43321f555c86eb658d"
+      },
+      "numeric_or_table_outputs_match_original": {
+        "group-summary.csv": [
+          "report/figures/figure3/run-01/group-summary.csv"
+        ],
+        "seed-data.csv": [
+          "report/figures/figure3/run-01/seed-data.csv"
+        ]
+      }
+    },
+    "table1": {
+      "exit_code": 0,
+      "manifest": "work/submission-code-trim-20261108/figure-table-check/table1/manifest.json",
+      "manifest_sha256": "adb480b305a21e652feae7462876214087ff629952eec1c207af736b387bb91e",
+      "files": {
+        "manifest.json": "adb480b305a21e652feae7462876214087ff629952eec1c207af736b387bb91e",
+        "source-configurations.csv": "3497b1993f13415d264aacaefcdb9a7a6d02c620fd4e31959a06c3a0372c6fcd",
+        "table1.md": "80e7e090b4835da3aada6c976e96b007e504d0b3cb254c60d11c7658a6c1eb65"
+      },
+      "numeric_or_table_outputs_match_original": {
+        "source-configurations.csv": [
+          "report/tables/table1/run-01/source-configurations.csv"
+        ],
+        "table1.md": [
+          "report/tables/table1/run-01/table1.md"
+        ]
+      }
+    },
+    "table2": {
+      "exit_code": 0,
+      "manifest": "work/submission-code-trim-20261108/figure-table-check/table2/manifest.json",
+      "manifest_sha256": "3afd89675aa3fa9894011dcc8fd51f8f10370216f410c3feb5604b9449f47856",
+      "files": {
+        "group-summary.csv": "021adba0ec52c3972d44e3428f89f24bdc9337c86ae53ba3def528910ec17977",
+        "manifest.json": "3afd89675aa3fa9894011dcc8fd51f8f10370216f410c3feb5604b9449f47856",
+        "source-data.csv": "2f9e4aadf72a207b2e9ba06c65bdb287e54d96691d06c236362bd7837d3267f8",
+        "table2.md": "00e78768d4a75bb14fb3dd06468c71a117322cb4010c12fac7d45033a08e028d"
+      },
+      "numeric_or_table_outputs_match_original": {
+        "group-summary.csv": [
+          "report/tables/table2/run-02/group-summary.csv",
+          "report/tables/table2/run-01/group-summary.csv"
+        ],
+        "source-data.csv": [
+          "report/tables/table2/run-02/source-data.csv",
+          "report/tables/table2/run-01/source-data.csv"
+        ],
+        "table2.md": [
+          "report/tables/table2/run-02/table2.md"
+        ]
+      }
+    }
+  },
+  "full_budget_experiments_rerun": false,
+  "git_diff_check": "passed",
+  "git_head": "e828295cb5220583c8de580b7e4ffbc687dd7631",
+  "committed": false,
+  "pushed": false,
+  "uploaded": false,
+  "submitted": false
+}

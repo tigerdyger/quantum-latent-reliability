@@ -1,0 +1,349 @@
+{
+  "removed_file_count": 57,
+  "removed_test_count": 18,
+  "repository_originals_retained": true,
+  "files": [
+    {
+      "source": "tests/test_literature_discovery.py",
+      "destination": "code/tests/test_literature_discovery.py",
+      "bytes": 14054,
+      "sha256": "e866573627c1f07950cc71f7a7444465a789074b26c39f52102942a26240749c"
+    },
+    {
+      "source": "tools/literature_discovery.py",
+      "destination": "code/tools/literature_discovery.py",
+      "bytes": 18768,
+      "sha256": "e2f7d942c5d0d12f46772142a026b52b5d6dd9bcfb66491b476c9e67ef81340b"
+    },
+    {
+      "source": "vendor/sfm-discovery/LICENSE",
+      "destination": "code/vendor/sfm-discovery/LICENSE",
+      "bytes": 1079,
+      "sha256": "667f3d90a6f011e8b8aa784005ef09ae01057956a6ffde89a10dcd783fab19cb"
+    },
+    {
+      "source": "vendor/sfm-discovery/README.md",
+      "destination": "code/vendor/sfm-discovery/README.md",
+      "bytes": 2694,
+      "sha256": "b6dde72b96524e1735d47f3b9c803ec919fd50fc494feb2384123bee67b5391a"
+    },
+    {
+      "source": "vendor/sfm-discovery/provenance.json",
+      "destination": "code/vendor/sfm-discovery/provenance.json",
+      "bytes": 10655,
+      "sha256": "fb274d53ecc06a72959a7601d2d9a03f1a119564ad044d1a1970d2a5684a5bc2"
+    },
+    {
+      "source": "vendor/sfm-discovery/src/sfmsafelens_literature/__init__.py",
+      "destination": "code/vendor/sfm-discovery/src/sfmsafelens_literature/__init__.py",
+      "bytes": 47,
+      "sha256": "0fcf985a5bc72bf76c46b9ca9c7b1713f992520a961daf0e23c10dc05a665e76"
+    },
+    {
+      "source": "vendor/sfm-discovery/src/sfmsafelens_literature/_runtime.py",
+      "destination": "code/vendor/sfm-discovery/src/sfmsafelens_literature/_runtime.py",
+      "bytes": 13834,
+      "sha256": "8fd9f97e7a3af17f392427bf275bc7469d46034772e91988384afe296e9ebc23"
+    },
+    {
+      "source": "vendor/sfm-discovery/src/sfmsafelens_literature/discovery/__init__.py",
+      "destination": "code/vendor/sfm-discovery/src/sfmsafelens_literature/discovery/__init__.py",
+      "bytes": 439,
+      "sha256": "2f33094f95e1466bac0b0bfdba02ebf62c96912161e1ce046f0d566b8bc44486"
+    },
+    {
+      "source": "vendor/sfm-discovery/src/sfmsafelens_literature/discovery/cli.py",
+      "destination": "code/vendor/sfm-discovery/src/sfmsafelens_literature/discovery/cli.py",
+      "bytes": 6576,
+      "sha256": "d6a18f4788ff2bf1fec4d5862d50369a8042f2377b9fa3393629b6c8ed276d57"
+    },
+    {
+      "source": "vendor/sfm-discovery/src/sfmsafelens_literature/discovery/io.py",
+      "destination": "code/vendor/sfm-discovery/src/sfmsafelens_literature/discovery/io.py",
+      "bytes": 13857,
+      "sha256": "8f333e343145659f8be892e9cd7397be3f2e1bfc9c338634be45f3c8da6153a3"
+    },
+    {
+      "source": "vendor/sfm-discovery/src/sfmsafelens_literature/discovery/models.py",
+      "destination": "code/vendor/sfm-discovery/src/sfmsafelens_literature/discovery/models.py",
+      "bytes": 4008,
+      "sha256": "9b4403573499bc992e1e4a38997cafa98a794ea9dea2c79d219228ff3ccc4127"
+    },
+    {
+      "source": "vendor/sfm-discovery/src/sfmsafelens_literature/discovery/network.py",
+      "destination": "code/vendor/sfm-discovery/src/sfmsafelens_literature/discovery/network.py",
+      "bytes": 7058,
+      "sha256": "72ef2237957a579dc1d0ad2027e27ea8fb801dbd20cd731458e2b9aed925ad2c"
+    },
+    {
+      "source": "vendor/sfm-discovery/src/sfmsafelens_literature/discovery/runner.py",
+      "destination": "code/vendor/sfm-discovery/src/sfmsafelens_literature/discovery/runner.py",
+      "bytes": 8723,
+      "sha256": "5f60cfe2508d6d033d613b080411591fa4e88e1f8543f56fbc23e8113d3f2ebe"
+    },
+    {
+      "source": "vendor/sfm-discovery/src/sfmsafelens_literature/query_builder.py",
+      "destination": "code/vendor/sfm-discovery/src/sfmsafelens_literature/query_builder.py",
+      "bytes": 18348,
+      "sha256": "3bf83e75736ba48bc94670f20a2561232c500ffeb2af0b31d84cd70b72c7c721"
+    },
+    {
+      "source": "vendor/sfm-discovery/src/sfmsafelens_literature/sources/__init__.py",
+      "destination": "code/vendor/sfm-discovery/src/sfmsafelens_literature/sources/__init__.py",
+      "bytes": 549,
+      "sha256": "2cd239ec9b6bc3751904de52ee7eae443b5156e7006c90ccc3f4a574be36ee59"
+    },
+    {
+      "source": "vendor/sfm-discovery/src/sfmsafelens_literature/sources/arxiv.py",
+      "destination": "code/vendor/sfm-discovery/src/sfmsafelens_literature/sources/arxiv.py",
+      "bytes": 4577,
+      "sha256": "3a4dff513ca9a7b485d459e81a85bca31dbc54c419a723a8ff0ddac30060057a"
+    },
+    {
+      "source": "vendor/sfm-discovery/src/sfmsafelens_literature/sources/common.py",
+      "destination": "code/vendor/sfm-discovery/src/sfmsafelens_literature/sources/common.py",
+      "bytes": 14192,
+      "sha256": "06638f2cf1b3639016de4ffb5f8c47d1b02d8413e0ced43b555c380058afce69"
+    },
+    {
+      "source": "vendor/sfm-discovery/src/sfmsafelens_literature/sources/crossref.py",
+      "destination": "code/vendor/sfm-discovery/src/sfmsafelens_literature/sources/crossref.py",
+      "bytes": 4929,
+      "sha256": "653b3b94bb86035474c041cabbca36f096a80475ff0d2d35118b8df45a3537ef"
+    },
+    {
+      "source": "vendor/sfm-discovery/src/sfmsafelens_literature/sources/csv_import.py",
+      "destination": "code/vendor/sfm-discovery/src/sfmsafelens_literature/sources/csv_import.py",
+      "bytes": 5212,
+      "sha256": "d9dc9770e38f20da6355a562e9a64e8c69d37d91ec776c350b1a0b2df6eb3008"
+    },
+    {
+      "source": "vendor/sfm-discovery/src/sfmsafelens_literature/sources/openalex.py",
+      "destination": "code/vendor/sfm-discovery/src/sfmsafelens_literature/sources/openalex.py",
+      "bytes": 7455,
+      "sha256": "9b1d3aeb9019910878b50fd63c9c9d90df1290f2de7640b713157016107e5635"
+    },
+    {
+      "source": "work/topic-a-feasibility-20261025/arxiv-focused/deduplicated.jsonl",
+      "destination": "code/work/topic-a-feasibility-20261025/arxiv-focused/deduplicated.jsonl",
+      "bytes": 40291,
+      "sha256": "367d16fc5f908f60ac067b25997eaac7e5b579b465e2c5bca680ce13e12b953a"
+    },
+    {
+      "source": "work/topic-a-feasibility-20261025/arxiv-focused/manifest.json",
+      "destination": "code/work/topic-a-feasibility-20261025/arxiv-focused/manifest.json",
+      "bytes": 3418,
+      "sha256": "b8417b909dfb7ebb5407e909de5740566465d339c0f456dd254015e9c1553950"
+    },
+    {
+      "source": "work/topic-a-feasibility-20261025/arxiv-focused/raw/scientific_representation/arxiv/survey-discovery__survey_quantum_collapse.jsonl",
+      "destination": "code/work/topic-a-feasibility-20261025/arxiv-focused/raw/scientific_representation/arxiv/survey-discovery__survey_quantum_collapse.jsonl",
+      "bytes": 2655,
+      "sha256": "efb5bc28147c1e4bb6dfd3697ef84229d50b697d7ecd2fcefda67a47b3e33c18"
+    },
+    {
+      "source": "work/topic-a-feasibility-20261025/arxiv-focused/raw/scientific_representation/arxiv/survey-discovery__survey_quantum_vae.jsonl",
+      "destination": "code/work/topic-a-feasibility-20261025/arxiv-focused/raw/scientific_representation/arxiv/survey-discovery__survey_quantum_vae.jsonl",
+      "bytes": 36622,
+      "sha256": "8cb7eb3c2ae2ae50a1fb97e655b1f84983f881c65e0a1de786279aa476c5fd18"
+    },
+    {
+      "source": "work/topic-a-feasibility-20261025/arxiv-focused/raw/scientific_representation/arxiv/survey-discovery__survey_snapshot_representation.jsonl",
+      "destination": "code/work/topic-a-feasibility-20261025/arxiv-focused/raw/scientific_representation/arxiv/survey-discovery__survey_snapshot_representation.jsonl",
+      "bytes": 1989,
+      "sha256": "dd66b9d64124564aa26bfd4b84ceeaac911355db4dac264f030a397ea1152d77"
+    },
+    {
+      "source": "work/topic-a-feasibility-20261025/arxiv-focused/search_logs/hit_count_pilot.csv",
+      "destination": "code/work/topic-a-feasibility-20261025/arxiv-focused/search_logs/hit_count_pilot.csv",
+      "bytes": 1727,
+      "sha256": "3406c547fe3902a60a77ff5a6d652c0588bda64904fc167ae9738564500b0896"
+    },
+    {
+      "source": "work/topic-a-feasibility-20261025/arxiv-focused/search_logs/query_revision_log.csv",
+      "destination": "code/work/topic-a-feasibility-20261025/arxiv-focused/search_logs/query_revision_log.csv",
+      "bytes": 238,
+      "sha256": "6374c9e05354805b55f920828c307c5781b7841d9602a43a284429e4dfd10fd3"
+    },
+    {
+      "source": "work/topic-a-feasibility-20261025/arxiv-focused/search_logs/search_log.csv",
+      "destination": "code/work/topic-a-feasibility-20261025/arxiv-focused/search_logs/search_log.csv",
+      "bytes": 2870,
+      "sha256": "6ece464caa5bfb8170701779f088594398d55a9b5e1ab21d22ba51571511bb5c"
+    },
+    {
+      "source": "work/topic-a-feasibility-20261025/focused_discovery.py",
+      "destination": "code/work/topic-a-feasibility-20261025/focused_discovery.py",
+      "bytes": 674,
+      "sha256": "a777e644ad2ee625a3ef3b99890f0f6f3e207c9de58aa557f10e7458a60bde2f"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-01/deduplicated.jsonl",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-01/deduplicated.jsonl",
+      "bytes": 391928,
+      "sha256": "8fd07270f68b06ebbef77563af9ad98236f98dba8c95e654fa3e254c5d4c6190"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-01/manifest.json",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-01/manifest.json",
+      "bytes": 7056,
+      "sha256": "26ef852e864b81bc8c407662614d765e3866337b5f2e219d49492b0e99324f93"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_concepts.jsonl",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_concepts.jsonl",
+      "bytes": 46345,
+      "sha256": "75d4b29a348c240f92dca8d751f29c36b68d51eabcb5543b80aab534856bb759"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_control.jsonl",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_control.jsonl",
+      "bytes": 44758,
+      "sha256": "1327bb34864b253cb6340f98b74de20ecd11e71c8637737164c8af408ba7aaed"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_dynamics.jsonl",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_dynamics.jsonl",
+      "bytes": 45430,
+      "sha256": "8c974faaac51b529fb27a99dd26be4a428d56c0dc1ce39741a702bbf98bcf554"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_explanations.jsonl",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_explanations.jsonl",
+      "bytes": 47118,
+      "sha256": "9f0d98c5ea2ae052a7e70f28ab04ac421e74ce38086a8e4dcc24fa433b257e4f"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_graph_language.jsonl",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_graph_language.jsonl",
+      "bytes": 46504,
+      "sha256": "7200af3c0bcf56a2aeeabc85d6d79de66fe96e2aaec6427edf6db0c5b105c481"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_latent_physics.jsonl",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_latent_physics.jsonl",
+      "bytes": 45317,
+      "sha256": "dbafbfc04847e446734156e39127134f4c98699810a51ee88d3f74ab9e86e90e"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_phases.jsonl",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_phases.jsonl",
+      "bytes": 45464,
+      "sha256": "680b39a72c95988c75e0efe6ce801376a65e46615908f6aeccf01482d702df0d"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_states.jsonl",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_states.jsonl",
+      "bytes": 42869,
+      "sha256": "171ba869141f95e00612094d68581c16a5359f9d78a975a4c0754c0469fdf0ef"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_tomography.jsonl",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-01/raw/scientific_representation/arxiv/survey-discovery__survey_tomography.jsonl",
+      "bytes": 43564,
+      "sha256": "c7d3cb0eb57f9937b19c6553a6acaa8fc82c77be2a05cb2bb416de85336771a4"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-01/search_logs/hit_count_pilot.csv",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-01/search_logs/hit_count_pilot.csv",
+      "bytes": 4390,
+      "sha256": "ecd08b46d2d5a83b2e096f3289ec26e467b598736d2bc51e8eeb65adc2d1e027"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-01/search_logs/query_revision_log.csv",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-01/search_logs/query_revision_log.csv",
+      "bytes": 238,
+      "sha256": "6374c9e05354805b55f920828c307c5781b7841d9602a43a284429e4dfd10fd3"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-01/search_logs/search_log.csv",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-01/search_logs/search_log.csv",
+      "bytes": 7777,
+      "sha256": "3c74652454a985e80adc74d848f48ffc47f734db0bd6c99b7cb801134159a830"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-02/deduplicated.jsonl",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-02/deduplicated.jsonl",
+      "bytes": 173179,
+      "sha256": "d9733c02d35cbc7b2a555c17b943b39e5434859410e303a3bd79e86ca856aaa1"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-02/manifest.json",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-02/manifest.json",
+      "bytes": 4240,
+      "sha256": "3a1c3bf54d432691e34be3617bcbdb05862364c4602d52db1fa4db32696353cd"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-02/raw/scientific_representation/arxiv/survey-discovery__survey_physical_latents_precise.jsonl",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-02/raw/scientific_representation/arxiv/survey-discovery__survey_physical_latents_precise.jsonl",
+      "bytes": 46019,
+      "sha256": "2b9434a3a0bb4cb05b5bdaec03966641cd8a432399851cdb15bdc6a9f1b5c9fe"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-02/raw/scientific_representation/arxiv/survey-discovery__survey_physics_discovery_precise.jsonl",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-02/raw/scientific_representation/arxiv/survey-discovery__survey_physics_discovery_precise.jsonl",
+      "bytes": 42467,
+      "sha256": "5fa15375700c52ffdd48d3082990ebab1fdae8225e400cb55ed8ff0e87122a56"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-02/raw/scientific_representation/arxiv/survey-discovery__survey_state_models_precise.jsonl",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-02/raw/scientific_representation/arxiv/survey-discovery__survey_state_models_precise.jsonl",
+      "bytes": 46024,
+      "sha256": "6345681a73d4a847a2017be2f1e6a7d61cc97633e52fadc4025958b50bd25f81"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-02/raw/scientific_representation/arxiv/survey-discovery__survey_tomography_precise.jsonl",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-02/raw/scientific_representation/arxiv/survey-discovery__survey_tomography_precise.jsonl",
+      "bytes": 44925,
+      "sha256": "2f44ae14f08fa0dd032eb12df384eefacfadf6d7b99dab9c2c9205829297b78d"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-02/search_logs/hit_count_pilot.csv",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-02/search_logs/hit_count_pilot.csv",
+      "bytes": 2389,
+      "sha256": "5f8d985e4c36de18c696c6ce6aa3e1948f1fd591b3154bd131f191de97160aef"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-02/search_logs/query_revision_log.csv",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-02/search_logs/query_revision_log.csv",
+      "bytes": 238,
+      "sha256": "6374c9e05354805b55f920828c307c5781b7841d9602a43a284429e4dfd10fd3"
+    },
+    {
+      "source": "work/topic-survey-20261025/arxiv-run-02/search_logs/search_log.csv",
+      "destination": "code/work/topic-survey-20261025/arxiv-run-02/search_logs/search_log.csv",
+      "bytes": 4157,
+      "sha256": "0c7305b2eb685b50a99f58915021bba2195265f856de3ed970f83d965ac1c9c3"
+    },
+    {
+      "source": "work/topic-survey-20261025/audit.json",
+      "destination": "code/work/topic-survey-20261025/audit.json",
+      "bytes": 991,
+      "sha256": "9d9d3c2cca327925ca7c7369d335c008b3d13eecd402ba12dfd60385a95a6e35"
+    },
+    {
+      "source": "work/topic-survey-20261025/audit_survey.py",
+      "destination": "code/work/topic-survey-20261025/audit_survey.py",
+      "bytes": 2771,
+      "sha256": "c97ac5d9d5af0b20865869b9ddbeb22318cb33152fd27a5dac3e8918daf18d49"
+    },
+    {
+      "source": "work/topic-survey-20261025/combined_metadata.jsonl",
+      "destination": "code/work/topic-survey-20261025/combined_metadata.jsonl",
+      "bytes": 558331,
+      "sha256": "e25e60828f24fb14d1ae2664c15aedbd5dfb1086850bd5d8300b34745ec269e6"
+    },
+    {
+      "source": "work/topic-survey-20261025/mine_literature.py",
+      "destination": "code/work/topic-survey-20261025/mine_literature.py",
+      "bytes": 5908,
+      "sha256": "58535acca2208da158849133e08c85b41f0e03ad991e225426a43f01bdb0c3c3"
+    },
+    {
+      "source": "work/topic-survey-20261025/refine_literature.py",
+      "destination": "code/work/topic-survey-20261025/refine_literature.py",
+      "bytes": 842,
+      "sha256": "0edcf397fa6bfb190c30b2194243d0ed69eb7a253c4bfa7bedeca5cde29efc34"
+    }
+  ]
+}

@@ -1,0 +1,652 @@
+{
+  "purpose": "coursework_zip_report_pdf_and_reproducible_code",
+  "supersedes_manifest": "work/submission-ai-dedup-20261108/package-manifest.json",
+  "entrypoints": {
+    "report": "SC4001_Group183_Report.pdf",
+    "reproduction": "code/REPRODUCING.md"
+  },
+  "scope": "report, physical simulation, model training, evaluation, experiment tests, figures, frozen configurations and compact results",
+  "files": [
+    {
+      "source": "report/SC4001_Group183_Report_Draft.pdf",
+      "destination": "SC4001_Group183_Report.pdf",
+      "bytes": 275717,
+      "sha256": "1e8549d3c3e282f80a019bef18cfb6a92b545573ae36da2616d310466ec03929"
+    },
+    {
+      "source": ".python-version",
+      "destination": "code/.python-version",
+      "bytes": 8,
+      "sha256": "aa0d6581054e6e4ff3f91839deca7a854ad37221b8784d060b42d0f847ff1a3b"
+    },
+    {
+      "source": "REPRODUCING.md",
+      "destination": "code/REPRODUCING.md",
+      "bytes": 6363,
+      "sha256": "2d4a8d4ea003507b74436551f3635c244a4ea0d60597288f81e56dd437193262"
+    },
+    {
+      "source": "configs/development-small.json",
+      "destination": "code/configs/development-small.json",
+      "bytes": 532,
+      "sha256": "19e7c32b3172fcf78b0be1f57ea6eeb564752d748c22a93e8646ff7dc9b5aa64"
+    },
+    {
+      "source": "configs/stage4-draft.json",
+      "destination": "code/configs/stage4-draft.json",
+      "bytes": 29432,
+      "sha256": "aab8f16b3679515f8a1bf285ba6cbdb2b7ff6dfadacfe337368cce8372b9267e"
+    },
+    {
+      "source": "quantum_latent/__init__.py",
+      "destination": "code/quantum_latent/__init__.py",
+      "bytes": 75,
+      "sha256": "88afeeec70ac493429a40236e6ed05ee664ab156626de79c1c34539272768449"
+    },
+    {
+      "source": "quantum_latent/data.py",
+      "destination": "code/quantum_latent/data.py",
+      "bytes": 8987,
+      "sha256": "b4e90ce68a5bc074b090ebaa35090eb9e8ca2dcc38649c2c02c88c1b3fc2a289"
+    },
+    {
+      "source": "quantum_latent/evaluation.py",
+      "destination": "code/quantum_latent/evaluation.py",
+      "bytes": 21585,
+      "sha256": "4ade282b5ecc8b1f5b99993cd21938541769cba289a1d2b50d7b9ac93956c57d"
+    },
+    {
+      "source": "quantum_latent/experiment.py",
+      "destination": "code/quantum_latent/experiment.py",
+      "bytes": 18786,
+      "sha256": "c2665a6d61c22c453bec4b15e971c3184b156cd9869e476c4baaddc146a02fae"
+    },
+    {
+      "source": "quantum_latent/final_data.py",
+      "destination": "code/quantum_latent/final_data.py",
+      "bytes": 12086,
+      "sha256": "f60e52077d5dcff1fd63e5ee06aa92c9251e0d8fc3c0aff6dd426529ec64f9b2"
+    },
+    {
+      "source": "quantum_latent/freeze.py",
+      "destination": "code/quantum_latent/freeze.py",
+      "bytes": 12141,
+      "sha256": "cb1287f7cef30d8898607f6f4c2bfd3a29a3aa3e54fefcf7106883076dbef0a6"
+    },
+    {
+      "source": "quantum_latent/models.py",
+      "destination": "code/quantum_latent/models.py",
+      "bytes": 10989,
+      "sha256": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a"
+    },
+    {
+      "source": "quantum_latent/physics.py",
+      "destination": "code/quantum_latent/physics.py",
+      "bytes": 5045,
+      "sha256": "26ae8e2dc4a6d0af5592ef64e873dff4355319467c65bf8a2631c4857dc69236"
+    },
+    {
+      "source": "quantum_latent/probes.py",
+      "destination": "code/quantum_latent/probes.py",
+      "bytes": 15941,
+      "sha256": "5f3338a0aabcc3778a6ccc82eab391dbf4d5360364b6a6eb76693857c1fb21dc"
+    },
+    {
+      "source": "quantum_latent/protocol.py",
+      "destination": "code/quantum_latent/protocol.py",
+      "bytes": 17770,
+      "sha256": "aad2e1ca6bd6542ec9baeb57c13aeba831b4a5a3e991c29d8699a45378393530"
+    },
+    {
+      "source": "quantum_latent/training.py",
+      "destination": "code/quantum_latent/training.py",
+      "bytes": 5071,
+      "sha256": "68290004cc356f46eae3b994681ffada87b00a5f6f0bcf947121794fbbb2fa00"
+    },
+    {
+      "source": "requirements-macos.in",
+      "destination": "code/requirements-macos.in",
+      "bytes": 112,
+      "sha256": "30527ff488a8c2726665cb8669d90032bfd1218405818a70ad66bd0cfd178bec"
+    },
+    {
+      "source": "requirements-macos.lock",
+      "destination": "code/requirements-macos.lock",
+      "bytes": 25982,
+      "sha256": "f94b4ad33939deb8c4a5b9c377a2a53304c0933d0f6be72c8c3eebe6579646fe"
+    },
+    {
+      "source": "tests/test_data_artifacts.py",
+      "destination": "code/tests/test_data_artifacts.py",
+      "bytes": 6274,
+      "sha256": "d058cca6d86354af02f37e9465358468362cca0707d76b850cc2343fd841d666"
+    },
+    {
+      "source": "tests/test_evaluation.py",
+      "destination": "code/tests/test_evaluation.py",
+      "bytes": 26909,
+      "sha256": "190588eb4ac0bdf8790c18a194c87ce32cbf8c878b9732d7d0e896e837b389a7"
+    },
+    {
+      "source": "tests/test_experiment.py",
+      "destination": "code/tests/test_experiment.py",
+      "bytes": 11456,
+      "sha256": "a65662db1a293af07d84600f56f5508dd0dfec14639fdd1477242ba333471658"
+    },
+    {
+      "source": "tests/test_freeze.py",
+      "destination": "code/tests/test_freeze.py",
+      "bytes": 10063,
+      "sha256": "a1e7c0809a24ff85a9d28a3ff813e0b008ffc4eeb02845d4e83c1655022bd983"
+    },
+    {
+      "source": "tests/test_models.py",
+      "destination": "code/tests/test_models.py",
+      "bytes": 18344,
+      "sha256": "74b93a19032206cf372e7e4605929dfc5a7972f83b0955b51c0cc0b3f5439fdb"
+    },
+    {
+      "source": "tests/test_physics_data.py",
+      "destination": "code/tests/test_physics_data.py",
+      "bytes": 14234,
+      "sha256": "c589701349853bef5ce487c569a445948e1621698fd3de7d9f005d344c98a445"
+    },
+    {
+      "source": "tests/test_probes.py",
+      "destination": "code/tests/test_probes.py",
+      "bytes": 16890,
+      "sha256": "aef9d684f129910286b98512b87dc5078011d1b20cbc259600af29dea3128674"
+    },
+    {
+      "source": "tests/test_protocol.py",
+      "destination": "code/tests/test_protocol.py",
+      "bytes": 9493,
+      "sha256": "a57ada0ad4370df349cdd5ee8fcc2a75e798fcd9af9fa8a2b25f89818f9e414a"
+    },
+    {
+      "source": "tests/test_stage4c_check.py",
+      "destination": "code/tests/test_stage4c_check.py",
+      "bytes": 6181,
+      "sha256": "0eeb175d200f183f6d4a36a4d4e1acdd6c634e4d8103df9ed9065c5030171a30"
+    },
+    {
+      "source": "tests/test_stage4d.py",
+      "destination": "code/tests/test_stage4d.py",
+      "bytes": 23990,
+      "sha256": "79761efa545f454ecfe01c718da19e420c581928eb62038aac163f4a01e91126"
+    },
+    {
+      "source": "tests/test_stage5_runner.py",
+      "destination": "code/tests/test_stage5_runner.py",
+      "bytes": 18094,
+      "sha256": "4642069778f529c294dd1f146aec24e6a0b84aa7a52d84cc807111bc1d9d3696"
+    },
+    {
+      "source": "tests/test_stage5_summary.py",
+      "destination": "code/tests/test_stage5_summary.py",
+      "bytes": 14893,
+      "sha256": "b778aa10b6a0335d2d85a3dc12fa9ef384af7fffc059b835e13077f2d6c03ff1"
+    },
+    {
+      "source": "tests/test_stage5_verify.py",
+      "destination": "code/tests/test_stage5_verify.py",
+      "bytes": 10791,
+      "sha256": "7da0cc24223b778fbd87d55c7417b6de20f29245dc01a0c15574719bc071750a"
+    },
+    {
+      "source": "tests/test_stage6_runner.py",
+      "destination": "code/tests/test_stage6_runner.py",
+      "bytes": 18315,
+      "sha256": "064a76a27a09fcd88083e0af4344210755008af4a7bba25c1b333fa17c71c365"
+    },
+    {
+      "source": "tests/test_stage6_summary.py",
+      "destination": "code/tests/test_stage6_summary.py",
+      "bytes": 14908,
+      "sha256": "11fe01e29d7c33d460c308875590debefd14f1aa35d6f24ced88a349e5292e4d"
+    },
+    {
+      "source": "tests/test_stage6_verify.py",
+      "destination": "code/tests/test_stage6_verify.py",
+      "bytes": 12206,
+      "sha256": "954a59bb12b120081c268d7aec7efaad47465fa75d3f7895200976d931b27264"
+    },
+    {
+      "source": "tests/test_stage7_boundaries.py",
+      "destination": "code/tests/test_stage7_boundaries.py",
+      "bytes": 9434,
+      "sha256": "629a1fa3ea85d7e63d889268e113ff2cbfde65e072ce4cdb46d94b1b695b7859"
+    },
+    {
+      "source": "tests/test_stage7_data.py",
+      "destination": "code/tests/test_stage7_data.py",
+      "bytes": 7457,
+      "sha256": "96a4c260d27eb9f37179bee0cd5ace112fc9b7cdd7224fbf605250ae3b2d3095"
+    },
+    {
+      "source": "tests/test_stage7_runner.py",
+      "destination": "code/tests/test_stage7_runner.py",
+      "bytes": 21302,
+      "sha256": "4f014800db03d406186807b44db2a9e44adcc287b289a5af34d2c6b4f9b8bc09"
+    },
+    {
+      "source": "tests/test_stage7_summary.py",
+      "destination": "code/tests/test_stage7_summary.py",
+      "bytes": 18850,
+      "sha256": "5657d1403171763a64e6afb1c6da6397ca4b60fba524bbff7b9800f1f8d3a885"
+    },
+    {
+      "source": "tests/test_stage7_verify.py",
+      "destination": "code/tests/test_stage7_verify.py",
+      "bytes": 14164,
+      "sha256": "f05e8722da06d355658b9b603028b87fcb8af5dc202e6cfff0e3681cde63894a"
+    },
+    {
+      "source": "tests/test_training.py",
+      "destination": "code/tests/test_training.py",
+      "bytes": 8922,
+      "sha256": "372ee0d6013611e165aafc92ef7efab7dfb425b9ad4330e8f5dc6c7986d395cd"
+    },
+    {
+      "source": "tools/build_development_data.py",
+      "destination": "code/tools/build_development_data.py",
+      "bytes": 8248,
+      "sha256": "76abb84013fecfc2699b2d951ee75c38b4c3fcfdf659d4e27ae0ebbae98ebdd6"
+    },
+    {
+      "source": "tools/build_report_table1.py",
+      "destination": "code/tools/build_report_table1.py",
+      "bytes": 5274,
+      "sha256": "5d2af265cb8981bee6642eafee887c29be7e24b8ab1616a07e37eff09bd39367"
+    },
+    {
+      "source": "tools/build_report_table2.py",
+      "destination": "code/tools/build_report_table2.py",
+      "bytes": 7999,
+      "sha256": "7a5da8b73e160baf56d1c3e3e010f551bea9054680bd52fad9fcd20fde7e77ca"
+    },
+    {
+      "source": "tools/build_stage4_data.py",
+      "destination": "code/tools/build_stage4_data.py",
+      "bytes": 1177,
+      "sha256": "3bdf6e5e6f2b0d211837793f17fe3bc532f5c8672a98faff1de9bce1c28bd38c"
+    },
+    {
+      "source": "tools/check_delivery_environment.py",
+      "destination": "code/tools/check_delivery_environment.py",
+      "bytes": 3512,
+      "sha256": "44e182b304229bfe0553b5dbf1739738b6e6962b4b24e061966d853899d0ad99"
+    },
+    {
+      "source": "tools/check_stage3.py",
+      "destination": "code/tools/check_stage3.py",
+      "bytes": 10008,
+      "sha256": "25e15f97031b73a43425653a43b5df66eef6a02a618f47d8aafc7c2f1ed6da3f"
+    },
+    {
+      "source": "tools/check_stage4c.py",
+      "destination": "code/tools/check_stage4c.py",
+      "bytes": 11574,
+      "sha256": "12711ece33f5d8a9986deee25bc0c46ae89e22988efac8dc869d6d1c57ad93e0"
+    },
+    {
+      "source": "tools/check_stage4d.py",
+      "destination": "code/tools/check_stage4d.py",
+      "bytes": 19890,
+      "sha256": "f6cc85fb2ffedd115394514064acdc16649ffea289c2f7e0b82eb2798da052e7"
+    },
+    {
+      "source": "tools/freeze_protocol.py",
+      "destination": "code/tools/freeze_protocol.py",
+      "bytes": 1266,
+      "sha256": "56ac253b63ac78dbc08b87ec739f9c460f7125b113ab1b449188c20ecd927dde"
+    },
+    {
+      "source": "tools/plot_report_figure1.py",
+      "destination": "code/tools/plot_report_figure1.py",
+      "bytes": 15772,
+      "sha256": "797b5778e29fe8bd7665bc57ad493524b5c8113f49d50a1854009bfb16effa17"
+    },
+    {
+      "source": "tools/plot_report_figure2.py",
+      "destination": "code/tools/plot_report_figure2.py",
+      "bytes": 14621,
+      "sha256": "21599d3c972083c61edec421894bb2d5e88cf47c52b9016b5da331d108d9731d"
+    },
+    {
+      "source": "tools/plot_report_figure3.py",
+      "destination": "code/tools/plot_report_figure3.py",
+      "bytes": 11309,
+      "sha256": "265a1bc60bb64490f8fb78d4c33b4008196f69816565b54bc53cb575b7b93598"
+    },
+    {
+      "source": "tools/plot_stage5.py",
+      "destination": "code/tools/plot_stage5.py",
+      "bytes": 16802,
+      "sha256": "89af9487d43aeca771658d574742e8780b7f9d59f0f0cf3a0e9d01746f465588"
+    },
+    {
+      "source": "tools/plot_stage6.py",
+      "destination": "code/tools/plot_stage6.py",
+      "bytes": 12202,
+      "sha256": "292d36c76a02e2ee1d1bf647346bb69383e3f88c1948de9fabdfe4237c12e194"
+    },
+    {
+      "source": "tools/run_stage5.py",
+      "destination": "code/tools/run_stage5.py",
+      "bytes": 17165,
+      "sha256": "6dafe4bcff5e96cdcd347ee47d3505e5b27f2677f26a760e0c1148ec792fb2d9"
+    },
+    {
+      "source": "tools/run_stage6.py",
+      "destination": "code/tools/run_stage6.py",
+      "bytes": 18297,
+      "sha256": "5c30b05675c9cda064e56e79e2ac2241caf0023c7c086c7694047337edd7c862"
+    },
+    {
+      "source": "tools/run_stage7.py",
+      "destination": "code/tools/run_stage7.py",
+      "bytes": 23143,
+      "sha256": "0a8111ef33c6a9af9037473ec4eae905c82c66d1606b4f358bec3f61f9c339bf"
+    },
+    {
+      "source": "tools/summarize_stage5.py",
+      "destination": "code/tools/summarize_stage5.py",
+      "bytes": 21312,
+      "sha256": "c8edc173e44861032a97cdae1d03c0b683d584c380515bfbd1ddb85b09bdaae8"
+    },
+    {
+      "source": "tools/summarize_stage6.py",
+      "destination": "code/tools/summarize_stage6.py",
+      "bytes": 25445,
+      "sha256": "2e4a06f62eea621d002166abeb7cf679da32c6e6762df1a316785e7a9e366b39"
+    },
+    {
+      "source": "tools/summarize_stage7.py",
+      "destination": "code/tools/summarize_stage7.py",
+      "bytes": 23425,
+      "sha256": "506da127384db72782295983451483cdaceafb1b5a3ceef0fd5ddd7f28739973"
+    },
+    {
+      "source": "tools/verify_stage5.py",
+      "destination": "code/tools/verify_stage5.py",
+      "bytes": 30984,
+      "sha256": "ecd4b4af071d2de6ef8906ecd4e25036e609a4e94acdee936ad0d8adb1f2ae52"
+    },
+    {
+      "source": "tools/verify_stage6.py",
+      "destination": "code/tools/verify_stage6.py",
+      "bytes": 28562,
+      "sha256": "873967240312f8a8a68574b1c2df8910c4a9dfdee7bbfce6162bb04f866b6627"
+    },
+    {
+      "source": "tools/verify_stage7.py",
+      "destination": "code/tools/verify_stage7.py",
+      "bytes": 30386,
+      "sha256": "d10dec96baf5265dce8ce2635b36cc3360f510711868c9ef1b6845c4cbe734b9"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/acceptance.json",
+      "destination": "code/work/stage4-frozen-v1.0/acceptance.json",
+      "bytes": 61372,
+      "sha256": "d3f9bdb4b16491e4b3c21729e72db7925980b2a7e24cd6bba321f2381a87c4bf"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/development-data-manifest.json",
+      "destination": "code/work/stage4-frozen-v1.0/development-data-manifest.json",
+      "bytes": 39876,
+      "sha256": "5460a5bf01e104d4b97be7897f68fd028b8bc21a128cf2c4b229c64a4560863b"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/draft.json",
+      "destination": "code/work/stage4-frozen-v1.0/draft.json",
+      "bytes": 29419,
+      "sha256": "900cbb5e5329bb0f1acb66b744ed00ee6504b9f6097a2378434ac2217fb368b0"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/manifest.json",
+      "destination": "code/work/stage4-frozen-v1.0/manifest.json",
+      "bytes": 4681,
+      "sha256": "df37dd4fcd0c9ae9772eb6ed829c7dcd3c264499943403670f3feff2bf98d727"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/planned-runs.json",
+      "destination": "code/work/stage4-frozen-v1.0/planned-runs.json",
+      "bytes": 31390,
+      "sha256": "1ee1378af647018f91eb1272fa83603f9601aa0b5d48caffce4e5828b1e75765"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/protocol-v1.0.json",
+      "destination": "code/work/stage4-frozen-v1.0/protocol-v1.0.json",
+      "bytes": 31666,
+      "sha256": "244ec4e32dd32bcf3194f1ee2370d8cbba5a6d01190cfefb28739c313390f806"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/source/quantum_latent/__init__.py",
+      "destination": "code/work/stage4-frozen-v1.0/source/quantum_latent/__init__.py",
+      "bytes": 75,
+      "sha256": "88afeeec70ac493429a40236e6ed05ee664ab156626de79c1c34539272768449"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/source/quantum_latent/data.py",
+      "destination": "code/work/stage4-frozen-v1.0/source/quantum_latent/data.py",
+      "bytes": 8987,
+      "sha256": "b4e90ce68a5bc074b090ebaa35090eb9e8ca2dcc38649c2c02c88c1b3fc2a289"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/source/quantum_latent/evaluation.py",
+      "destination": "code/work/stage4-frozen-v1.0/source/quantum_latent/evaluation.py",
+      "bytes": 21585,
+      "sha256": "4ade282b5ecc8b1f5b99993cd21938541769cba289a1d2b50d7b9ac93956c57d"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/source/quantum_latent/experiment.py",
+      "destination": "code/work/stage4-frozen-v1.0/source/quantum_latent/experiment.py",
+      "bytes": 18786,
+      "sha256": "c2665a6d61c22c453bec4b15e971c3184b156cd9869e476c4baaddc146a02fae"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/source/quantum_latent/freeze.py",
+      "destination": "code/work/stage4-frozen-v1.0/source/quantum_latent/freeze.py",
+      "bytes": 12141,
+      "sha256": "cb1287f7cef30d8898607f6f4c2bfd3a29a3aa3e54fefcf7106883076dbef0a6"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/source/quantum_latent/models.py",
+      "destination": "code/work/stage4-frozen-v1.0/source/quantum_latent/models.py",
+      "bytes": 10989,
+      "sha256": "ce90449a3f744e8e3bc08d6d9e5a751f4f0f810c9e103a1a4c9d79a6bf132a5a"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/source/quantum_latent/physics.py",
+      "destination": "code/work/stage4-frozen-v1.0/source/quantum_latent/physics.py",
+      "bytes": 5045,
+      "sha256": "26ae8e2dc4a6d0af5592ef64e873dff4355319467c65bf8a2631c4857dc69236"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/source/quantum_latent/probes.py",
+      "destination": "code/work/stage4-frozen-v1.0/source/quantum_latent/probes.py",
+      "bytes": 15941,
+      "sha256": "5f3338a0aabcc3778a6ccc82eab391dbf4d5360364b6a6eb76693857c1fb21dc"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/source/quantum_latent/protocol.py",
+      "destination": "code/work/stage4-frozen-v1.0/source/quantum_latent/protocol.py",
+      "bytes": 17770,
+      "sha256": "aad2e1ca6bd6542ec9baeb57c13aeba831b4a5a3e991c29d8699a45378393530"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/source/quantum_latent/training.py",
+      "destination": "code/work/stage4-frozen-v1.0/source/quantum_latent/training.py",
+      "bytes": 5071,
+      "sha256": "68290004cc356f46eae3b994681ffada87b00a5f6f0bcf947121794fbbb2fa00"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/source/requirements-macos.in",
+      "destination": "code/work/stage4-frozen-v1.0/source/requirements-macos.in",
+      "bytes": 112,
+      "sha256": "30527ff488a8c2726665cb8669d90032bfd1218405818a70ad66bd0cfd178bec"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/source/requirements-macos.lock",
+      "destination": "code/work/stage4-frozen-v1.0/source/requirements-macos.lock",
+      "bytes": 25982,
+      "sha256": "f94b4ad33939deb8c4a5b9c377a2a53304c0933d0f6be72c8c3eebe6579646fe"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/source/tools/build_development_data.py",
+      "destination": "code/work/stage4-frozen-v1.0/source/tools/build_development_data.py",
+      "bytes": 8248,
+      "sha256": "76abb84013fecfc2699b2d951ee75c38b4c3fcfdf659d4e27ae0ebbae98ebdd6"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/source/tools/build_stage4_data.py",
+      "destination": "code/work/stage4-frozen-v1.0/source/tools/build_stage4_data.py",
+      "bytes": 1177,
+      "sha256": "3bdf6e5e6f2b0d211837793f17fe3bc532f5c8672a98faff1de9bce1c28bd38c"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/source/tools/check_stage3.py",
+      "destination": "code/work/stage4-frozen-v1.0/source/tools/check_stage3.py",
+      "bytes": 10008,
+      "sha256": "25e15f97031b73a43425653a43b5df66eef6a02a618f47d8aafc7c2f1ed6da3f"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/source/tools/check_stage4c.py",
+      "destination": "code/work/stage4-frozen-v1.0/source/tools/check_stage4c.py",
+      "bytes": 11574,
+      "sha256": "12711ece33f5d8a9986deee25bc0c46ae89e22988efac8dc869d6d1c57ad93e0"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/source/tools/check_stage4d.py",
+      "destination": "code/work/stage4-frozen-v1.0/source/tools/check_stage4d.py",
+      "bytes": 19890,
+      "sha256": "f6cc85fb2ffedd115394514064acdc16649ffea289c2f7e0b82eb2798da052e7"
+    },
+    {
+      "source": "work/stage4-frozen-v1.0/source/tools/freeze_protocol.py",
+      "destination": "code/work/stage4-frozen-v1.0/source/tools/freeze_protocol.py",
+      "bytes": 1266,
+      "sha256": "56ac253b63ac78dbc08b87ec739f9c460f7125b113ab1b449188c20ecd927dde"
+    },
+    {
+      "source": "work/stage4d-audit-20261031/stop-rule-erratum.json",
+      "destination": "code/work/stage4d-audit-20261031/stop-rule-erratum.json",
+      "bytes": 2174,
+      "sha256": "09ddef57abeaf9c7ea583df85491e46cf98ff1b97dc3232835598b7c871f68a7"
+    },
+    {
+      "source": "work/stage5-main-20261031/summary/metrics.csv",
+      "destination": "code/work/stage5-main-20261031/summary/metrics.csv",
+      "bytes": 294270,
+      "sha256": "672ebb33df5d4db920003ad7f525b4b8e456187444519072b039c1a5db48d17b"
+    },
+    {
+      "source": "work/stage5-main-20261031/summary/paired-differences.csv",
+      "destination": "code/work/stage5-main-20261031/summary/paired-differences.csv",
+      "bytes": 262840,
+      "sha256": "163dda3c69cbe1c0e3fe0c0e03b96ff239757aacf6867f8e02ef0420f2acd6ae"
+    },
+    {
+      "source": "work/stage5-main-20261031/summary/summary.json",
+      "destination": "code/work/stage5-main-20261031/summary/summary.json",
+      "bytes": 972873,
+      "sha256": "027649d4b64773f0914dc2eb905fdf53f7d7a339810dc5546cc53aaded4ef8b0"
+    },
+    {
+      "source": "work/stage5-validation-20261031/development-generation-protocol.json",
+      "destination": "code/work/stage5-validation-20261031/development-generation-protocol.json",
+      "bytes": 27895,
+      "sha256": "da56e1324886e7dfbea0f79da4253a1f130c28d791139683e699052b39895d0d"
+    },
+    {
+      "source": "work/stage5-validation-20261031/plot-requirements.txt",
+      "destination": "code/work/stage5-validation-20261031/plot-requirements.txt",
+      "bytes": 198,
+      "sha256": "7cf33135f9fe395e86aa02a6d116185b7f1f1497f08b0436ee6c631b94bf355b"
+    },
+    {
+      "source": "work/stage6-main-20261101/summary/contrasts.csv",
+      "destination": "code/work/stage6-main-20261101/summary/contrasts.csv",
+      "bytes": 1368857,
+      "sha256": "1d900b8b0b01eaef8402c51c2fddc242a0d86e2bcbd21c6afa0cdafe77e64036"
+    },
+    {
+      "source": "work/stage6-main-20261101/summary/metrics.csv",
+      "destination": "code/work/stage6-main-20261101/summary/metrics.csv",
+      "bytes": 411576,
+      "sha256": "0eb7b33d1d6877088bbe049bf0b9fcc17b5090386bcd8d35ecf87396ceef09dd"
+    },
+    {
+      "source": "work/stage6-main-20261101/summary/summary.json",
+      "destination": "code/work/stage6-main-20261101/summary/summary.json",
+      "bytes": 2961103,
+      "sha256": "1a0a678472065902ad645f850a854b481ebc6bfa53914c469cb01ec0c522a3f1"
+    },
+    {
+      "source": "work/stage7-final-20261101/summary/contrasts.csv",
+      "destination": "code/work/stage7-final-20261101/summary/contrasts.csv",
+      "bytes": 812644,
+      "sha256": "18f10bac3e97f1034951d1916dafaa013554fb39a4f4877201a8d57866a180c0"
+    },
+    {
+      "source": "work/stage7-final-20261101/summary/metrics.csv",
+      "destination": "code/work/stage7-final-20261101/summary/metrics.csv",
+      "bytes": 129998,
+      "sha256": "b29d7271c132b8b35ef03270d2ee378422273b2a5bf4edc11b678393220c0170"
+    },
+    {
+      "source": "work/stage7-final-20261101/summary/summary.json",
+      "destination": "code/work/stage7-final-20261101/summary/summary.json",
+      "bytes": 1297020,
+      "sha256": "14715d8383902c8d512c08b43ba2339b78b77f88297d872a03e8b6801efe0bd8"
+    },
+    {
+      "source": "work/stage7-frozen-20261101/seal.json",
+      "destination": "code/work/stage7-frozen-20261101/seal.json",
+      "bytes": 52486,
+      "sha256": "92d28e2f4500957c29a7eb573c6eab19fa9065adfa239dddcf9ff8cf510fa1b3"
+    },
+    {
+      "source": "work/stage7-validation-20261101/check-development.py",
+      "destination": "code/work/stage7-validation-20261101/check-development.py",
+      "bytes": 4346,
+      "sha256": "550fab25365429e814ef615388f4365a89bed9c58d25d526eec14489933c273b"
+    },
+    {
+      "source": "work/topic-a-feasibility-20261025/numerical_preflight.py",
+      "destination": "code/work/topic-a-feasibility-20261025/numerical_preflight.py",
+      "bytes": 4481,
+      "sha256": "466ebc0fbf4ab243b956d2f577ee3f07b2e0030a85689e9e025f59b9925d9d03"
+    },
+    {
+      "source": "work/topic-a-pilot-20261025/pilot.py",
+      "destination": "code/work/topic-a-pilot-20261025/pilot.py",
+      "bytes": 13520,
+      "sha256": "dc2812fac4a1e07e37b16aed78138ec8a924119cc77028ef0b35788238623132"
+    },
+    {
+      "source": "work/topic-a-pilot-20261025/test_pilot.py",
+      "destination": "code/work/topic-a-pilot-20261025/test_pilot.py",
+      "bytes": 3817,
+      "sha256": "d09748f104deb1b4607656e068f9a544b0baf7a0507e2a48e23f742aa8644302"
+    }
+  ],
+  "file_count": 104,
+  "uncompressed_bytes": 10151314,
+  "excluded": [
+    "literature-discovery code and vendor snapshot",
+    "literature-search records and dedicated tests",
+    "environments",
+    "Git history",
+    "generated data arrays",
+    "model weights",
+    "course originals",
+    "literature full text",
+    "caches",
+    "old report build directories",
+    "report typesetting sources and precompiled figure copies",
+    "standalone duplicate AI statement"
+  ],
+  "ai_statement_location": "SC4001_Group183_Report.pdf, cover page"
+}

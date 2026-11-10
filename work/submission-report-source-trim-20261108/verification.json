@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "created_at_utc": "2026-11-08T13:32:41.718162+00:00",
+  "purpose": "remove_report_typesetting_sources_from_submission_zip",
+  "archive": "/Users/shaokang/workplace/quantum-latent-reliability/submission/SC4001_Group183_20261108_v4/SC4001_Group183.zip",
+  "archive_bytes": 1416182,
+  "archive_sha256": "51e90c0ecc56cd6d820606dac007a8d48135585c0e199484797515b1830fe011",
+  "previous_archive": "/Users/shaokang/workplace/quantum-latent-reliability/submission/SC4001_Group183_20261108_v3/SC4001_Group183.zip",
+  "file_count": 104,
+  "removed_files": [
+    {
+      "source": "report/assembly/run-05/assets/figure1.pdf",
+      "destination": "report-source/assets/figure1.pdf",
+      "bytes": 58124,
+      "sha256": "3b5762ddb137093d6e6ef59c186c1aebc4ba78019327ac77b1a62603e536e038"
+    },
+    {
+      "source": "report/assembly/run-05/assets/figure2.pdf",
+      "destination": "report-source/assets/figure2.pdf",
+      "bytes": 46623,
+      "sha256": "c5e411c971a5a5dabbb06e96c85dd5a836c52f009c3877d7d6287ea6903e2214"
+    },
+    {
+      "source": "report/assembly/run-05/assets/figure3.pdf",
+      "destination": "report-source/assets/figure3.pdf",
+      "bytes": 58862,
+      "sha256": "4a694311f8c6c0d830230ee35a464539acdfd0abc38d5c023acf45accb29b5a6"
+    },
+    {
+      "source": "report/assembly/run-05/main.tex",
+      "destination": "report-source/main.tex",
+      "bytes": 39191,
+      "sha256": "029dc7e0d01a719e9b7a922d2d8c1b279e0621c8bbf2524a41ee9c27f50b85fb"
+    },
+    {
+      "source": "report/assembly/run-05/references.bib",
+      "destination": "report-source/references.bib",
+      "bytes": 7415,
+      "sha256": "7bd790b2108fc99a7422e3c3de86a30a7d513974db53e33f6cdfaa0106b7d955"
+    }
+  ],
+  "changed_retained_files": [
+    "code/REPRODUCING.md"
+  ],
+  "new_files": [],
+  "retained_files_byte_identical_to_v3": 103,
+  "reproduction_edit": "Removed only the standalone report compilation paragraph.",
+  "code_tests_fixtures_and_pdf_match_tested_v2": true,
+  "all_manifest_source_and_extracted_hashes_match": true,
+  "crc_check": "passed",
+  "pdf_sha256": "1e8549d3c3e282f80a019bef18cfb6a92b545573ae36da2616d310466ec03929",
+  "all_removed_sources_preserved_unchanged": true,
+  "previous_archive_unchanged": true,
+  "independent_dependency_and_archive_review": "passed",
+  "tests_rerun": false,
+  "prior_test_evidence": {
+    "path": "work/stage8j-trim-package-20261108/extracted-pretest/pretest.json",
+    "experimental_tests": 288,
+    "pilot_regressions": 5,
+    "reuse_basis": "code, tests and fixtures are byte-identical to tested v2"
+  },
+  "git_diff_check": "passed",
+  "git_head": "e828295cb5220583c8de580b7e4ffbc687dd7631",
+  "committed": false,
+  "pushed": false,
+  "uploaded": false,
+  "submitted": false
+}

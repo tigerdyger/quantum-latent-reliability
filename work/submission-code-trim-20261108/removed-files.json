@@ -1,0 +1,47 @@
+{
+  "files": [
+    {
+      "source": "configs/development-small.json",
+      "destination": "code/configs/development-small.json",
+      "bytes": 532,
+      "sha256": "19e7c32b3172fcf78b0be1f57ea6eeb564752d748c22a93e8646ff7dc9b5aa64"
+    },
+    {
+      "source": "tools/plot_stage5.py",
+      "destination": "code/tools/plot_stage5.py",
+      "bytes": 16802,
+      "sha256": "89af9487d43aeca771658d574742e8780b7f9d59f0f0cf3a0e9d01746f465588"
+    },
+    {
+      "source": "work/stage5-main-20261031/summary/metrics.csv",
+      "destination": "code/work/stage5-main-20261031/summary/metrics.csv",
+      "bytes": 294270,
+      "sha256": "672ebb33df5d4db920003ad7f525b4b8e456187444519072b039c1a5db48d17b"
+    },
+    {
+      "source": "work/stage5-main-20261031/summary/paired-differences.csv",
+      "destination": "code/work/stage5-main-20261031/summary/paired-differences.csv",
+      "bytes": 262840,
+      "sha256": "163dda3c69cbe1c0e3fe0c0e03b96ff239757aacf6867f8e02ef0420f2acd6ae"
+    },
+    {
+      "source": "work/stage6-main-20261101/summary/contrasts.csv",
+      "destination": "code/work/stage6-main-20261101/summary/contrasts.csv",
+      "bytes": 1368857,
+      "sha256": "1d900b8b0b01eaef8402c51c2fddc242a0d86e2bcbd21c6afa0cdafe77e64036"
+    },
+    {
+      "source": "work/stage6-main-20261101/summary/metrics.csv",
+      "destination": "code/work/stage6-main-20261101/summary/metrics.csv",
+      "bytes": 411576,
+      "sha256": "0eb7b33d1d6877088bbe049bf0b9fcc17b5090386bcd8d35ecf87396ceef09dd"
+    },
+    {
+      "source": "work/stage7-final-20261101/summary/contrasts.csv",
+      "destination": "code/work/stage7-final-20261101/summary/contrasts.csv",
+      "bytes": 812644,
+      "sha256": "18f10bac3e97f1034951d1916dafaa013554fb39a4f4877201a8d57866a180c0"
+    }
+  ],
+  "local_sources_preserved": true
+}

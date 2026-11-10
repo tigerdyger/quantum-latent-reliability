@@ -15,7 +15,7 @@ uv pip check --python .venv/bin/python
 .venv/bin/python tools/check_delivery_environment.py --output work/reproduction/pretest
 ```
 
-The checker runs the current test suite and five historical pilot regressions. It records both exit codes, logs and source hashes in `pretest.json`, and marks success only when both suites pass and the sources remain unchanged. This receipt can be supplied to the final-evaluation freeze below.
+The checker runs the 288 experiment tests included in the submission package and five historical pilot regressions. It records both exit codes, logs and source hashes in `pretest.json`, and marks success only when both suites pass and the sources remain unchanged. This receipt can be supplied to the final-evaluation freeze below.
 
 ## 2. Data and short execution check
 
@@ -99,8 +99,6 @@ uv pip sync --python .plot-venv/bin/python work/stage5-validation-20261031/plot-
 
 These defaults read the packaged original summaries. For newly reproduced results, supply `--final-summary` and `--core-summary` to Figure 2, `--summary` to Figure 3, and `--summary` plus `--metrics` to Table 2. Figure 1 reads the original seal's design fields only. The saved summaries are sufficient for these plots and tables; training and model verification require the generated artifacts from steps 2–4.
 
-The PDF is the report deliverable. The optional standalone `report-source` directory sits beside the code directory and contains `main.tex`, `references.bib` and the three figure PDFs. From the code directory, compile with `latexmk -xelatex -cd ../report-source/main.tex` in an environment with XeLaTeX, Biber, latexmk and Arial.
-
 ## Verification scope
 
-The local delivery check rebuilt the locked environment, ran 306 current tests and five pilot regressions from a relocated code copy, regenerated the three development-data files byte-for-byte, and completed the six-configuration short check. Full 30-run training, nine warmup runs and final evaluation were completed in the original experiment; they were not repeated during the delivery check.
+The submission package passed 288 experiment tests and five pilot regressions after extraction. The earlier environment check rebuilt the locked environment, regenerated the three development-data files byte-for-byte, and completed the six-configuration short check. Full 30-run training, nine warmup runs and final evaluation were completed in the original experiment; they were not repeated during the delivery checks.
